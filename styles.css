@@ -45,9 +45,9 @@ body {
     background: rgba(255, 255, 255, 0.95);
     backdrop-filter: blur(12px);
     border-bottom: 1px solid var(--border-color);
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 2px 16px rgba(0, 0, 0, 0.1);
     z-index: 1000;
-    padding: 16px 0;
+    padding: 12px 0;
 }
 
 .header-content {
@@ -126,6 +126,7 @@ body {
     line-height: 1.1;
     margin-bottom: 24px;
     letter-spacing: -0.02em;
+    color: var(--text-primary);
 }
 
 .gradient-text {
@@ -164,6 +165,94 @@ body {
     gap: 16px;
     justify-content: center;
     flex-wrap: wrap;
+}
+
+.hero-benefits {
+    display: flex;
+    gap: 32px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 48px;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero-benefit-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: rgba(255, 255, 255, 0.8);
+    border: 2px solid var(--border-color);
+    border-radius: 12px;
+    padding: 16px 24px;
+    transition: all 0.3s;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.hero-benefit-item:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent-purple);
+    box-shadow: 0 8px 24px rgba(132, 66, 255, 0.15);
+}
+
+.hero-benefit-icon {
+    font-size: 24px;
+    line-height: 1;
+}
+
+.hero-benefit-item span {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text-primary);
+    white-space: nowrap;
+}
+
+.ecom-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 16px 32px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s;
+    margin-top: 40px;
+}
+
+.ecom-btn--primary {
+    background: #1A1C24;
+    color: white;
+    border: 2px solid #1A1C24;
+}
+
+.ecom-btn--primary:hover {
+    background: #2A2C34;
+    border-color: #2A2C34;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(26, 28, 36, 0.3);
+}
+
+.ecom-btn svg {
+    transition: transform 0.3s;
+}
+
+.ecom-btn:hover svg {
+    transform: translateX(4px);
+}
+
+.ecom-btn--outline {
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+}
+
+.ecom-btn--outline:hover {
+    background: white;
+    color: var(--text-primary);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(255, 255, 255, 0.3);
 }
 
 /* Why Choose Section */
@@ -337,7 +426,7 @@ body {
 
 /* Comparison Table */
 .comparison-table {
-    padding: 120px 0;
+    padding: 80px 0;
     background: var(--bg-secondary);
 }
 
@@ -362,11 +451,12 @@ body {
 }
 
 .pricing-table th {
-    padding: 32px 24px;
+    padding: 20px 16px;
     text-align: center;
     font-weight: 700;
-    font-size: 16px;
+    font-size: 14px;
     border-bottom: 2px solid var(--border-color);
+    vertical-align: top;
 }
 
 .pricing-table th.feature-column {
@@ -375,14 +465,16 @@ body {
 }
 
 .pricing-table td {
-    padding: 24px;
+    padding: 8px 16px;
     text-align: center;
     border-bottom: 1px solid var(--border-color);
+    font-size: 14px;
 }
 
 .pricing-table td.feature-name {
     text-align: left;
     font-weight: 600;
+    font-size: 14px;
 }
 
 .highlight-column {
@@ -397,48 +489,57 @@ body {
 
 .badge {
     display: inline-block;
-    padding: 8px 16px;
-    border-radius: 24px;
-    font-size: 14px;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
     font-weight: 700;
+    color: white;
+    margin-bottom: 4px;
 }
 
 .badge.diamond {
     background: linear-gradient(135deg, var(--accent-purple) 0%, var(--accent-pink) 100%);
+    color: white;
 }
 
 .badge.ultim {
     background: linear-gradient(135deg, var(--accent-gold) 0%, var(--accent-pink) 100%);
+    color: white;
+}
+
+.badge.alacarte {
+    background: linear-gradient(135deg, var(--accent-purple) 0%, var(--accent-pink) 100%);
+    color: white;
 }
 
 .pricing-table .price {
-    font-size: 24px;
+    font-size: 20px;
     font-weight: 800;
     display: block;
-    margin: 8px 0;
+    margin: 8px 0 4px 0;
 }
 
 .pricing-table .small {
-    font-size: 13px;
+    font-size: 11px;
     color: var(--text-secondary);
 }
 
 .pricing-table .check {
     color: var(--accent-purple);
-    font-size: 20px;
+    font-size: 18px;
     font-weight: 800;
 }
 
 .pricing-table .included {
     color: var(--accent-gold);
     font-weight: 600;
-    font-size: 14px;
+    font-size: 12px;
 }
 
 .pricing-table .option {
     color: var(--accent-pink);
     font-weight: 600;
-    font-size: 14px;
+    font-size: 12px;
 }
 
 .center-text {
@@ -448,7 +549,7 @@ body {
 .section-separator {
     background: linear-gradient(135deg, rgba(132, 66, 255, 0.12) 0%, rgba(255, 62, 181, 0.08) 100%);
     font-weight: 700;
-    font-size: 15px;
+    font-size: 13px;
     text-transform: uppercase;
     letter-spacing: 0.05em;
     color: var(--accent-purple);
@@ -457,7 +558,7 @@ body {
 }
 
 .section-separator td {
-    padding: 20px 24px !important;
+    padding: 12px 16px !important;
     text-align: left !important;
 }
 
@@ -545,6 +646,102 @@ body {
 .btn-package:hover {
     transform: translateY(-2px);
     box-shadow: 0 8px 24px rgba(132, 66, 255, 0.3);
+}
+
+/* Calendly Services Section */
+.calendly-services-section {
+    padding: 120px 0;
+    background: var(--bg-secondary);
+}
+
+.section-white {
+    background: #FFFFFF;
+}
+
+.calendly-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.calendly-services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 32px;
+    margin-top: 64px;
+}
+
+.calendly-service-card {
+    background: var(--bg-card);
+    border: 2px solid var(--border-color);
+    border-radius: 16px;
+    padding: 40px 32px;
+    transition: all 0.3s;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.calendly-service-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent-purple);
+    box-shadow: 0 12px 40px rgba(132, 66, 255, 0.15);
+}
+
+.calendly-service-card.calendly-featured {
+    border-color: var(--accent-purple);
+    background: linear-gradient(135deg, rgba(132, 66, 255, 0.05) 0%, rgba(255, 62, 181, 0.03) 100%);
+}
+
+.calendly-service-icon {
+    width: 56px;
+    height: 56px;
+    background: linear-gradient(135deg, var(--accent-purple) 0%, var(--accent-pink) 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 24px;
+    color: white;
+}
+
+.calendly-service-icon svg {
+    width: 28px;
+    height: 28px;
+}
+
+.calendly-service-card h3 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: var(--text-primary);
+}
+
+.calendly-service-card p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.calendly-feature-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.calendly-feature-list li {
+    padding: 8px 0 8px 28px;
+    position: relative;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.calendly-feature-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--accent-purple);
+    font-weight: 800;
+    font-size: 16px;
 }
 
 /* Digital Features */
