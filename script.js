@@ -53,3 +53,84 @@ window.addEventListener('scroll', () => {
         }
     });
 });
+
+// Typing effect for ODY title
+document.addEventListener('DOMContentLoaded', function() {
+    // First, type the main gradient text
+    const typedMain = new Typed('.typed-text-ody', {
+        strings: ['Tout ce dont votre commerce a besoin,'],
+        typeSpeed: 40,
+        showCursor: false,
+        onComplete: (self) => {
+            // After main text is complete, type the subtitle
+            const typedSubtitle = new Typed('.typed-subtitle-ody', {
+                strings: ['en un seul outil'],
+                typeSpeed: 40,
+                showCursor: true,
+                cursorChar: '_',
+                loop: false
+            });
+        }
+    });
+});
+
+// Blur Text Animation
+document.addEventListener('DOMContentLoaded', function() {
+    const blurTextElements = document.querySelectorAll('.blur-text-animated');
+
+    blurTextElements.forEach(element => {
+        const text = element.getAttribute('data-text');
+        const words = text.split(' ');
+        element.innerHTML = '';
+
+        words.forEach((word, index) => {
+            const span = document.createElement('span');
+            span.classList.add('word');
+            span.textContent = word;
+            span.style.animationDelay = `${index * 0.2}s`;
+            element.appendChild(span);
+        });
+    });
+
+    // Trigger animation when element comes into view
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+            }
+        });
+    }, { threshold: 0.1 });
+
+    blurTextElements.forEach(element => {
+        observer.observe(element);
+    });
+});
+
+// Scroll Stack Effect for Stats Cards
+window.addEventListener('scroll', () => {
+    // Disable on mobile
+    if (window.innerWidth <= 768) return;
+
+    const statItems = document.querySelectorAll('.ody-stat-item');
+    const banner = document.querySelector('.ody-stats-banner');
+
+    if (!banner) return;
+
+    const bannerRect = banner.getBoundingClientRect();
+    const scrollProgress = Math.max(0, Math.min(1, (window.innerHeight - bannerRect.top) / window.innerHeight));
+
+    statItems.forEach((item, index) => {
+        const itemRect = item.getBoundingClientRect();
+        const isStuck = itemRect.top <= 120 + (index * 10);
+
+        if (isStuck) {
+            const scale = 1 - (index * 0.02);
+            const opacity = 1 - (index * 0.1);
+            item.style.transform = `scale(${scale})`;
+            item.style.opacity = opacity;
+        } else {
+            item.style.transform = 'scale(1)';
+            item.style.opacity = '1';
+        }
+    });
+});
