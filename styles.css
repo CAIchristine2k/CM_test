@@ -63,7 +63,7 @@ body {
 }
 
 .nav a {
-    color: var(--text-secondary);
+    color: var(--text-primary);
     text-decoration: none;
     font-weight: 500;
     font-size: 15px;
@@ -71,7 +71,7 @@ body {
 }
 
 .nav a:hover {
-    color: var(--text-primary);
+    color: var(--accent-purple);
 }
 
 /* Buttons */
@@ -117,7 +117,14 @@ body {
 .hero {
     padding: 160px 0 120px;
     text-align: center;
-    background: radial-gradient(ellipse at top, rgba(132, 66, 255, 0.08) 0%, transparent 60%);
+    background: #FFFFFF;
+}
+
+.hero-logo {
+    margin: 0 auto 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .hero-title {
@@ -167,46 +174,6 @@ body {
     flex-wrap: wrap;
 }
 
-.hero-benefits {
-    display: flex;
-    gap: 32px;
-    justify-content: center;
-    flex-wrap: wrap;
-    margin-top: 48px;
-    max-width: 900px;
-    margin-left: auto;
-    margin-right: auto;
-}
-
-.hero-benefit-item {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    background: rgba(255, 255, 255, 0.8);
-    border: 2px solid var(--border-color);
-    border-radius: 12px;
-    padding: 16px 24px;
-    transition: all 0.3s;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
-}
-
-.hero-benefit-item:hover {
-    transform: translateY(-4px);
-    border-color: var(--accent-purple);
-    box-shadow: 0 8px 24px rgba(132, 66, 255, 0.15);
-}
-
-.hero-benefit-icon {
-    font-size: 24px;
-    line-height: 1;
-}
-
-.hero-benefit-item span {
-    font-size: 15px;
-    font-weight: 600;
-    color: var(--text-primary);
-    white-space: nowrap;
-}
 
 .ecom-btn {
     display: inline-flex;
@@ -460,8 +427,9 @@ body {
 }
 
 .pricing-table th.feature-column {
-    text-align: left;
+    text-align: center;
     min-width: 250px;
+    font-size: 18px;
 }
 
 .pricing-table td {
@@ -508,7 +476,7 @@ body {
 }
 
 .badge.alacarte {
-    background: linear-gradient(135deg, var(--accent-purple) 0%, var(--accent-pink) 100%);
+    background: linear-gradient(135deg, #4A90E2 0%, var(--accent-purple) 100%);
     color: white;
 }
 
@@ -595,6 +563,18 @@ body {
     background: linear-gradient(135deg, rgba(132, 66, 255, 0.05) 0%, rgba(255, 62, 181, 0.03) 100%);
 }
 
+.package-card.premium-package {
+    border-color: var(--accent-gold);
+    border-width: 3px;
+    background: linear-gradient(135deg, rgba(255, 191, 0, 0.05) 0%, rgba(255, 191, 0, 0.02) 100%);
+    box-shadow: 0 4px 16px rgba(255, 191, 0, 0.2);
+}
+
+.package-card.premium-package:hover {
+    border-color: var(--accent-gold);
+    box-shadow: 0 16px 48px rgba(255, 191, 0, 0.3);
+}
+
 .popular-badge {
     position: absolute;
     top: -12px;
@@ -611,6 +591,7 @@ body {
     font-size: 28px;
     font-weight: 800;
     margin-bottom: 16px;
+    text-align: center;
 }
 
 .package-price {
@@ -618,17 +599,137 @@ body {
     font-weight: 800;
     color: var(--accent-gold);
     margin-bottom: 16px;
+    display: inline-block;
+    white-space: nowrap;
+}
+
+.premium-package .package-price {
+    font-size: 32px;
 }
 
 .package-price span {
-    font-size: 20px;
+    font-size: 16px;
     color: var(--text-secondary);
+    font-weight: 400;
+    display: inline;
+    margin-left: 8px;
+    white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+    .package-price {
+        font-size: 32px;
+        white-space: normal;
+    }
+
+    .package-price span {
+        font-size: 14px;
+    }
 }
 
 .package-description {
     color: var(--text-secondary);
-    margin-bottom: 32px;
+    margin-bottom: 24px;
     line-height: 1.6;
+}
+
+.package-features {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.package-features li {
+    padding: 12px 0;
+    padding-left: 32px;
+    position: relative;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.package-features li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--accent-purple);
+    font-weight: 800;
+    font-size: 18px;
+}
+
+/* Maintenance Section */
+.maintenance-section {
+    margin-top: 64px;
+}
+
+.maintenance-card {
+    background: var(--bg-card);
+    border: 2px solid var(--accent-gold);
+    border-radius: 16px;
+    padding: 40px;
+    max-width: 800px;
+    margin: 0 auto;
+    transition: all 0.3s;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.maintenance-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 40px rgba(255, 191, 0, 0.2);
+}
+
+.maintenance-header {
+    margin-bottom: 24px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.maintenance-header h3 {
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 16px;
+}
+
+.maintenance-price {
+    font-size: 40px;
+    font-weight: 800;
+    color: var(--accent-gold);
+}
+
+.maintenance-price span {
+    font-size: 18px;
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+.maintenance-description {
+    color: var(--text-secondary);
+    margin-bottom: 24px;
+    line-height: 1.6;
+}
+
+.maintenance-features {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.maintenance-features li {
+    padding: 12px 0;
+    padding-left: 32px;
+    position: relative;
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.maintenance-features li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--accent-gold);
+    font-weight: 800;
+    font-size: 18px;
 }
 
 .btn-package {
@@ -882,6 +983,7 @@ body {
     font-weight: 800;
     color: var(--text-primary);
     line-height: 1.2;
+    text-align: center;
 }
 
 .cm-price span {
