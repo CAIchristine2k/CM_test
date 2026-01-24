@@ -9,9 +9,50 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <style>
+        .language-separator {
+            padding: 60px 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            text-align: center;
+            margin: 80px 0;
+        }
+        .language-separator h2 {
+            color: white;
+            font-size: 42px;
+            font-weight: 700;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        .language-selector {
+            margin-left: 20px;
+        }
+        .language-selector select {
+            padding: 8px 12px;
+            border: 1px solid rgba(139, 92, 246, 0.3);
+            border-radius: 8px;
+            background: rgba(139, 92, 246, 0.1);
+            color: inherit;
+            font-size: 14px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .language-selector select:hover {
+            border-color: rgba(139, 92, 246, 0.6);
+            background: rgba(139, 92, 246, 0.2);
+        }
+        .language-selector select:focus {
+            outline: none;
+            border-color: #8B5CF6;
+        }
+    </style>
 </head>
 <body>
-    <!-- Header -->
+    <!-- ========================================= -->
+    <!-- VERSION FRANÇAISE -->
+    <!-- ========================================= -->
+
+    <!-- Header Français -->
     <header class="header">
         <div class="container">
             <div class="header-content">
@@ -19,16 +60,27 @@
                     <img src="logoody.svg" alt="ODY PRO" width="80" height="80">
                 </div>
                 <nav class="nav">
-                    <a href="#offres">Offres</a>
-                    <a href="#fonctionnalites">Fonctionnalités</a>
                     <a href="#tarifs">Tarifs</a>
+                    <a href="#fonctionnalites">Fonctionnalités</a>
+                    <a href="#offres">Sites Internet</a>
+                    <a href="#community">Community Management</a>
+                    <div class="language-selector">
+                        <select onchange="window.location.href=this.value">
+                            <option value="#fr-version" selected>🇫🇷 Français</option>
+                            <option value="index-en.html">🇬🇧 English</option>
+                            <option value="#zh-version">🇨🇳 中文</option>
+                            <option value="index-it.html">🇮🇹 Italiano</option>
+                            <option value="index-de.html">🇩🇪 Deutsch</option>
+                            <option value="index-ar.html">🇸🇦 العربية</option>
+                        </select>
+                    </div>
                 </nav>
             </div>
         </div>
     </header>
 
     <!-- Hero Section -->
-    <section class="hero">
+    <section id="fr-version" class="hero">
         <div class="container">
             <div class="hero-content">
                 <div class="hero-logo">
@@ -45,7 +97,7 @@
     <!-- Tableau unifié des tarifs -->
     <section id="tarifs" class="comparison-table">
         <div class="container">
-            <h2 class="section-title blur-text-animated" data-text="Grille tarifaire ODY"></h2>
+            <h2 class="section-title blur-text-animated" data-text="Grille tarifaire ODY">Grille tarifaire ODY</h2>
 
             <div class="table-wrapper">
                 <table class="pricing-table">
@@ -514,7 +566,7 @@
 
 
     <!-- Community Management -->
-    <section class="community-management">
+    <section id="community" class="community-management">
         <div class="container">
             <h2 class="section-title">Community Management</h2>
 
@@ -745,6 +797,767 @@
             </div>
             <div class="footer-bottom">
                 <p>&copy; 2024 ODY PRO. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========================================= -->
+    <!-- SÉPARATEUR DE LANGUE -->
+    <!-- ========================================= -->
+
+    <div class="language-separator">
+        <h2>🇨🇳 中文版本 CHINESE VERSION</h2>
+    </div>
+
+    <!-- ========================================= -->
+    <!-- VERSION CHINOISE (中文版) -->
+    <!-- ========================================= -->
+
+    <!-- Header Chinois -->
+    <header id="zh-version" class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="logoody.svg" alt="ODY PRO" width="80" height="80">
+                </div>
+                <nav class="nav">
+                    <a href="#tarifs-zh">价格</a>
+                    <a href="#fonctionnalites-zh">功能</a>
+                    <a href="#offres-zh">网站建设</a>
+                    <a href="#community-zh">社交媒体管理</a>
+                    <div class="language-selector">
+                        <select onchange="window.location.href=this.value">
+                            <option value="#fr-version">🇫🇷 Français</option>
+                            <option value="index-en.html">🇬🇧 English</option>
+                            <option value="#zh-version" selected>🇨🇳 中文</option>
+                            <option value="index-it.html">🇮🇹 Italiano</option>
+                            <option value="index-de.html">🇩🇪 Deutsch</option>
+                            <option value="index-ar.html">🇸🇦 العربية</option>
+                        </select>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section ZH -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-logo">
+                    <img src="logoody.svg" alt="ODY PRO" width="120" height="120">
+                </div>
+                <h1 class="hero-title">
+                    <span class="gradient-text">一体化解决方案</span><br>
+                    助力您的商业增长
+                </h1>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tableau unifié des tarifs ZH -->
+    <section id="tarifs-zh" class="comparison-table">
+        <div class="container">
+            <h2 class="section-title blur-text-animated" data-text="ODY 价格方案">ODY 价格方案</h2>
+
+            <div class="table-wrapper">
+                <table class="pricing-table">
+                    <thead>
+                        <tr>
+                            <th class="feature-column">方案 & 服务</th>
+                            <th>
+                                <span class="badge alacarte">价格</span><br>
+                                <span class="price">单点选择</span>
+                            </th>
+                            <th class="highlight-column">
+                                <span class="badge diamond">高级版</span><br>
+                                <span class="price">99 €/月</span><br>
+                                <span class="small">1年承诺</span>
+                            </th>
+                            <th class="highlight-column premium">
+                                <span class="badge ultim">旗舰版</span><br>
+                                <span class="price">1 500 €/月</span><br>
+                                <span class="small">1年承诺</span>
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Section 1: Fonctionnalités -->
+                        <tr class="section-separator">
+                            <td colspan="4"><strong>功能 – 每月订阅价格 <span class="small">不含税</span></strong></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">供应商合作伙伴</td>
+                            <td><span class="check">✓</span></td>
+                            <td class="highlight-column"><span class="check">✓</span></td>
+                            <td class="highlight-column premium"><span class="check">✓</span></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">数据统计 & 分析</td>
+                            <td><span class="check">✓</span></td>
+                            <td class="highlight-column"><span class="check">✓</span></td>
+                            <td class="highlight-column premium"><span class="check">✓</span></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">在线下单自提</td>
+                            <td>19,90 €/月</td>
+                            <td class="highlight-column"><span class="check">✓</span></td>
+                            <td class="highlight-column premium"><span class="check">✓</span></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">在线预订</td>
+                            <td>19,90 €/月</td>
+                            <td class="highlight-column"><span class="check">✓</span></td>
+                            <td class="highlight-column premium"><span class="check">✓</span></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">扫码点餐</td>
+                            <td>19,90 €/月</td>
+                            <td class="highlight-column"><span class="check">✓</span></td>
+                            <td class="highlight-column premium"><span class="check">✓</span></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">数字会员卡</td>
+                            <td>19,90 €/月</td>
+                            <td class="highlight-column"><span class="check">✓</span></td>
+                            <td class="highlight-column premium"><span class="check">✓</span></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">抽奖 / 竞赛活动</td>
+                            <td>19,90 €/月</td>
+                            <td class="highlight-column"><span class="check">✓</span></td>
+                            <td class="highlight-column premium"><span class="check">✓</span></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">
+                                AI 智能客服<br>
+                                <span class="small">设置费用另议</span>
+                            </td>
+                            <td>19,90 €/月</td>
+                            <td class="highlight-column"><span class="check">✓</span></td>
+                            <td class="highlight-column premium"><span class="check">✓</span></td>
+                        </tr>
+
+                        <!-- Section 2: Sites internet pro -->
+                        <tr class="section-separator">
+                            <td colspan="4"><strong>网站建设 <span class="small">不含税</span></strong></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">
+                                基础版网站<br>
+                                <span class="small">设置费用</span>
+                            </td>
+                            <td>380 €</td>
+                            <td class="highlight-column"><span class="check">✓</span></td>
+                            <td class="highlight-column premium"><span class="check">✓</span></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">
+                                高级版网站<br>
+                                <span class="small">设置费用</span>
+                            </td>
+                            <td>980 €</td>
+                            <td class="highlight-column">500 €</td>
+                            <td class="highlight-column premium"><span class="check">✓</span></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">网站维护 & 技术支持</td>
+                            <td>19,90 €/月</td>
+                            <td class="highlight-column"><span class="check">✓</span></td>
+                            <td class="highlight-column premium"><span class="check">✓</span></td>
+                        </tr>
+
+                        <!-- Section 3: Community Management -->
+                        <tr class="section-separator">
+                            <td colspan="4"><strong>社交媒体管理 <span class="small">不含税</span></strong> <span class="small">* 不包含网红合作费用</span></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">基础套餐</td>
+                            <td>799 €/月</td>
+                            <td class="highlight-column">599 €/月</td>
+                            <td class="highlight-column premium"><span class="check">✓</span></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">高级套餐</td>
+                            <td>1 499 €/月</td>
+                            <td class="highlight-column">1 299 €/月</td>
+                            <td class="highlight-column premium"><span class="check">✓</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fonctionnalités Section ZH -->
+    <section id="fonctionnalites-zh" class="features-section">
+        <div class="container">
+            <h2 class="features-main-title">我们的功能</h2>
+            <h3 class="features-subtitle">专为助力您的商业增长而设计</h3>
+
+            <div class="features-cards-grid">
+                <!-- Card 1 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/reservation.svg" alt="Reservations">
+                    </div>
+                    <h4 class="feature-title">餐桌预订</h4>
+                    <p class="feature-description">智能预订系统,实时显示空位,自动发送确认信息,轻松管理客户。</p>
+                    <ul class="feature-list">
+                        <li>实时空位查询</li>
+                        <li>客户偏好跟踪</li>
+                        <li>自动确认邮件</li>
+                        <li>候补名单管理</li>
+                        <li>爽约防护</li>
+                    </ul>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/click.svg" alt="Click & Collect">
+                    </div>
+                    <h4 class="feature-title">在线下单自提</h4>
+                    <p class="feature-description">简化自提订单流程,支持时间规划、消息通知和高效订单追踪。</p>
+                    <ul class="feature-list">
+                        <li>集成自提时间规划</li>
+                        <li>客户通知提醒</li>
+                        <li>订单准备状态跟踪</li>
+                        <li>员工工作流管理</li>
+                        <li>库存管理</li>
+                    </ul>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/statistique.svg" alt="Statistics">
+                    </div>
+                    <h4 class="feature-title">数据统计 & 分析</h4>
+                    <p class="feature-description">通过清晰易懂的数据洞察,精准掌控业务发展。</p>
+                    <ul class="feature-list">
+                        <li>实时业绩追踪</li>
+                        <li>销售与行为分析</li>
+                        <li>简洁清晰的核心指标</li>
+                        <li>数据驱动决策支持</li>
+                        <li>持续优化业务表现</li>
+                    </ul>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/qrcode.svg" alt="QR Code">
+                    </div>
+                    <h4 class="feature-title">扫码点餐</h4>
+                    <p class="feature-description">非接触式餐桌服务,客户扫描二维码即可浏览菜单并即时下单。</p>
+                    <ul class="feature-list">
+                        <li>扫码下单技术</li>
+                        <li>数字化菜单展示</li>
+                        <li>实时订单追踪</li>
+                        <li>支付系统集成</li>
+                        <li>后厨系统对接</li>
+                    </ul>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/qrcode.svg" alt="Roulette QR Code">
+                    </div>
+                    <h4 class="feature-title">趣味转盘 – Google 评价</h4>
+                    <p class="feature-description">通过趣味互动体验,将每位满意的顾客转化为 Google 好评。</p>
+                    <ul class="feature-list">
+                        <li>收银台或餐桌扫码</li>
+                        <li>可定制数字转盘</li>
+                        <li>快速增加评价数量</li>
+                        <li>提升 Google 可见度</li>
+                        <li>直接跳转至 Google 评价页面</li>
+                    </ul>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/cartefidelité.svg" alt="Loyalty card">
+                    </div>
+                    <h4 class="feature-title">数字会员卡</h4>
+                    <p class="feature-description">通过简单、现代、高效的数字化系统,无需实体卡即可留住您的客户。</p>
+                    <ul class="feature-list">
+                        <li>100% 数字化会员卡</li>
+                        <li>自动积分累积</li>
+                        <li>可定制奖励机制</li>
+                        <li>提升复购频率</li>
+                        <li>忠诚客户追踪</li>
+                    </ul>
+                </div>
+
+                <!-- Card 7 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/chatbot.svg" alt="AI Chatbot">
+                    </div>
+                    <h4 class="feature-title">AI 智能客服</h4>
+                    <p class="feature-description">24/7 全天候智能助手,自动回答客户问题,处理常见咨询。</p>
+                    <ul class="feature-list">
+                        <li>自动回答常见问题</li>
+                        <li>实时信息查询</li>
+                        <li>减少来电和消息量</li>
+                        <li>提升客户体验</li>
+                        <li>根据业务需求定制</li>
+                    </ul>
+                </div>
+
+                <!-- Card 8 -->
+                <div class="feature-card">
+                    <div class="coming-soon-badge">即将推出</div>
+                    <div class="feature-icon">
+                        <img src="images/jeux.svg" alt="Games">
+                    </div>
+                    <h4 class="feature-title">抽奖 & 竞赛活动</h4>
+                    <p class="feature-description">通过吸引人的营销活动,激活社群互动并提升品牌曝光。</p>
+                    <ul class="feature-list">
+                        <li>创建定制化竞赛活动</li>
+                        <li>自动化抽奖</li>
+                        <li>收集客户联系方式</li>
+                        <li>提升用户参与度</li>
+                        <li>社交媒体营销利器</li>
+                    </ul>
+                </div>
+
+                <!-- Card 9 -->
+                <div class="feature-card">
+                    <div class="coming-soon-badge">即将推出</div>
+                    <div class="feature-icon">
+                        <img src="images/partenariat.svg" alt="Partnerships">
+                    </div>
+                    <h4 class="feature-title">供应商合作伙伴</h4>
+                    <p class="feature-description">享受预先谈判的合作伙伴优惠,降低成本,最大化盈利能力。</p>
+                    <ul class="feature-list">
+                        <li>获取优惠协商价格</li>
+                        <li>严选可靠合作伙伴</li>
+                        <li>最佳性价比</li>
+                        <li>节省寻找时间</li>
+                        <li>直接降低供应成本</li>
+                    </ul>
+                </div>
+
+                <!-- Card 10 -->
+                <div class="feature-card">
+                    <div class="coming-soon-badge">即将推出</div>
+                    <div class="feature-icon">
+                        <img src="images/affiliation.svg" alt="Influencer Affiliation">
+                    </div>
+                    <h4 class="feature-title">网红合作推广</h4>
+                    <p class="feature-description">通过与适合您业务的内容创作者合作,扩大曝光并提升销量。</p>
+                    <ul class="feature-list">
+                        <li>精准匹配目标网红</li>
+                        <li>基于效果的分成系统</li>
+                        <li>提升曝光度和知名度</li>
+                        <li>简单、规范、可衡量的合作</li>
+                        <li>精准流量获取</li>
+                    </ul>
+                </div>
+
+                <!-- Card 11 -->
+                <div class="feature-card">
+                    <div class="coming-soon-badge">即将推出</div>
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Panier repas / Bento box -->
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="
+                                M7 6
+                                H17
+                                C18.1046 6 19 6.8954 19 8
+                                V19
+                                C19 20.1046 18.1046 21 17 21
+                                H7
+                                C5.8954 21 5 20.1046 5 19
+                                V8
+                                C5 6.8954 5.8954 6 7 6
+                                Z
+
+                                M5 10
+                                H19
+                                V11
+                                H5
+                                V10
+                                Z
+
+                                M11.5 11
+                                H12.5
+                                V21
+                                H11.5
+                                V11
+                                Z
+
+                                M7 3
+                                H17
+                                V6
+                                H16
+                                V4
+                                H8
+                                V6
+                                H7
+                                V3
+                                Z
+                            " fill="#8B5CF6"/>
+
+                            <!-- Compartiments bento (détails simples) -->
+                            <path d="M6.8 12.6H10.6V15.6H6.8V12.6Z" fill="#8B5CF6" opacity="0.55"/>
+                            <path d="M13.4 12.6H17.2V15.6H13.4V12.6Z" fill="#8B5CF6" opacity="0.55"/>
+                            <path d="M6.8 16.4H10.6V19.4H6.8V16.4Z" fill="#8B5CF6" opacity="0.35"/>
+                        </svg>
+                    </div>
+                    <h4 class="feature-title">临期食品特惠销售</h4>
+                    <p class="feature-description">将未售出商品转化为收益,同时吸引注重性价比和环保的新客户。</p>
+                    <ul class="feature-list">
+                        <li>临期商品折扣销售</li>
+                        <li>减少食物浪费</li>
+                        <li>创造额外营收</li>
+                        <li>简单快捷的套餐管理</li>
+                        <li>树立环保责任形象</li>
+                    </ul>
+                </div>
+
+                <!-- Card 12 -->
+                <div class="feature-card">
+                    <div class="coming-soon-badge">即将推出</div>
+                    <div class="feature-icon">
+                        <img src="images/billet.svg" alt="Event ticketing">
+                    </div>
+                    <h4 class="feature-title">活动票务销售</h4>
+                    <p class="feature-description">
+                        直接在平台上创建、推广并销售活动门票,吸引客流,激活社群。
+                    </p>
+                    <ul class="feature-list">
+                        <li>在线活动创建和票务销售</li>
+                        <li>活动管理(日期、配额、定价)</li>
+                        <li>安全支付与数字门票</li>
+                        <li>自动向本地用户推广</li>
+                        <li>提升到店率和营收</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Website Packages ZH -->
+    <section id="offres-zh" class="website-packages">
+        <div class="container">
+            <h2 class="section-title">网站建设方案</h2>
+
+            <div class="packages-grid">
+                <!-- Offre 1 -->
+                <div class="package-card">
+                    <div class="package-header">
+                        <h3>基础版网站</h3>
+                        <div class="package-price">380 € <span>不含税</span></div>
+                    </div>
+                    <p class="package-description">
+                        快速建立您的在线形象,清晰、现代、高效。
+                    </p>
+                    <ul class="package-features">
+                        <li>现代响应式展示网站</li>
+                        <li>简单定制</li>
+                        <li>整合您的内容(文本、图片、相册)</li>
+                    </ul>
+                </div>
+
+                <!-- Offre 2 -->
+                <div class="package-card featured">
+                    <div class="popular-badge">最受欢迎</div>
+                    <div class="package-header">
+                        <h3>高级版网站</h3>
+                        <div class="package-price">980 € <span>不含税</span></div>
+                    </div>
+                    <p class="package-description">
+                        全定制的高端数字化解决方案,提升品牌形象,增强客户信任,支持业务增长。
+                    </p>
+                    <ul class="package-features">
+                        <li>现代多页面响应式网站</li>
+                        <li>100% 定制设计</li>
+                        <li>整合您的内容(文本、图片、相册)</li>
+                        <li>动态网站动画效果</li>
+                        <li>Google SEO 优化,提升可见度</li>
+                    </ul>
+                </div>
+
+                <!-- Offre 3 -->
+                <div class="package-card premium-package">
+                    <div class="premium-badge">旗舰定制</div>
+                    <div class="package-header">
+                        <h3>定制报价</h3>
+                    </div>
+                    <p class="package-description">
+                        高端数字化解决方案,完全量身定制,提供无限功能和可能性,助力项目长期发展。
+                    </p>
+                    <ul class="package-features">
+                        <li>根据需求完全定制开发</li>
+                        <li>适配业务的专属功能</li>
+                        <li>战略支持与专属项目管理</li>
+                        <li>电商网站建设</li>
+                        <li>2D 或 3D 特效</li>
+                        <li>深度 SEO 优化,实现持久排名</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Maintenance -->
+            <div class="maintenance-section">
+                <div class="maintenance-card">
+                    <div class="maintenance-header">
+                        <h3>持续维护 & 技术支持</h3>
+                        <div class="maintenance-price">19,90 € <span>/ 月</span></div>
+                    </div>
+                    <p class="maintenance-description">
+                        我们负责技术管理,让您专注于业务本身。
+                    </p>
+                    <ul class="maintenance-features">
+                        <li>域名管理</li>
+                        <li>安全托管与网站监控</li>
+                        <li>定期技术更新</li>
+                        <li>快速响应和持续协助</li>
+                        <li>包含小型调整和修改</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Community Management ZH -->
+    <section id="community-zh" class="community-management">
+        <div class="container">
+            <h2 class="section-title">社交媒体管理</h2>
+
+            <div class="cm-grid">
+                <div class="cm-card">
+                    <div class="cm-header">
+                        <span class="cm-badge essential">基础套餐</span>
+                        <div class="cm-price">799 € <span>不含税 / 月</span></div>
+                    </div>
+                    <ul class="cm-features">
+                        <li>Instagram & TikTok 账号管理</li>
+                        <li>专业照片 & 视频拍摄</li>
+                        <li>每月 10-15 条内容(帖子、短视频)</li>
+                        <li>清晰一致的品牌内容策略</li>
+                        <li>1-2 个网红合作提案(费用另计)</li>
+                    </ul>
+                </div>
+
+                <div class="cm-card premium-cm">
+                    <div class="cm-header">
+                        <span class="cm-badge premium">高级套餐</span>
+                        <div class="cm-price">1 499 € <span>不含税 / 月</span></div>
+                    </div>
+                    <ul class="cm-features">
+                        <li>Instagram & TikTok 账号管理</li>
+                        <li>高端专业照片 & 视频拍摄</li>
+                        <li>每月 20-25 条内容(帖子、短视频)</li>
+                        <li>进阶社交媒体营销策略</li>
+                        <li>2-4 个精准网红合作提案(费用另计)</li>
+                        <li>持续分析和性能优化</li>
+                        <li>详细月度报告(数据、趋势、建议)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Value Proposition ZH -->
+    <section class="value-prop">
+        <div class="container">
+            <div class="value-content">
+                <h2 class="section-title">为商家而生,<br>由行业专家打造</h2>
+                <p class="section-description">
+                    ODY PRO 助力商家吸引更多客户、提升销量、
+                    自动化数字化运营——无需复杂操作。
+                </p>
+
+                <div class="value-list">
+                    <div class="value-item">
+                        <div class="value-check">✓</div>
+                        <div class="value-text">
+                            <h4>被本地客户轻松找到</h4>
+                            <p>包含本地 SEO 优化和 Google 排名提升</p>
+                        </div>
+                    </div>
+
+                    <div class="value-item">
+                        <div class="value-check">✓</div>
+                        <div class="value-text">
+                            <h4>自动化运营,避免时间浪费</h4>
+                            <p>自动化预订、订单和管理流程</p>
+                        </div>
+                    </div>
+
+                    <div class="value-item">
+                        <div class="value-check">✓</div>
+                        <div class="value-text">
+                            <h4>留住客户,提升复购频率</h4>
+                            <p>集成数字会员卡和竞赛活动</p>
+                        </div>
+                    </div>
+
+                    <div class="value-item">
+                        <div class="value-check">✓</div>
+                        <div class="value-text">
+                            <h4>专注业务,无需操心技术</h4>
+                            <p>维护和更新由我们全权负责</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ODY Presentation Section ZH -->
+    <section class="ody-presentation">
+        <div class="container">
+            <div class="ody-presentation-grid">
+                <!-- Left Column -->
+                <div class="ody-left-column">
+                    <div class="ody-why-section">
+                        <h3 class="ody-section-title">为什么商家选择 ODY?</h3>
+
+                        <div class="ody-reasons-grid">
+                            <div class="ody-reason-card">
+                                <div class="ody-reason-number">01</div>
+                                <h4>本地曝光优化</h4>
+                                <p>通过高效精准的数字化形象吸引更多客户</p>
+                            </div>
+
+                            <div class="ody-reason-card">
+                                <div class="ody-reason-number">02</div>
+                                <h4>转化 & 留存</h4>
+                                <p>强大的工具将访客转化为忠实客户</p>
+                            </div>
+
+                            <div class="ody-reason-card">
+                                <div class="ody-reason-number">03</div>
+                                <h4>简化管理</h4>
+                                <p>直观、自动化的平台每天为您节省时间</p>
+                            </div>
+
+                            <div class="ody-reason-card">
+                                <div class="ody-reason-number">04</div>
+                                <h4>完整解决方案</h4>
+                                <p>清晰实惠的方案,整合所有必备工具</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column -->
+                <div class="ody-right-column">
+                    <div class="ody-intro">
+                        <h1 class="ody-main-title">
+                            <span class="gradient-text-ody typed-text-ody"></span><br>
+                            <span class="typed-subtitle-ody"></span>
+                        </h1>
+                        <p class="ody-lead">
+                            ODY 将商家的可见度、管理和客户忠诚度集中在一个高效实惠的平台上
+                        </p>
+                    </div>
+
+                    <div class="ody-stats-banner">
+                        <div class="ody-stat-item">
+                            <div class="ody-stat-number">+50%</div>
+                            <div class="ody-stat-label">在线曝光</div>
+                        </div>
+                        <div class="ody-stat-item">
+                            <div class="ody-stat-number">24/7</div>
+                            <div class="ody-stat-label">全天候</div>
+                        </div>
+                        <div class="ody-stat-item">
+                            <div class="ody-stat-number">-70%</div>
+                            <div class="ody-stat-label">管理时间</div>
+                        </div>
+                        <div class="ody-stat-item">
+                            <div class="ody-stat-number">1</div>
+                            <div class="ody-stat-label">一站式解决方案</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conclusion Section ZH -->
+    <section class="conclusion-section">
+        <div class="container">
+            <div class="ody-impact">
+                <h3 class="ody-impact-title">一个工具,真正的成效</h3>
+                <p class="ody-impact-description">
+                    ODY 将您的在线形象转化为增长引擎——无需复杂操作,无需高昂预算。
+                </p>
+
+                <div class="ody-benefits-list">
+                    <div class="ody-benefit-item">
+                        <svg class="ody-benefit-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9 11L12 14L22 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M21 12V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span class="ody-benefit-text">更高曝光</span>
+                    </div>
+                    <div class="ody-benefit-item">
+                        <svg class="ody-benefit-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9 11L12 14L22 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M21 12V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span class="ody-benefit-text">更多客户</span>
+                    </div>
+                    <div class="ody-benefit-item">
+                        <svg class="ody-benefit-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9 11L12 14L22 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M21 12V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span class="ody-benefit-text">更少管理</span>
+                    </div>
+                    <div class="ody-benefit-item">
+                        <svg class="ody-benefit-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9 11L12 14L22 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M21 12V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span class="ody-benefit-text">成本可控</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer ZH -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="logoody.svg" alt="ODY PRO" width="50" height="50">
+                    <p>助力商业增长的一体化解决方案</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>产品</h4>
+                        <a href="#fonctionnalites-zh">功能</a>
+                        <a href="#tarifs-zh">价格</a>
+                        <a href="#offres-zh">方案</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>支持</h4>
+                        <a href="#contact">联系我们</a>
+                        <a href="#">文档</a>
+                        <a href="#">常见问题</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>法律</h4>
+                        <a href="#">法律声明</a>
+                        <a href="#">服务条款</a>
+                        <a href="#">隐私政策</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ODY PRO. 版权所有。</p>
             </div>
         </div>
     </footer>
