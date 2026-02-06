@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ODY PRO - The all-in-one solution to grow your business</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <style>
+        .language-separator {
+            padding: 60px 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            text-align: center;
+            margin: 80px 0;
+        }
+        .language-separator h2 {
+            color: white;
+            font-size: 42px;
+            font-weight: 700;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        .language-selector {
+            margin-left: 20px;
+        }
+        .language-selector select {
+            padding: 8px 12px;
+            border: 1px solid rgba(139, 92, 246, 0.3);
+            border-radius: 8px;
+            background: rgba(139, 92, 246, 0.1);
+            color: inherit;
+            font-size: 14px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .language-selector select:hover {
+            border-color: rgba(139, 92, 246, 0.6);
+            background: rgba(139, 92, 246, 0.2);
+        }
+        .language-selector select:focus {
+            outline: none;
+            border-color: #8B5CF6;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="logoody.svg" alt="ODY PRO" width="80" height="80">
+                </div>
+                <nav class="nav">
+                    <a href="#tarifs">Pricing</a>
+                    <a href="#fonctionnalites">Features</a>
+                    <a href="#offres">Websites</a>
+                    <a href="#community">Social Media</a>
+                    <div class="language-selector">
+                        <select onchange="window.location.href=this.value">
+                            <option value="index.html">&#x1F1EB;&#x1F1F7; Fran&ccedil;ais</option>
+                            <option value="index-en.html" selected>&#x1F1EC;&#x1F1E7; English</option>
+                            <option value="index.html#zh-version">&#x1F1E8;&#x1F1F3; &#x4E2D;&#x6587;</option>
+                            <option value="index-it.html">&#x1F1EE;&#x1F1F9; Italiano</option>
+                            <option value="index-de.html">&#x1F1E9;&#x1F1EA; Deutsch</option>
+                            <option value="index-ar.html">&#x1F1F8;&#x1F1E6; &#x627;&#x644;&#x639;&#x631;&#x628;&#x64A;&#x629;</option>
+                        </select>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-logo">
+                    <img src="logoody.svg" alt="ODY PRO" width="120" height="120">
+                </div>
+                <h1 class="hero-title">
+                    <span class="gradient-text">The all-in-one solution</span><br>
+                    to grow your business
+                </h1>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Table -->
+    <section id="tarifs" class="comparison-table">
+        <div class="container">
+            <h2 class="section-title blur-text-animated" data-text="ODY Pricing">ODY Pricing</h2>
+
+            <div class="table-wrapper">
+                <table class="pricing-table">
+                    <thead>
+                        <tr>
+                            <th class="feature-column">Offers &amp; Services</th>
+                            <th>
+                                <span class="badge alacarte">Price</span><br>
+                                <span class="price">A la carte</span>
+                            </th>
+                            <th class="highlight-column">
+                                <span class="badge diamond">Premium</span><br>
+                                <span class="price">99 &euro;/month</span><br>
+                                <span class="small">1-year commitment</span><br>
+                                <span class="small">Setup fee 159&euro;</span>
+                            </th>
+                            <th class="highlight-column premium">
+                                <span class="badge ultim">Ultimate</span><br>
+                                <span class="price">800 &euro;/month</span><br>
+                                <span class="small">1-year commitment</span><br>
+                                <span class="small">Setup fee 159&euro;</span>
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Section 1: Features -->
+                        <tr class="section-separator">
+                            <td colspan="4"><strong>FEATURES &ndash; Monthly subscription price <span class="small">excl. VAT</span></strong></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Supplier partnerships</td>
+                            <td><span class="check">&check;</span></td>
+                            <td class="highlight-column"><span class="check">&check;</span></td>
+                            <td class="highlight-column premium"><span class="check">&check;</span></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Statistics &amp; Analytics</td>
+                            <td><span class="check">&check;</span></td>
+                            <td class="highlight-column"><span class="check">&check;</span></td>
+                            <td class="highlight-column premium"><span class="check">&check;</span></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Click &amp; Collect</td>
+                            <td>19.90&euro;/month</td>
+                            <td class="highlight-column"><span class="check">&check;</span></td>
+                            <td class="highlight-column premium"><span class="check">&check;</span></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Online booking</td>
+                            <td>19.90&euro;/month</td>
+                            <td class="highlight-column"><span class="check">&check;</span></td>
+                            <td class="highlight-column premium"><span class="check">&check;</span></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">QR code table ordering</td>
+                            <td>19.90&euro;/month</td>
+                            <td class="highlight-column"><span class="check">&check;</span></td>
+                            <td class="highlight-column premium"><span class="check">&check;</span></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Digital loyalty card</td>
+                            <td>19.90&euro;/month</td>
+                            <td class="highlight-column"><span class="check">&check;</span></td>
+                            <td class="highlight-column premium"><span class="check">&check;</span></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Contests / Giveaways</td>
+                            <td>19.90&euro;/month</td>
+                            <td class="highlight-column"><span class="check">&check;</span></td>
+                            <td class="highlight-column premium"><span class="check">&check;</span></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">
+                                AI Chatbot<br>
+                                <span class="small">Setup fee on quote</span>
+                            </td>
+                            <td>19.90&euro;/month</td>
+                            <td class="highlight-column"><span class="check">&check;</span></td>
+                            <td class="highlight-column premium"><span class="check">&check;</span></td>
+                        </tr>
+
+                        <!-- Section 2: Websites -->
+                        <tr class="section-separator">
+                            <td colspan="4"><strong>WEBSITES <span class="small">excl. VAT</span></strong></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">
+                                Basic website<br>
+                                <span class="small">Setup fee</span>
+                            </td>
+                            <td>380 &euro;</td>
+                            <td class="highlight-column"><span class="check">&check;</span></td>
+                            <td class="highlight-column premium"><span class="check">&check;</span></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">
+                                Premium website<br>
+                                <span class="small">Setup fee</span>
+                            </td>
+                            <td>980 &euro;</td>
+                            <td class="highlight-column">500 &euro;</td>
+                            <td class="highlight-column premium"><span class="check">&check;</span></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Website maintenance</td>
+                            <td>19.90&euro;/month</td>
+                            <td class="highlight-column"><span class="check">&check;</span></td>
+                            <td class="highlight-column premium"><span class="check">&check;</span></td>
+                        </tr>
+
+                        <!-- Section 3: Community Management -->
+                        <tr class="section-separator">
+                            <td colspan="4"><strong>COMMUNITY MANAGEMENT <span class="small">excl. VAT</span></strong> <span class="small">* Influencer collaboration fees not included</span></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Essential Pack</td>
+                            <td>799&euro; excl. VAT/month</td>
+                            <td class="highlight-column">749&euro;/month</td>
+                            <td class="highlight-column premium"><span class="check">&check;</span></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Premium Pack</td>
+                            <td>1,499&euro; excl. VAT/month</td>
+                            <td class="highlight-column">1,349&euro;/month</td>
+                            <td class="highlight-column premium">550&euro;/month</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section id="fonctionnalites" class="features-section">
+        <div class="container">
+            <h2 class="features-main-title">Our features</h2>
+            <h3 class="features-subtitle">designed to grow your business</h3>
+
+            <div class="features-cards-grid">
+                <!-- Card 1 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/reservation.svg" alt="Reservations">
+                    </div>
+                    <h4 class="feature-title">Table reservations</h4>
+                    <p class="feature-description">Smart reservation system with real-time availability, automated confirmations and seamless customer management.</p>
+                    <ul class="feature-list">
+                        <li>Real-time availability</li>
+                        <li>Customer preference tracking</li>
+                        <li>Automatic confirmation emails</li>
+                        <li>Waitlist management</li>
+                        <li>No-show protection</li>
+                    </ul>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/click.svg" alt="Click & Collect">
+                    </div>
+                    <h4 class="feature-title">Click &amp; Collect</h4>
+                    <p class="feature-description">Simplified takeaway orders with scheduling, notifications and efficient order tracking for your team.</p>
+                    <ul class="feature-list">
+                        <li>Integrated pickup scheduling</li>
+                        <li>Customer notifications</li>
+                        <li>Order preparation tracking</li>
+                        <li>Workflow management</li>
+                        <li>Inventory management</li>
+                    </ul>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/statistique.svg" alt="Statistics">
+                    </div>
+                    <h4 class="feature-title">Statistics &amp; Analytics</h4>
+                    <p class="feature-description">Manage your business with clear and actionable data.</p>
+                    <ul class="feature-list">
+                        <li>Real-time performance tracking</li>
+                        <li>Sales and behaviour analysis</li>
+                        <li>Simple and readable key indicators</li>
+                        <li>Decision-making support</li>
+                        <li>Continuous results optimisation</li>
+                    </ul>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/qrcode.svg" alt="QR Code">
+                    </div>
+                    <h4 class="feature-title">QR Code ordering</h4>
+                    <p class="feature-description">Contactless table service: customers scan the QR code on the menu and order instantly.</p>
+                    <ul class="feature-list">
+                        <li>Scan-to-order technology</li>
+                        <li>Digital menu display</li>
+                        <li>Real-time order tracking</li>
+                        <li>Payment integration</li>
+                        <li>Kitchen integration</li>
+                    </ul>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/qrcode.svg" alt="Roulette QR Code">
+                    </div>
+                    <h4 class="feature-title">QR Code Roulette &ndash; Google</h4>
+                    <p class="feature-description">Turn every satisfied customer into a Google review through a fun and incentivising experience.</p>
+                    <ul class="feature-list">
+                        <li>QR code to scan at the counter or table</li>
+                        <li>Customisable digital roulette</li>
+                        <li>Rapid increase in review numbers</li>
+                        <li>Improved visibility on Google</li>
+                        <li>Redirect to your Google Reviews page</li>
+                    </ul>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/cartefidelité.svg" alt="Loyalty card">
+                    </div>
+                    <h4 class="feature-title">Digital loyalty card</h4>
+                    <p class="feature-description">Retain your customers without a physical card thanks to a simple, modern and effective system.</p>
+                    <ul class="feature-list">
+                        <li>100% digital loyalty card</li>
+                        <li>Automatic points accumulation</li>
+                        <li>Customisable rewards</li>
+                        <li>Increased visit frequency</li>
+                        <li>Loyal customer tracking</li>
+                    </ul>
+                </div>
+
+                <!-- Card 7 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/chatbot.svg" alt="AI Chatbot">
+                    </div>
+                    <h4 class="feature-title">AI Chatbot</h4>
+                    <p class="feature-description">An intelligent assistant available 24/7 to answer your customers' questions and automate frequent requests.</p>
+                    <ul class="feature-list">
+                        <li>Automatic question responses</li>
+                        <li>Real-time information</li>
+                        <li>Reduction of incoming calls and messages</li>
+                        <li>Improved customer experience</li>
+                        <li>Customisation based on your business</li>
+                    </ul>
+                </div>
+
+                <!-- Card 8 -->
+                <div class="feature-card">
+                    <div class="coming-soon-badge">Coming soon</div>
+                    <div class="feature-icon">
+                        <img src="images/jeux.svg" alt="Games">
+                    </div>
+                    <h4 class="feature-title">Contests &amp; Giveaways</h4>
+                    <p class="feature-description">Engage your community and boost your visibility with compelling marketing actions.</p>
+                    <ul class="feature-list">
+                        <li>Custom contest creation</li>
+                        <li>Automated giveaway draws</li>
+                        <li>Customer contact collection</li>
+                        <li>Increased engagement</li>
+                        <li>Ideal tool for social media</li>
+                    </ul>
+                </div>
+
+                <!-- Card 9 -->
+                <div class="feature-card">
+                    <div class="coming-soon-badge">Coming soon</div>
+                    <div class="feature-icon">
+                        <img src="images/partenariat.svg" alt="Partnerships">
+                    </div>
+                    <h4 class="feature-title">Supplier partnerships</h4>
+                    <p class="feature-description">Benefit from negotiated partners to reduce your costs and maximise your profitability.</p>
+                    <ul class="feature-list">
+                        <li>Access to preferential negotiated rates</li>
+                        <li>Rigorous selection of reliable partners</li>
+                        <li>Best quality/price ratio</li>
+                        <li>Time saved on sourcing</li>
+                        <li>Direct reduction of supplier costs</li>
+                    </ul>
+                </div>
+
+                <!-- Card 10 -->
+                <div class="feature-card">
+                    <div class="coming-soon-badge">Coming soon</div>
+                    <div class="feature-icon">
+                        <img src="images/affiliation.svg" alt="Influencer Affiliation">
+                    </div>
+                    <h4 class="feature-title">Influencer affiliation</h4>
+                    <p class="feature-description">Grow your visibility and sales through content creators suited to your business.</p>
+                    <ul class="feature-list">
+                        <li>Connection with targeted influencers</li>
+                        <li>Performance-based affiliation system</li>
+                        <li>Increased visibility and brand awareness</li>
+                        <li>Simple, structured and measurable collaboration</li>
+                        <li>Qualified traffic generation</li>
+                    </ul>
+                </div>
+
+                <!-- Card 11 -->
+                <div class="feature-card">
+                    <div class="coming-soon-badge">Coming soon</div>
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="
+                                M7 6
+                                H17
+                                C18.1046 6 19 6.8954 19 8
+                                V19
+                                C19 20.1046 18.1046 21 17 21
+                                H7
+                                C5.8954 21 5 20.1046 5 19
+                                V8
+                                C5 6.8954 5.8954 6 7 6
+                                Z
+
+                                M5 10
+                                H19
+                                V11
+                                H5
+                                V10
+                                Z
+
+                                M11.5 11
+                                H12.5
+                                V21
+                                H11.5
+                                V11
+                                Z
+
+                                M7 3
+                                H17
+                                V6
+                                H16
+                                V4
+                                H8
+                                V6
+                                H7
+                                V3
+                                Z
+                            " fill="#8B5CF6"/>
+                            <path d="M6.8 12.6H10.6V15.6H6.8V12.6Z" fill="#8B5CF6" opacity="0.55"/>
+                            <path d="M13.4 12.6H17.2V15.6H13.4V12.6Z" fill="#8B5CF6" opacity="0.55"/>
+                            <path d="M6.8 16.4H10.6V19.4H6.8V16.4Z" fill="#8B5CF6" opacity="0.35"/>
+                        </svg>
+                    </div>
+                    <h4 class="feature-title">Anti-waste basket sales</h4>
+                    <p class="feature-description">Turn your unsold items into revenue while attracting new customers who love deals and sustainability.</p>
+                    <ul class="feature-list">
+                        <li>Sale of unsold items at reduced prices</li>
+                        <li>Reduction of food waste</li>
+                        <li>Additional revenue generation</li>
+                        <li>Simple and quick basket management</li>
+                        <li>Eco-responsible and engaged brand image</li>
+                    </ul>
+                </div>
+
+                <!-- Card 12 -->
+                <div class="feature-card">
+                    <div class="coming-soon-badge">Coming soon</div>
+                    <div class="feature-icon">
+                        <img src="images/billet.svg" alt="Event ticket sales">
+                    </div>
+                    <h4 class="feature-title">Event ticket sales</h4>
+                    <p class="feature-description">
+                        Create, promote and sell your events directly from the platform to fill your venues and energise your community.
+                    </p>
+                    <ul class="feature-list">
+                        <li>Online ticket creation and sales</li>
+                        <li>Event management (dates, quotas, pricing)</li>
+                        <li>Secure payment and digital tickets</li>
+                        <li>Automatic promotion to local users</li>
+                        <li>Increased footfall and revenue</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Website Packages -->
+    <section id="offres" class="website-packages">
+        <div class="container">
+            <h2 class="section-title">Website Packages</h2>
+
+            <div class="packages-grid">
+                <!-- Offer 1 -->
+                <div class="package-card">
+                    <div class="package-header">
+                        <h3>Essential website</h3>
+                        <div class="package-price">380 &euro; <span>excl. VAT</span></div>
+                    </div>
+                    <p class="package-description">
+                        Quickly launch your online presence with a clear, modern and effective website.
+                    </p>
+                    <ul class="package-features">
+                        <li>Modern showcase website adapted to all screens</li>
+                        <li>Simple customisation</li>
+                        <li>Integration of your content (text, images, gallery)</li>
+                    </ul>
+                </div>
+
+                <!-- Offer 2 -->
+                <div class="package-card featured">
+                    <div class="popular-badge">Most popular</div>
+                    <div class="package-header">
+                        <h3>Premium website</h3>
+                        <div class="package-price">980 &euro; <span>excl. VAT</span></div>
+                    </div>
+                    <p class="package-description">
+                        A premium and fully customised digital solution that enhances your image, strengthens your credibility and supports the growth of your business.
+                    </p>
+                    <ul class="package-features">
+                        <li>Modern multi-page website adapted to all screens</li>
+                        <li>100% custom design</li>
+                        <li>Integration of your content (text, images, gallery)</li>
+                        <li>Dynamic website animations</li>
+                        <li>Optimised Google SEO to improve your visibility</li>
+                    </ul>
+                </div>
+
+                <!-- Offer 3 -->
+                <div class="package-card premium-package">
+                    <div class="premium-badge">Most premium</div>
+                    <div class="package-header">
+                        <h3>Custom quote</h3>
+                    </div>
+                    <p class="package-description">
+                        A high-end digital solution, fully bespoke, with unlimited features and possibilities to support the long-term growth of your project.
+                    </p>
+                    <ul class="package-features">
+                        <li>Fully customised development tailored to your needs</li>
+                        <li>Specific features adapted to your business</li>
+                        <li>Strategic support and dedicated project management</li>
+                        <li>E-commerce website creation</li>
+                        <li>2D or 3D special effects</li>
+                        <li>In-depth SEO optimisation for lasting positioning</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Maintenance -->
+            <div class="maintenance-section">
+                <div class="maintenance-card">
+                    <div class="maintenance-header">
+                        <h3>Maintenance &amp; ongoing support</h3>
+                        <div class="maintenance-price">19.90 &euro; <span>/ month</span></div>
+                    </div>
+                    <p class="maintenance-description">
+                        We handle the technical side so you can focus on your business.
+                    </p>
+                    <ul class="maintenance-features">
+                        <li>Domain name management</li>
+                        <li>Secure hosting and site monitoring</li>
+                        <li>Regular technical updates</li>
+                        <li>Responsive support and ongoing assistance</li>
+                        <li>Minor adjustments and modifications included</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Management -->
+    <section id="community" class="community-management">
+        <div class="container">
+            <h2 class="section-title">Community Management</h2>
+
+            <div class="cm-grid">
+                <div class="cm-card">
+                    <div class="cm-header">
+                        <span class="cm-badge essential">Essential Pack</span>
+                        <div class="cm-price">799 &euro; <span>excl. VAT / month</span></div>
+                    </div>
+                    <ul class="cm-features">
+                        <li>Instagram &amp; TikTok account management</li>
+                        <li>Professional photo &amp; video shooting</li>
+                        <li>10 to 15 pieces of content per month (posts, reels, short videos)</li>
+                        <li>Clear editorial line consistent with your brand</li>
+                        <li>1-2 influencer collaboration proposals (fees not included)</li>
+                    </ul>
+                </div>
+
+                <div class="cm-card premium-cm">
+                    <div class="cm-header">
+                        <span class="cm-badge premium">Premium Pack</span>
+                        <div class="cm-price">1,499 &euro; <span>excl. VAT / month</span></div>
+                    </div>
+                    <ul class="cm-features">
+                        <li>Instagram &amp; TikTok account management</li>
+                        <li>Premium professional photo &amp; video shooting</li>
+                        <li>20 to 25 pieces of content per month (posts, reels, short videos)</li>
+                        <li>Advanced social media marketing strategy</li>
+                        <li>2-4 targeted influencer collaboration proposals (fees not included)</li>
+                        <li>Continuous analysis and performance optimisation</li>
+                        <li>Detailed monthly report (statistics, growth, recommendations)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Value Proposition -->
+    <section class="value-prop">
+        <div class="container">
+            <div class="value-content">
+                <h2 class="section-title">Designed for businesses,<br>by industry experts</h2>
+                <p class="section-description">
+                    ODY PRO helps businesses attract more customers, increase sales
+                    and automate their digital presence, without complexity.
+                </p>
+
+                <div class="value-list">
+                    <div class="value-item">
+                        <div class="value-check">&check;</div>
+                        <div class="value-text">
+                            <h4>Be easily found by your local customers</h4>
+                            <p>Local SEO optimisation and Google referencing included</p>
+                        </div>
+                    </div>
+
+                    <div class="value-item">
+                        <div class="value-check">&check;</div>
+                        <div class="value-text">
+                            <h4>Automate and avoid wasting time</h4>
+                            <p>Automated reservations, orders and management</p>
+                        </div>
+                    </div>
+
+                    <div class="value-item">
+                        <div class="value-check">&check;</div>
+                        <div class="value-text">
+                            <h4>Retain your customers and increase visit frequency</h4>
+                            <p>Digital loyalty card and integrated contests</p>
+                        </div>
+                    </div>
+
+                    <div class="value-item">
+                        <div class="value-check">&check;</div>
+                        <div class="value-text">
+                            <h4>Focus on your business, not on technology</h4>
+                            <p>Maintenance and updates managed for you</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ODY Presentation -->
+    <section class="ody-presentation">
+        <div class="container">
+            <div class="ody-presentation-grid">
+                <!-- Left Column -->
+                <div class="ody-left-column">
+                    <div class="ody-why-section">
+                        <h3 class="ody-section-title">Why do businesses choose ODY?</h3>
+
+                        <div class="ody-reasons-grid">
+                            <div class="ody-reason-card">
+                                <div class="ody-reason-number">01</div>
+                                <h4>Optimised local visibility</h4>
+                                <p>Attract more customers with a high-performance and targeted digital presence</p>
+                            </div>
+
+                            <div class="ody-reason-card">
+                                <div class="ody-reason-number">02</div>
+                                <h4>Conversion &amp; retention</h4>
+                                <p>Powerful tools to turn visitors into regular customers</p>
+                            </div>
+
+                            <div class="ody-reason-card">
+                                <div class="ody-reason-number">03</div>
+                                <h4>Simplified management</h4>
+                                <p>Save time every day with an intuitive and automated platform</p>
+                            </div>
+
+                            <div class="ody-reason-card">
+                                <div class="ody-reason-number">04</div>
+                                <h4>Complete solution</h4>
+                                <p>A clear and affordable offer that brings together all essential tools</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column -->
+                <div class="ody-right-column">
+                    <div class="ody-intro">
+                        <h1 class="ody-main-title">
+                            <span class="gradient-text-ody typed-text-ody"></span><br>
+                            <span class="typed-subtitle-ody"></span>
+                        </h1>
+                        <p class="ody-lead">
+                            ODY centralises the visibility, management and customer retention of your business within a single effective and affordable platform
+                        </p>
+                    </div>
+
+                    <div class="ody-stats-banner">
+                        <div class="ody-stat-item">
+                            <div class="ody-stat-number">+50%</div>
+                            <div class="ody-stat-label">Online visibility</div>
+                        </div>
+                        <div class="ody-stat-item">
+                            <div class="ody-stat-number">24/7</div>
+                            <div class="ody-stat-label">Availability</div>
+                        </div>
+                        <div class="ody-stat-item">
+                            <div class="ody-stat-number">-70%</div>
+                            <div class="ody-stat-label">Management time</div>
+                        </div>
+                        <div class="ody-stat-item">
+                            <div class="ody-stat-number">1</div>
+                            <div class="ody-stat-label">Unique solution</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conclusion -->
+    <section class="conclusion-section">
+        <div class="container">
+            <div class="ody-impact">
+                <h3 class="ody-impact-title">One tool, a real impact</h3>
+                <p class="ody-impact-description">
+                    ODY transforms your online presence into a growth engine, without complexity or excessive budgets.
+                </p>
+
+                <div class="ody-benefits-list">
+                    <div class="ody-benefit-item">
+                        <svg class="ody-benefit-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9 11L12 14L22 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M21 12V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span class="ody-benefit-text">More visibility</span>
+                    </div>
+                    <div class="ody-benefit-item">
+                        <svg class="ody-benefit-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9 11L12 14L22 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M21 12V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span class="ody-benefit-text">More customers</span>
+                    </div>
+                    <div class="ody-benefit-item">
+                        <svg class="ody-benefit-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9 11L12 14L22 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M21 12V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span class="ody-benefit-text">Less management</span>
+                    </div>
+                    <div class="ody-benefit-item">
+                        <svg class="ody-benefit-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9 11L12 14L22 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M21 12V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span class="ody-benefit-text">A controlled cost</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="logoody.svg" alt="ODY PRO" width="50" height="50">
+                    <p>The all-in-one solution to grow your business</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Product</h4>
+                        <a href="#fonctionnalites">Features</a>
+                        <a href="#tarifs">Pricing</a>
+                        <a href="#offres">Packages</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Support</h4>
+                        <a href="#contact">Contact</a>
+                        <a href="#">Documentation</a>
+                        <a href="#">FAQ</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Legal</h4>
+                        <a href="#">Legal notices</a>
+                        <a href="#">Terms &amp; Conditions</a>
+                        <a href="#">Privacy</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ODY PRO. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

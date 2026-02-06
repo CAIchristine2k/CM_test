@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ODY PRO - الحل الشامل لتطوير تجارتك</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <style>
+        .language-separator {
+            padding: 60px 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            text-align: center;
+            margin: 80px 0;
+        }
+        .language-separator h2 {
+            color: white;
+            font-size: 42px;
+            font-weight: 700;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        .language-selector {
+            margin-left: 20px;
+        }
+        .language-selector select {
+            padding: 8px 12px;
+            border: 1px solid rgba(139, 92, 246, 0.3);
+            border-radius: 8px;
+            background: rgba(139, 92, 246, 0.1);
+            color: inherit;
+            font-size: 14px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .language-selector select:hover {
+            border-color: rgba(139, 92, 246, 0.6);
+            background: rgba(139, 92, 246, 0.2);
+        }
+        .language-selector select:focus {
+            outline: none;
+            border-color: #8B5CF6;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="logoody.svg" alt="ODY PRO" width="80" height="80">
+                </div>
+                <nav class="nav">
+                    <a href="#tarifs">الأسعار</a>
+                    <a href="#fonctionnalites">الميزات</a>
+                    <a href="#offres">المواقع الإلكترونية</a>
+                    <a href="#community">وسائل التواصل</a>
+                    <div class="language-selector">
+                        <select onchange="window.location.href=this.value">
+                            <option value="index.html">&#x1F1EB;&#x1F1F7; Fran&ccedil;ais</option>
+                            <option value="index-en.html">&#x1F1EC;&#x1F1E7; English</option>
+                            <option value="index.html#zh-version">&#x1F1E8;&#x1F1F3; &#x4E2D;&#x6587;</option>
+                            <option value="index-it.html">&#x1F1EE;&#x1F1F9; Italiano</option>
+                            <option value="index-de.html">&#x1F1E9;&#x1F1EA; Deutsch</option>
+                            <option value="index-ar.html" selected>&#x1F1F8;&#x1F1E6; &#x627;&#x644;&#x639;&#x631;&#x628;&#x64A;&#x629;</option>
+                        </select>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-logo">
+                    <img src="logoody.svg" alt="ODY PRO" width="120" height="120">
+                </div>
+                <h1 class="hero-title">
+                    <span class="gradient-text">الحل الشامل</span><br>
+                    لتطوير تجارتك
+                </h1>
+            </div>
+        </div>
+    </section>
+
+    <!-- جدول الأسعار -->
+    <section id="tarifs" class="comparison-table">
+        <div class="container">
+            <h2 class="section-title blur-text-animated" data-text="جدول أسعار ODY">جدول أسعار ODY</h2>
+
+            <div class="table-wrapper">
+                <table class="pricing-table">
+                    <thead>
+                        <tr>
+                            <th class="feature-column">العروض والخدمات</th>
+                            <th>
+                                <span class="badge alacarte">السعر</span><br>
+                                <span class="price">حسب الطلب</span>
+                            </th>
+                            <th class="highlight-column">
+                                <span class="badge diamond">بريميوم</span><br>
+                                <span class="price">99 &euro;/شهر</span><br>
+                                <span class="small">التزام سنة واحدة</span><br>
+                                <span class="small">رسوم التفعيل 159&euro;</span>
+                            </th>
+                            <th class="highlight-column premium">
+                                <span class="badge ultim">ألتيمت</span><br>
+                                <span class="price">800 &euro;/شهر</span><br>
+                                <span class="small">التزام سنة واحدة</span><br>
+                                <span class="small">رسوم التفعيل 159&euro;</span>
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- القسم 1: الميزات -->
+                        <tr class="section-separator">
+                            <td colspan="4"><strong>الميزات &ndash; سعر الاشتراك الشهري <span class="small">غير شامل الضريبة</span></strong></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">شراكات الموردين</td>
+                            <td><span class="check">&check;</span></td>
+                            <td class="highlight-column"><span class="check">&check;</span></td>
+                            <td class="highlight-column premium"><span class="check">&check;</span></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">الإحصائيات والتحليلات</td>
+                            <td><span class="check">&check;</span></td>
+                            <td class="highlight-column"><span class="check">&check;</span></td>
+                            <td class="highlight-column premium"><span class="check">&check;</span></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Click &amp; Collect</td>
+                            <td>19,90&euro;/شهر</td>
+                            <td class="highlight-column"><span class="check">&check;</span></td>
+                            <td class="highlight-column premium"><span class="check">&check;</span></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">الحجز عبر الإنترنت</td>
+                            <td>19,90&euro;/شهر</td>
+                            <td class="highlight-column"><span class="check">&check;</span></td>
+                            <td class="highlight-column premium"><span class="check">&check;</span></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">الطلب عبر QR code على الطاولة</td>
+                            <td>19,90&euro;/شهر</td>
+                            <td class="highlight-column"><span class="check">&check;</span></td>
+                            <td class="highlight-column premium"><span class="check">&check;</span></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">بطاقة الولاء الرقمية</td>
+                            <td>19,90&euro;/شهر</td>
+                            <td class="highlight-column"><span class="check">&check;</span></td>
+                            <td class="highlight-column premium"><span class="check">&check;</span></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">المسابقات / السحوبات</td>
+                            <td>19,90&euro;/شهر</td>
+                            <td class="highlight-column"><span class="check">&check;</span></td>
+                            <td class="highlight-column premium"><span class="check">&check;</span></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">
+                                روبوت الدردشة بالذكاء الاصطناعي<br>
+                                <span class="small">رسوم التفعيل حسب العرض</span>
+                            </td>
+                            <td>19,90&euro;/شهر</td>
+                            <td class="highlight-column"><span class="check">&check;</span></td>
+                            <td class="highlight-column premium"><span class="check">&check;</span></td>
+                        </tr>
+
+                        <!-- القسم 2: المواقع الإلكترونية -->
+                        <tr class="section-separator">
+                            <td colspan="4"><strong>المواقع الإلكترونية <span class="small">غير شامل الضريبة</span></strong></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">
+                                موقع إلكتروني أساسي<br>
+                                <span class="small">رسوم التفعيل</span>
+                            </td>
+                            <td>380 &euro;</td>
+                            <td class="highlight-column"><span class="check">&check;</span></td>
+                            <td class="highlight-column premium"><span class="check">&check;</span></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">
+                                موقع إلكتروني بريميوم<br>
+                                <span class="small">رسوم التفعيل</span>
+                            </td>
+                            <td>980 &euro;</td>
+                            <td class="highlight-column">500 &euro;</td>
+                            <td class="highlight-column premium"><span class="check">&check;</span></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">صيانة الموقع</td>
+                            <td>19,90&euro;/شهر</td>
+                            <td class="highlight-column"><span class="check">&check;</span></td>
+                            <td class="highlight-column premium"><span class="check">&check;</span></td>
+                        </tr>
+
+                        <!-- القسم 3: إدارة وسائل التواصل الاجتماعي -->
+                        <tr class="section-separator">
+                            <td colspan="4"><strong>إدارة وسائل التواصل الاجتماعي <span class="small">غير شامل الضريبة</span></strong> <span class="small">* تكاليف التعاون مع المؤثرين غير مشمولة</span></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">الباقة الأساسية</td>
+                            <td>799&euro; غير شامل الضريبة/شهر</td>
+                            <td class="highlight-column">749&euro;/شهر</td>
+                            <td class="highlight-column premium"><span class="check">&check;</span></td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">الباقة المميزة</td>
+                            <td>1 499&euro; غير شامل الضريبة/شهر</td>
+                            <td class="highlight-column">1349&euro;/شهر</td>
+                            <td class="highlight-column premium">550&euro;/شهر</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- الميزات -->
+    <section id="fonctionnalites" class="features-section">
+        <div class="container">
+            <h2 class="features-main-title">ميزاتنا</h2>
+            <h3 class="features-subtitle">مصممة لتنمية أعمالك</h3>
+
+            <div class="features-cards-grid">
+                <!-- البطاقة 1 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/reservation.svg" alt="الحجوزات">
+                    </div>
+                    <h4 class="feature-title">حجز الطاولات</h4>
+                    <p class="feature-description">نظام حجز ذكي مع توفر فوري، تأكيدات تلقائية وإدارة سلسة للعملاء.</p>
+                    <ul class="feature-list">
+                        <li>توفر فوري في الوقت الحقيقي</li>
+                        <li>تتبع تفضيلات العملاء</li>
+                        <li>رسائل تأكيد تلقائية</li>
+                        <li>إدارة قائمة الانتظار</li>
+                        <li>حماية ضد الإلغاءات</li>
+                    </ul>
+                </div>
+
+                <!-- البطاقة 2 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/click.svg" alt="Click & Collect">
+                    </div>
+                    <h4 class="feature-title">Click &amp; Collect</h4>
+                    <p class="feature-description">طلبات استلام مبسطة مع جدولة وإشعارات ومتابعة فعالة للطلبات لفريقك.</p>
+                    <ul class="feature-list">
+                        <li>جدولة استلام متكاملة</li>
+                        <li>إشعارات للعملاء</li>
+                        <li>متابعة تحضير الطلبات</li>
+                        <li>إدارة سير العمل</li>
+                        <li>إدارة المخزون</li>
+                    </ul>
+                </div>
+
+                <!-- البطاقة 3 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/statistique.svg" alt="الإحصائيات">
+                    </div>
+                    <h4 class="feature-title">الإحصائيات والتحليلات</h4>
+                    <p class="feature-description">أدر نشاطك التجاري بفضل بيانات واضحة وقابلة للاستخدام.</p>
+                    <ul class="feature-list">
+                        <li>متابعة الأداء في الوقت الحقيقي</li>
+                        <li>تحليل المبيعات وسلوك العملاء</li>
+                        <li>مؤشرات رئيسية بسيطة وواضحة</li>
+                        <li>دعم اتخاذ القرارات</li>
+                        <li>تحسين مستمر للنتائج</li>
+                    </ul>
+                </div>
+
+                <!-- البطاقة 4 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/qrcode.svg" alt="QR Code">
+                    </div>
+                    <h4 class="feature-title">الطلب عبر QR Code</h4>
+                    <p class="feature-description">خدمة طاولة بدون تلامس: يمسح العملاء رمز QR على القائمة ويطلبون فورًا.</p>
+                    <ul class="feature-list">
+                        <li>تقنية الطلب عبر المسح</li>
+                        <li>قائمة طعام رقمية</li>
+                        <li>متابعة الطلبات في الوقت الحقيقي</li>
+                        <li>تكامل مع أنظمة الدفع</li>
+                        <li>تكامل مع المطبخ</li>
+                    </ul>
+                </div>
+
+                <!-- البطاقة 5 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/qrcode.svg" alt="Roulette QR Code">
+                    </div>
+                    <h4 class="feature-title">عجلة الحظ QR Code &ndash; Google</h4>
+                    <p class="feature-description">حوّل كل عميل راضٍ إلى تقييم Google بفضل تجربة تفاعلية ومحفزة.</p>
+                    <ul class="feature-list">
+                        <li>رمز QR للمسح عند الصندوق أو الطاولة</li>
+                        <li>عجلة حظ رقمية قابلة للتخصيص</li>
+                        <li>زيادة سريعة في عدد التقييمات</li>
+                        <li>تحسين ظهورك على Google</li>
+                        <li>إعادة توجيه إلى صفحة تقييمات Google</li>
+                    </ul>
+                </div>
+
+                <!-- البطاقة 6 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/cartefidelité.svg" alt="بطاقة الولاء">
+                    </div>
+                    <h4 class="feature-title">بطاقة الولاء الرقمية</h4>
+                    <p class="feature-description">حافظ على ولاء عملائك بدون بطاقة فعلية بفضل نظام بسيط وعصري وفعال.</p>
+                    <ul class="feature-list">
+                        <li>بطاقة ولاء رقمية 100%</li>
+                        <li>تراكم تلقائي للنقاط</li>
+                        <li>مكافآت قابلة للتخصيص</li>
+                        <li>زيادة تكرار الزيارات</li>
+                        <li>متابعة العملاء الأوفياء</li>
+                    </ul>
+                </div>
+
+                <!-- البطاقة 7 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/chatbot.svg" alt="روبوت الدردشة بالذكاء الاصطناعي">
+                    </div>
+                    <h4 class="feature-title">روبوت الدردشة بالذكاء الاصطناعي</h4>
+                    <p class="feature-description">مساعد ذكي متاح على مدار الساعة طوال أيام الأسبوع للإجابة على أسئلة عملائك وأتمتة الطلبات المتكررة.</p>
+                    <ul class="feature-list">
+                        <li>إجابات تلقائية على الأسئلة</li>
+                        <li>معلومات في الوقت الحقيقي</li>
+                        <li>تقليل المكالمات والرسائل الواردة</li>
+                        <li>تحسين تجربة العميل</li>
+                        <li>تخصيص حسب نشاطك التجاري</li>
+                    </ul>
+                </div>
+
+                <!-- البطاقة 8 -->
+                <div class="feature-card">
+                    <div class="coming-soon-badge">قريبًا</div>
+                    <div class="feature-icon">
+                        <img src="images/jeux.svg" alt="الألعاب">
+                    </div>
+                    <h4 class="feature-title">المسابقات والسحوبات</h4>
+                    <p class="feature-description">أنعش مجتمعك وعزز ظهورك من خلال حملات تسويقية تفاعلية.</p>
+                    <ul class="feature-list">
+                        <li>إنشاء مسابقات مخصصة</li>
+                        <li>سحوبات آلية</li>
+                        <li>جمع بيانات العملاء المحتملين</li>
+                        <li>زيادة التفاعل</li>
+                        <li>أداة مثالية لوسائل التواصل الاجتماعي</li>
+                    </ul>
+                </div>
+
+                <!-- البطاقة 9 -->
+                <div class="feature-card">
+                    <div class="coming-soon-badge">قريبًا</div>
+                    <div class="feature-icon">
+                        <img src="images/partenariat.svg" alt="الشراكات">
+                    </div>
+                    <h4 class="feature-title">شراكات الموردين</h4>
+                    <p class="feature-description">استفد من شركاء تم التفاوض معهم لصالحك، لتقليل التكاليف وتعظيم الأرباح.</p>
+                    <ul class="feature-list">
+                        <li>الوصول إلى أسعار تفضيلية مفاوض عليها</li>
+                        <li>اختيار دقيق لشركاء موثوقين</li>
+                        <li>أفضل نسبة جودة / سعر</li>
+                        <li>توفير الوقت في البحث</li>
+                        <li>تخفيض مباشر لتكاليف الموردين</li>
+                    </ul>
+                </div>
+
+                <!-- البطاقة 10 -->
+                <div class="feature-card">
+                    <div class="coming-soon-badge">قريبًا</div>
+                    <div class="feature-icon">
+                        <img src="images/affiliation.svg" alt="التسويق عبر المؤثرين">
+                    </div>
+                    <h4 class="feature-title">التسويق عبر المؤثرين</h4>
+                    <p class="feature-description">طوّر ظهورك ومبيعاتك بفضل صناع محتوى يناسبون نشاطك التجاري.</p>
+                    <ul class="feature-list">
+                        <li>ربط مع مؤثرين مستهدفين</li>
+                        <li>نظام تسويق بالعمولة حسب الأداء</li>
+                        <li>زيادة الظهور والشهرة</li>
+                        <li>تعاون بسيط ومنظم وقابل للقياس</li>
+                        <li>جلب زيارات مؤهلة</li>
+                    </ul>
+                </div>
+
+                <!-- البطاقة 11 -->
+                <div class="feature-card">
+                    <div class="coming-soon-badge">قريبًا</div>
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="
+                                M7 6
+                                H17
+                                C18.1046 6 19 6.8954 19 8
+                                V19
+                                C19 20.1046 18.1046 21 17 21
+                                H7
+                                C5.8954 21 5 20.1046 5 19
+                                V8
+                                C5 6.8954 5.8954 6 7 6
+                                Z
+
+                                M5 10
+                                H19
+                                V11
+                                H5
+                                V10
+                                Z
+
+                                M11.5 11
+                                H12.5
+                                V21
+                                H11.5
+                                V11
+                                Z
+
+                                M7 3
+                                H17
+                                V6
+                                H16
+                                V4
+                                H8
+                                V6
+                                H7
+                                V3
+                                Z
+                            " fill="#8B5CF6"/>
+                            <path d="M6.8 12.6H10.6V15.6H6.8V12.6Z" fill="#8B5CF6" opacity="0.55"/>
+                            <path d="M13.4 12.6H17.2V15.6H13.4V12.6Z" fill="#8B5CF6" opacity="0.55"/>
+                            <path d="M6.8 16.4H10.6V19.4H6.8V16.4Z" fill="#8B5CF6" opacity="0.35"/>
+                        </svg>
+                    </div>
+                    <h4 class="feature-title">بيع سلال مكافحة الهدر</h4>
+                    <p class="feature-description">استفد من منتجاتك غير المباعة مع جذب عملاء جدد يهتمون بالعروض والبيئة.</p>
+                    <ul class="feature-list">
+                        <li>بيع المنتجات غير المباعة بأسعار مخفضة</li>
+                        <li>تقليل هدر الطعام</li>
+                        <li>تحقيق إيرادات إضافية</li>
+                        <li>إدارة بسيطة وسريعة للسلال</li>
+                        <li>صورة بيئية مسؤولة وملتزمة</li>
+                    </ul>
+                </div>
+
+                <!-- البطاقة 12 -->
+                <div class="feature-card">
+                    <div class="coming-soon-badge">قريبًا</div>
+                    <div class="feature-icon">
+                        <img src="images/billet.svg" alt="بيع تذاكر الفعاليات">
+                    </div>
+                    <h4 class="feature-title">بيع تذاكر الفعاليات</h4>
+                    <p class="feature-description">
+                        أنشئ وروّج وبع فعالياتك مباشرة من المنصة لملء قاعاتك وتنشيط مجتمعك.
+                    </p>
+                    <ul class="feature-list">
+                        <li>إنشاء وبيع التذاكر عبر الإنترنت</li>
+                        <li>إدارة الفعاليات (التواريخ، الحصص، الأسعار)</li>
+                        <li>دفع آمن وتذاكر رقمية</li>
+                        <li>ترويج تلقائي للمستخدمين المحليين</li>
+                        <li>زيادة الإقبال والإيرادات</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- عروض المواقع الإلكترونية -->
+    <section id="offres" class="website-packages">
+        <div class="container">
+            <h2 class="section-title">عروض المواقع الإلكترونية</h2>
+
+            <div class="packages-grid">
+                <!-- العرض 1 -->
+                <div class="package-card">
+                    <div class="package-header">
+                        <h3>الموقع الأساسي</h3>
+                        <div class="package-price">380 &euro; <span>غير شامل الضريبة</span></div>
+                    </div>
+                    <p class="package-description">
+                        أطلق تواجدك الرقمي بسرعة مع موقع واضح وعصري وفعال.
+                    </p>
+                    <ul class="package-features">
+                        <li>موقع عرض عصري متوافق مع جميع الشاشات</li>
+                        <li>تخصيص بسيط</li>
+                        <li>دمج محتواك (نصوص، صور، معرض)</li>
+                    </ul>
+                </div>
+
+                <!-- العرض 2 -->
+                <div class="package-card featured">
+                    <div class="popular-badge">الأكثر شعبية</div>
+                    <div class="package-header">
+                        <h3>الموقع المميز</h3>
+                        <div class="package-price">980 &euro; <span>غير شامل الضريبة</span></div>
+                    </div>
+                    <p class="package-description">
+                        حل رقمي مميز ومخصص بالكامل، يعزز صورتك ومصداقيتك ويدعم نمو نشاطك التجاري.
+                    </p>
+                    <ul class="package-features">
+                        <li>موقع متعدد الصفحات عصري ومتوافق مع جميع الشاشات</li>
+                        <li>تصميم مخصص 100%</li>
+                        <li>دمج محتواك (نصوص، صور، معرض)</li>
+                        <li>حركات ديناميكية للموقع</li>
+                        <li>تحسين محركات البحث Google لزيادة ظهورك</li>
+                    </ul>
+                </div>
+
+                <!-- العرض 3 -->
+                <div class="package-card premium-package">
+                    <div class="premium-badge">الأكثر تميزًا</div>
+                    <div class="package-header">
+                        <h3>حسب العرض</h3>
+                    </div>
+                    <p class="package-description">
+                        حل رقمي فاخر ومصنوع بالكامل حسب الطلب، مع إمكانيات وميزات لا نهائية لمرافقة نمو مشروعك.
+                    </p>
+                    <ul class="package-features">
+                        <li>تطوير مخصص بالكامل حسب احتياجاتك</li>
+                        <li>ميزات محددة مكيفة لنشاطك</li>
+                        <li>مرافقة استراتيجية وإدارة مشروع مخصصة</li>
+                        <li>إنشاء موقع تجارة إلكترونية</li>
+                        <li>مؤثرات خاصة ثنائية وثلاثية الأبعاد</li>
+                        <li>تحسين SEO معمق لترتيب دائم</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- الصيانة -->
+            <div class="maintenance-section">
+                <div class="maintenance-card">
+                    <div class="maintenance-header">
+                        <h3>الصيانة والدعم المستمر</h3>
+                        <div class="maintenance-price">19,90 &euro; <span>/ شهر</span></div>
+                    </div>
+                    <p class="maintenance-description">
+                        نتولى الجانب التقني حتى تتمكن من التركيز على نشاطك التجاري.
+                    </p>
+                    <ul class="maintenance-features">
+                        <li>إدارة اسم النطاق</li>
+                        <li>استضافة آمنة ومراقبة الموقع</li>
+                        <li>تحديثات تقنية منتظمة</li>
+                        <li>دعم سريع ومساعدة مستمرة</li>
+                        <li>تعديلات وتحسينات صغيرة مشمولة</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- إدارة وسائل التواصل الاجتماعي -->
+    <section id="community" class="community-management">
+        <div class="container">
+            <h2 class="section-title">إدارة وسائل التواصل الاجتماعي</h2>
+
+            <div class="cm-grid">
+                <div class="cm-card">
+                    <div class="cm-header">
+                        <span class="cm-badge essential">الباقة الأساسية</span>
+                        <div class="cm-price">799 &euro; <span>غير شامل الضريبة / شهر</span></div>
+                    </div>
+                    <ul class="cm-features">
+                        <li>إدارة حسابات Instagram &amp; TikTok</li>
+                        <li>تصوير صور وفيديو احترافي</li>
+                        <li>من 10 إلى 15 محتوى شهريًا (منشورات، ريلز، فيديوهات قصيرة)</li>
+                        <li>خط تحريري واضح ومتوافق مع علامتك التجارية</li>
+                        <li>1 إلى 2 اقتراح تعاون مع مؤثرين (التكاليف غير مشمولة)</li>
+                    </ul>
+                </div>
+
+                <div class="cm-card premium-cm">
+                    <div class="cm-header">
+                        <span class="cm-badge premium">الباقة المميزة</span>
+                        <div class="cm-price">1 499 &euro; <span>غير شامل الضريبة / شهر</span></div>
+                    </div>
+                    <ul class="cm-features">
+                        <li>إدارة حسابات Instagram &amp; TikTok</li>
+                        <li>تصوير صور وفيديو احترافي مميز</li>
+                        <li>من 20 إلى 25 محتوى شهريًا (منشورات، ريلز، فيديوهات قصيرة)</li>
+                        <li>استراتيجية تسويق متقدمة على وسائل التواصل</li>
+                        <li>2 إلى 4 اقتراحات تعاون مع مؤثرين مستهدفين (التكاليف غير مشمولة)</li>
+                        <li>تحليل مستمر وتحسين الأداء</li>
+                        <li>تقرير شهري مفصل (إحصائيات، تطور، توصيات)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- عرض القيمة -->
+    <section class="value-prop">
+        <div class="container">
+            <div class="value-content">
+                <h2 class="section-title">مصمم للتجار،<br>من خبراء الميدان</h2>
+                <p class="section-description">
+                    ODY PRO يساعد التجار على جذب المزيد من العملاء، زيادة المبيعات
+                    وأتمتة تواجدهم الرقمي، بدون تعقيد.
+                </p>
+
+                <div class="value-list">
+                    <div class="value-item">
+                        <div class="value-check">&check;</div>
+                        <div class="value-text">
+                            <h4>سهولة العثور عليك من قبل العملاء المحليين</h4>
+                            <p>تحسين SEO محلي وإدراج Google مشمول</p>
+                        </div>
+                    </div>
+
+                    <div class="value-item">
+                        <div class="value-check">&check;</div>
+                        <div class="value-text">
+                            <h4>الأتمتة وتجنب هدر الوقت</h4>
+                            <p>حجوزات وطلبات وإدارة مؤتمتة</p>
+                        </div>
+                    </div>
+
+                    <div class="value-item">
+                        <div class="value-check">&check;</div>
+                        <div class="value-text">
+                            <h4>الحفاظ على ولاء العملاء وزيادة تكرار الزيارات</h4>
+                            <p>بطاقة ولاء رقمية ومسابقات مدمجة</p>
+                        </div>
+                    </div>
+
+                    <div class="value-item">
+                        <div class="value-check">&check;</div>
+                        <div class="value-text">
+                            <h4>ركّز على نشاطك، وليس على التقنية</h4>
+                            <p>الصيانة والتحديثات يتم إدارتها لأجلك</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- تقديم ODY -->
+    <section class="ody-presentation">
+        <div class="container">
+            <div class="ody-presentation-grid">
+                <!-- العمود الأيسر -->
+                <div class="ody-left-column">
+                    <div class="ody-why-section">
+                        <h3 class="ody-section-title">لماذا يختار التجار ODY؟</h3>
+
+                        <div class="ody-reasons-grid">
+                            <div class="ody-reason-card">
+                                <div class="ody-reason-number">01</div>
+                                <h4>ظهور محلي محسّن</h4>
+                                <p>اجذب المزيد من العملاء بفضل تواجد رقمي فعال ومستهدف</p>
+                            </div>
+
+                            <div class="ody-reason-card">
+                                <div class="ody-reason-number">02</div>
+                                <h4>التحويل والولاء</h4>
+                                <p>أدوات قوية لتحويل الزوار إلى عملاء دائمين</p>
+                            </div>
+
+                            <div class="ody-reason-card">
+                                <div class="ody-reason-number">03</div>
+                                <h4>إدارة مبسطة</h4>
+                                <p>وفّر الوقت يوميًا مع منصة بديهية ومؤتمتة</p>
+                            </div>
+
+                            <div class="ody-reason-card">
+                                <div class="ody-reason-number">04</div>
+                                <h4>حل شامل</h4>
+                                <p>عرض واضح وبأسعار معقولة يجمع كل الأدوات الأساسية</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- العمود الأيمن -->
+                <div class="ody-right-column">
+                    <div class="ody-intro">
+                        <h1 class="ody-main-title">
+                            <span class="gradient-text-ody typed-text-ody"></span><br>
+                            <span class="typed-subtitle-ody"></span>
+                        </h1>
+                        <p class="ody-lead">
+                            ODY يجمع الظهور والإدارة والولاء لتجارتك في منصة واحدة فعالة وبأسعار معقولة
+                        </p>
+                    </div>
+
+                    <div class="ody-stats-banner">
+                        <div class="ody-stat-item">
+                            <div class="ody-stat-number">+50%</div>
+                            <div class="ody-stat-label">ظهور على الإنترنت</div>
+                        </div>
+                        <div class="ody-stat-item">
+                            <div class="ody-stat-number">24/7</div>
+                            <div class="ody-stat-label">متاح دائمًا</div>
+                        </div>
+                        <div class="ody-stat-item">
+                            <div class="ody-stat-number">-70%</div>
+                            <div class="ody-stat-label">وقت الإدارة</div>
+                        </div>
+                        <div class="ody-stat-item">
+                            <div class="ody-stat-number">1</div>
+                            <div class="ody-stat-label">حل واحد</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- الخاتمة -->
+    <section class="conclusion-section">
+        <div class="container">
+            <div class="ody-impact">
+                <h3 class="ody-impact-title">أداة واحدة، تأثير حقيقي</h3>
+                <p class="ody-impact-description">
+                    ODY يحوّل تواجدك على الإنترنت إلى محرك نمو، بدون تعقيد ولا ميزانيات مفرطة.
+                </p>
+
+                <div class="ody-benefits-list">
+                    <div class="ody-benefit-item">
+                        <svg class="ody-benefit-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9 11L12 14L22 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M21 12V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span class="ody-benefit-text">ظهور أكثر</span>
+                    </div>
+                    <div class="ody-benefit-item">
+                        <svg class="ody-benefit-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9 11L12 14L22 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M21 12V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span class="ody-benefit-text">عملاء أكثر</span>
+                    </div>
+                    <div class="ody-benefit-item">
+                        <svg class="ody-benefit-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9 11L12 14L22 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M21 12V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span class="ody-benefit-text">إدارة أقل</span>
+                    </div>
+                    <div class="ody-benefit-item">
+                        <svg class="ody-benefit-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9 11L12 14L22 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M21 12V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span class="ody-benefit-text">تكلفة مضبوطة</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- التذييل -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="logoody.svg" alt="ODY PRO" width="50" height="50">
+                    <p>الحل الشامل لتطوير تجارتك</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>المنتج</h4>
+                        <a href="#fonctionnalites">الميزات</a>
+                        <a href="#tarifs">الأسعار</a>
+                        <a href="#offres">العروض</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>الدعم</h4>
+                        <a href="#contact">اتصل بنا</a>
+                        <a href="#">التوثيق</a>
+                        <a href="#">الأسئلة الشائعة</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>القانونية</h4>
+                        <a href="#">الإشعارات القانونية</a>
+                        <a href="#">الشروط العامة للبيع</a>
+                        <a href="#">الخصوصية</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ODY PRO. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
