@@ -47,7 +47,7 @@ body {
     border-bottom: 1px solid var(--border-color);
     box-shadow: 0 2px 16px rgba(0, 0, 0, 0.1);
     z-index: 1000;
-    padding: 12px 0;
+    padding: 6px 0;
 }
 
 .header-content {
@@ -72,6 +72,39 @@ body {
 
 .nav a:hover {
     color: var(--accent-purple);
+}
+
+/* Hamburger */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    z-index: 1001;
+}
+
+.hamburger span {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background: var(--text-primary);
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+.hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
 }
 
 /* Buttons */
@@ -1999,6 +2032,74 @@ body {
     z-index: 1;
 }
 
+/* About Section */
+.about-section {
+    padding: 120px 0;
+    background: var(--bg-secondary);
+}
+
+.about-content {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.about-intro {
+    text-align: center;
+    margin-top: 48px;
+    margin-bottom: 64px;
+}
+
+.about-lead {
+    font-size: 20px;
+    line-height: 1.8;
+    color: var(--text-secondary);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 32px;
+}
+
+.about-card {
+    background: var(--bg-card);
+    border: 2px solid var(--border-color);
+    border-radius: 16px;
+    padding: 36px 28px;
+    transition: all 0.3s ease;
+}
+
+.about-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 40px rgba(132, 66, 255, 0.1);
+    border-color: rgba(132, 66, 255, 0.3);
+}
+
+.about-icon {
+    font-size: 36px;
+    margin-bottom: 16px;
+}
+
+.about-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 16px;
+}
+
+.about-card p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: var(--text-secondary);
+    margin-bottom: 12px;
+}
+
+.about-card p:last-child {
+    margin-bottom: 0;
+}
+
 /* Responsive */
 @media (max-width: 1024px) {
     .hero-title {
@@ -2030,14 +2131,51 @@ body {
 
 @media (max-width: 768px) {
     .header-content {
-        flex-direction: column;
-        gap: 16px;
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .hamburger {
+        display: flex;
+        position: relative;
+        z-index: 1002;
     }
 
     .nav {
-        flex-wrap: wrap;
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(255, 255, 255, 0.98);
+        backdrop-filter: blur(12px);
+        flex-direction: column;
+        align-items: center;
         justify-content: center;
-        gap: 16px;
+        gap: 28px;
+        z-index: 1001;
+        padding: 80px 20px 40px;
+    }
+
+    .nav.open {
+        display: flex;
+    }
+
+    .nav a {
+        font-size: 22px;
+        font-weight: 600;
+        padding: 8px 0;
+    }
+
+    .nav .language-selector {
+        margin-left: 0;
+        margin-top: 16px;
+    }
+
+    .nav .language-selector select {
+        font-size: 16px;
+        padding: 12px 20px;
     }
 
     .hero {
@@ -2076,11 +2214,100 @@ body {
     }
 
     .table-wrapper {
-        overflow-x: scroll;
+        overflow-x: hidden;
     }
 
     .pricing-table {
-        min-width: 800px;
+        min-width: unset;
+        width: 100%;
+    }
+
+    .pricing-table thead {
+        display: none;
+    }
+
+    .pricing-table tbody {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .pricing-table tr {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 4px;
+        padding: 10px 12px;
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .pricing-table tr.section-separator {
+        grid-template-columns: 1fr;
+        background: linear-gradient(135deg, rgba(132, 66, 255, 0.08) 0%, rgba(255, 62, 181, 0.05) 100%);
+        padding: 12px;
+        border-radius: 8px;
+        margin-top: 8px;
+    }
+
+    .pricing-table tr.section-separator td {
+        border: none;
+        text-align: left;
+        font-size: 13px;
+    }
+
+    .pricing-table td.feature-name {
+        grid-column: 1 / -1;
+        text-align: left;
+        font-size: 14px;
+        font-weight: 700;
+        padding-bottom: 6px;
+        border-bottom: none;
+    }
+
+    .pricing-table td {
+        padding: 6px 4px;
+        font-size: 12px;
+        border-bottom: none;
+        text-align: center;
+    }
+
+    .pricing-table td:not(.feature-name):not([colspan]) {
+        background: rgba(0, 0, 0, 0.02);
+        border-radius: 6px;
+        padding: 8px 4px;
+    }
+
+    .pricing-table td:not(.feature-name):not([colspan])::before {
+        display: block;
+        font-size: 10px;
+        font-weight: 600;
+        color: var(--text-secondary);
+        margin-bottom: 2px;
+    }
+
+    .pricing-table td:not(.feature-name):not([colspan]):nth-child(2)::before {
+        content: "A la carte";
+    }
+
+    .pricing-table td:not(.feature-name):not([colspan]):nth-child(3)::before {
+        content: "99€/mois";
+    }
+
+    .pricing-table td:not(.feature-name):not([colspan]):nth-child(4)::before {
+        content: "800€/mois";
+    }
+
+    .pricing-table td.highlight-column {
+        border-left: none;
+        border-right: none;
+        background: rgba(132, 66, 255, 0.06);
+    }
+
+    .pricing-table td.highlight-column.premium {
+        background: linear-gradient(180deg, rgba(255, 191, 0, 0.08) 0%, rgba(255, 62, 181, 0.08) 100%);
+    }
+
+    .pricing-table th.feature-column {
+        min-width: unset;
     }
 
     .features-main-title {
@@ -2205,5 +2432,17 @@ body {
     .conclusion-title {
         font-size: 32px;
         margin-bottom: 48px;
+    }
+
+    .about-section {
+        padding: 60px 0;
+    }
+
+    .about-lead {
+        font-size: 17px;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
     }
 }

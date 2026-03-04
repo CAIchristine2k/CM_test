@@ -54,21 +54,26 @@
         <div class="container">
             <div class="header-content">
                 <div class="logo">
-                    <img src="logoody.svg" alt="ODY PRO" width="80" height="80">
+                    <img src="logoody.svg" alt="ODY PRO" width="55" height="55">
                 </div>
+                <button class="hamburger" onclick="this.classList.toggle('active');document.querySelector('.nav').classList.toggle('open')" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
                 <nav class="nav">
-                    <a href="#tarifs">Tariffe</a>
-                    <a href="#fonctionnalites">Funzionalit&agrave;</a>
-                    <a href="#offres">Siti Web</a>
-                    <a href="#community">Social Media</a>
+                    <a href="#tarifs" onclick="document.querySelector('.nav').classList.remove('open');document.querySelector('.hamburger').classList.remove('active')">Tariffe</a>
+                    <a href="#fonctionnalites" onclick="document.querySelector('.nav').classList.remove('open');document.querySelector('.hamburger').classList.remove('active')">Funzionalit&agrave;</a>
+                    <a href="#offres" onclick="document.querySelector('.nav').classList.remove('open');document.querySelector('.hamburger').classList.remove('active')">Siti Web</a>
+                    <a href="#community" onclick="document.querySelector('.nav').classList.remove('open');document.querySelector('.hamburger').classList.remove('active')">Social Media</a>
                     <div class="language-selector">
                         <select onchange="window.location.href=this.value">
-                            <option value="index.html">&#x1F1EB;&#x1F1F7; Fran&ccedil;ais</option>
-                            <option value="index-en.html">&#x1F1EC;&#x1F1E7; English</option>
-                            <option value="index.html#zh-version">&#x1F1E8;&#x1F1F3; &#x4E2D;&#x6587;</option>
-                            <option value="index-it.html" selected>&#x1F1EE;&#x1F1F9; Italiano</option>
-                            <option value="index-de.html">&#x1F1E9;&#x1F1EA; Deutsch</option>
-                            <option value="index-ar.html">&#x1F1F8;&#x1F1E6; &#x627;&#x644;&#x639;&#x631;&#x628;&#x64A;&#x629;</option>
+                            <option value="index.html">🇫🇷 Français</option>
+                            <option value="index-en.html">🇬🇧 English</option>
+                            <option value="index-it.html" selected>🇮🇹 Italiano</option>
+                            <option value="index-de.html">🇩🇪 Deutsch</option>
+                            <option value="index-ar.html">🇸🇦 العربية</option>
+                            <option value="index-zh.html">🇨🇳 中文</option>
                         </select>
                     </div>
                 </nav>
@@ -172,6 +177,13 @@
                                 <span class="small">Costi di attivazione su preventivo</span>
                             </td>
                             <td>19,90 &euro;/mese</td>
+                            <td class="highlight-column"><span class="check">&check;</span></td>
+                            <td class="highlight-column premium"><span class="check">&check;</span></td>
+                        </tr>
+
+                        <tr>
+                            <td class="feature-name">Registratore di cassa tattile certificato NF525</td>
+                            <td>39,90 &euro;/mese</td>
                             <td class="highlight-column"><span class="check">&check;</span></td>
                             <td class="highlight-column premium"><span class="check">&check;</span></td>
                         </tr>
@@ -574,7 +586,7 @@
                     <ul class="cm-features">
                         <li>Gestione account Instagram &amp; TikTok</li>
                         <li>Shooting foto &amp; video professionale</li>
-                        <li>Da 10 a 15 contenuti al mese (post, reel, video brevi)</li>
+                        <li>Da 9 a 12 contenuti al mese (post, reel, video brevi)</li>
                         <li>Linea editoriale chiara e coerente con il tuo brand</li>
                         <li>1-2 proposte di collaborazione con influencer (costi non inclusi)</li>
                     </ul>
@@ -588,7 +600,7 @@
                     <ul class="cm-features">
                         <li>Gestione account Instagram &amp; TikTok</li>
                         <li>Shooting foto &amp; video professionale Premium</li>
-                        <li>Da 20 a 25 contenuti al mese (post, reel, video brevi)</li>
+                        <li>Da 16 a 20 contenuti al mese (post, reel, video brevi)</li>
                         <li>Strategia marketing social media avanzata</li>
                         <li>2-4 proposte di collaborazione con influencer mirati (costi non inclusi)</li>
                         <li>Analisi continua e ottimizzazione delle performance</li>

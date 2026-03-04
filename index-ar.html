@@ -54,21 +54,26 @@
         <div class="container">
             <div class="header-content">
                 <div class="logo">
-                    <img src="logoody.svg" alt="ODY PRO" width="80" height="80">
+                    <img src="logoody.svg" alt="ODY PRO" width="55" height="55">
                 </div>
+                <button class="hamburger" onclick="this.classList.toggle('active');document.querySelector('.nav').classList.toggle('open')" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
                 <nav class="nav">
-                    <a href="#tarifs">الأسعار</a>
-                    <a href="#fonctionnalites">الميزات</a>
-                    <a href="#offres">المواقع الإلكترونية</a>
-                    <a href="#community">وسائل التواصل</a>
+                    <a href="#tarifs" onclick="document.querySelector('.nav').classList.remove('open');document.querySelector('.hamburger').classList.remove('active')">الأسعار</a>
+                    <a href="#fonctionnalites" onclick="document.querySelector('.nav').classList.remove('open');document.querySelector('.hamburger').classList.remove('active')">الميزات</a>
+                    <a href="#offres" onclick="document.querySelector('.nav').classList.remove('open');document.querySelector('.hamburger').classList.remove('active')">المواقع الإلكترونية</a>
+                    <a href="#community" onclick="document.querySelector('.nav').classList.remove('open');document.querySelector('.hamburger').classList.remove('active')">وسائل التواصل</a>
                     <div class="language-selector">
                         <select onchange="window.location.href=this.value">
-                            <option value="index.html">&#x1F1EB;&#x1F1F7; Fran&ccedil;ais</option>
-                            <option value="index-en.html">&#x1F1EC;&#x1F1E7; English</option>
-                            <option value="index.html#zh-version">&#x1F1E8;&#x1F1F3; &#x4E2D;&#x6587;</option>
-                            <option value="index-it.html">&#x1F1EE;&#x1F1F9; Italiano</option>
-                            <option value="index-de.html">&#x1F1E9;&#x1F1EA; Deutsch</option>
-                            <option value="index-ar.html" selected>&#x1F1F8;&#x1F1E6; &#x627;&#x644;&#x639;&#x631;&#x628;&#x64A;&#x629;</option>
+                            <option value="index.html">🇫🇷 Français</option>
+                            <option value="index-en.html">🇬🇧 English</option>
+                            <option value="index-it.html">🇮🇹 Italiano</option>
+                            <option value="index-de.html">🇩🇪 Deutsch</option>
+                            <option value="index-ar.html" selected>🇸🇦 العربية</option>
+                            <option value="index-zh.html">🇨🇳 中文</option>
                         </select>
                     </div>
                 </nav>
@@ -172,6 +177,13 @@
                                 <span class="small">رسوم التفعيل حسب العرض</span>
                             </td>
                             <td>19,90&euro;/شهر</td>
+                            <td class="highlight-column"><span class="check">&check;</span></td>
+                            <td class="highlight-column premium"><span class="check">&check;</span></td>
+                        </tr>
+
+                        <tr>
+                            <td class="feature-name">جهاز كاشير تسجيل المدفوعات بشاشة لمس معتمد NF525</td>
+                            <td>39,90 &euro;/شهرياً</td>
                             <td class="highlight-column"><span class="check">&check;</span></td>
                             <td class="highlight-column premium"><span class="check">&check;</span></td>
                         </tr>
@@ -574,7 +586,7 @@
                     <ul class="cm-features">
                         <li>إدارة حسابات Instagram &amp; TikTok</li>
                         <li>تصوير صور وفيديو احترافي</li>
-                        <li>من 10 إلى 15 محتوى شهريًا (منشورات، ريلز، فيديوهات قصيرة)</li>
+                        <li>من 9 إلى 12 محتوى شهريًا (منشورات، ريلز، فيديوهات قصيرة)</li>
                         <li>خط تحريري واضح ومتوافق مع علامتك التجارية</li>
                         <li>1 إلى 2 اقتراح تعاون مع مؤثرين (التكاليف غير مشمولة)</li>
                     </ul>
@@ -588,7 +600,7 @@
                     <ul class="cm-features">
                         <li>إدارة حسابات Instagram &amp; TikTok</li>
                         <li>تصوير صور وفيديو احترافي مميز</li>
-                        <li>من 20 إلى 25 محتوى شهريًا (منشورات، ريلز، فيديوهات قصيرة)</li>
+                        <li>من 16 إلى 20 محتوى شهريًا (منشورات، ريلز، فيديوهات قصيرة)</li>
                         <li>استراتيجية تسويق متقدمة على وسائل التواصل</li>
                         <li>2 إلى 4 اقتراحات تعاون مع مؤثرين مستهدفين (التكاليف غير مشمولة)</li>
                         <li>تحليل مستمر وتحسين الأداء</li>
