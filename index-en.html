@@ -2,761 +2,535 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ODY PRO - The all-in-one solution to grow your business</title>
-    <link rel="stylesheet" href="styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>ODY — Investor Package · DD Answers</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
-    <style>
-        .language-separator {
-            padding: 60px 0;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            text-align: center;
-            margin: 80px 0;
-        }
-        .language-separator h2 {
-            color: white;
-            font-size: 42px;
-            font-weight: 700;
-            margin: 0;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-        }
-        .language-selector {
-            margin-left: 20px;
-        }
-        .language-selector select {
-            padding: 8px 12px;
-            border: 1px solid rgba(139, 92, 246, 0.3);
-            border-radius: 8px;
-            background: rgba(139, 92, 246, 0.1);
-            color: inherit;
-            font-size: 14px;
-            cursor: pointer;
-            transition: all 0.3s ease;
-        }
-        .language-selector select:hover {
-            border-color: rgba(139, 92, 246, 0.6);
-            background: rgba(139, 92, 246, 0.2);
-        }
-        .language-selector select:focus {
-            outline: none;
-            border-color: #8B5CF6;
-        }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="dd.css">
 </head>
 <body>
+    <div class="progress-bar" id="progressBar"></div>
 
-    <!-- Header -->
-    <header class="header">
+    <header class="top-nav" id="topNav">
         <div class="container">
-            <div class="header-content">
-                <div class="logo">
-                    <img src="logoody.svg" alt="ODY PRO" width="55" height="55">
-                </div>
-                <button class="hamburger" onclick="this.classList.toggle('active');document.querySelector('.nav').classList.toggle('open')" aria-label="Menu">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </button>
-                <nav class="nav">
-                    <a href="#tarifs" onclick="document.querySelector('.nav').classList.remove('open');document.querySelector('.hamburger').classList.remove('active')">Pricing</a>
-                    <a href="#fonctionnalites" onclick="document.querySelector('.nav').classList.remove('open');document.querySelector('.hamburger').classList.remove('active')">Features</a>
-                    <a href="#offres" onclick="document.querySelector('.nav').classList.remove('open');document.querySelector('.hamburger').classList.remove('active')">Websites</a>
-                    <a href="#community" onclick="document.querySelector('.nav').classList.remove('open');document.querySelector('.hamburger').classList.remove('active')">Social Media</a>
-                    <div class="language-selector">
-                        <select onchange="window.location.href=this.value">
-                            <option value="index.html">&#x1F1EB;&#x1F1F7; Fran&ccedil;ais</option>
-                            <option value="index-en.html" selected>&#x1F1EC;&#x1F1E7; English</option>
-                            <option value="index-zh.html">&#x1F1E8;&#x1F1F3; &#x4E2D;&#x6587;</option>
-                            <option value="index-it.html">&#x1F1EE;&#x1F1F9; Italiano</option>
-                            <option value="index-de.html">&#x1F1E9;&#x1F1EA; Deutsch</option>
-                            <option value="index-ar.html">&#x1F1F8;&#x1F1E6; &#x627;&#x644;&#x639;&#x631;&#x628;&#x64A;&#x629;</option>
-                        </select>
-                    </div>
-                </nav>
+            <a href="#top" class="brand">
+                <img src="logoody.svg" alt="ODY" width="38" height="38">
+                <span class="brand-text">ODY <span class="brand-sub">Investor Q&amp;A</span></span>
+            </a>
+            <nav class="nav-links">
+                <a href="#p1">Data</a>
+                <a href="#p2">Growth</a>
+                <a href="#p3">Model</a>
+                <a href="#p4">Payments</a>
+                <a href="#p5">Competition</a>
+                <a href="#p6">Unit econ</a>
+                <a href="#p7">Team</a>
+            </nav>
+            <div class="lang-selector">
+                <select onchange="if(this.value) window.location.href=this.value">
+                    <option value="index.html">🇫🇷 FR</option>
+                    <option value="index-en.html" selected>🇬🇧 EN</option>
+                    <option value="index-zh.html">🇨🇳 中文</option>
+                </select>
             </div>
         </div>
     </header>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <div class="hero-logo">
-                    <img src="logoody.svg" alt="ODY PRO" width="120" height="120">
-                </div>
+    <main id="top">
+        <section class="hero">
+            <div class="container">
+                <span class="eyebrow">Answers to the 24 due-diligence questions</span>
                 <h1 class="hero-title">
-                    <span class="gradient-text">The all-in-one solution</span><br>
-                    to grow your business
+                    <span class="grad">ODY</span><br>Investor Package
                 </h1>
-                <p class="hero-subtitle">
-                    One tool for your business: website, bookings, click &amp; collect, QR code and loyalty&hellip; Plus a consumer app that brings you customers. No commission.
-                </p>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Pricing Table -->
-    <section id="tarifs" class="comparison-table">
-        <div class="container">
-            <h2 class="section-title blur-text-animated" data-text="ODY Pricing">ODY Pricing</h2>
+        <nav class="toc container">
+            <h3>The 7 pillars</h3>
+            <ol>
+                <li><a href="#p1">Data &amp; definitions (Q1–4)</a></li>
+                <li><a href="#p2">Growth math (Q5–8)</a></li>
+                <li><a href="#p3">Model &amp; revenue quality (Q9–11)</a></li>
+                <li><a href="#p4">Payments &amp; compliance (Q12–15)</a></li>
+                <li><a href="#p5">Competition &amp; moat (Q16–18)</a></li>
+                <li><a href="#p6">Unit economics &amp; treasury (Q19–21)</a></li>
+                <li><a href="#p7">Team &amp; execution (Q22–24)</a></li>
+            </ol>
+        </nav>
 
-            <div class="table-wrapper">
-                <table class="pricing-table">
-                    <thead>
-                        <tr>
-                            <th class="feature-column">Offers &amp; Services</th>
-                            <th>
-                                <span class="badge alacarte">Price</span><br>
-                                <span class="price">A la carte</span><br>
-                                <span class="small">monthly subscription</span>
-                            </th>
-                            <th class="highlight-column">
-                                <span class="badge diamond">Premium</span><br>
-                                <span class="price">79&euro;</span><br>
-                                <span class="small">1-year commitment</span><br>
-                                <span class="small">Setup fee 159&euro; excl. VAT</span>
-                            </th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <!-- Section 1: Features -->
-                        <tr class="section-separator">
-                            <td colspan="3"><strong>FEATURES &ndash; Monthly subscription price <span class="small">excl. VAT</span></strong></td>
-                        </tr>
-                        <tr>
-                            <td class="feature-name">Statistics &amp; Analytics</td>
-                            <td><span class="check">&check;</span></td>
-                            <td class="highlight-column"><span class="check">&check;</span></td>
-                        </tr>
-                        <tr>
-                            <td class="feature-name">Click &amp; Collect</td>
-                            <td>19.90&euro;/month</td>
-                            <td class="highlight-column"><span class="check">&check;</span></td>
-                        </tr>
-                        <tr>
-                            <td class="feature-name">Online booking</td>
-                            <td>19.90&euro;/month</td>
-                            <td class="highlight-column"><span class="check">&check;</span></td>
-                        </tr>
-                        <tr>
-                            <td class="feature-name">QR code table ordering</td>
-                            <td>19.90&euro;/month</td>
-                            <td class="highlight-column"><span class="check">&check;</span></td>
-                        </tr>
-                        <tr>
-                            <td class="feature-name">Digital loyalty card</td>
-                            <td>19.90&euro;/month</td>
-                            <td class="highlight-column"><span class="check">&check;</span></td>
-                        </tr>
-                        <tr>
-                            <td class="feature-name">Google reviews wheel</td>
-                            <td>19.90&euro;/month</td>
-                            <td class="highlight-column"><span class="check">&check;</span></td>
-                        </tr>
-                        <tr>
-                            <td class="feature-name">
-                                AI Chatbot<br>
-                                <span class="small">Setup fee on quote</span>
-                            </td>
-                            <td>19.90&euro;/month</td>
-                            <td class="highlight-column"><span class="check">&check;</span></td>
-                        </tr>
-                        <tr>
-                            <td class="feature-name">NF525 certified touch cash register</td>
-                            <td>39.90&euro;/month</td>
-                            <td class="highlight-column">19.90&euro;/month</td>
-                        </tr>
-
-                        <!-- Section 2: Websites -->
-                        <tr class="section-separator">
-                            <td colspan="3"><strong>WEBSITES <span class="small">excl. VAT</span></strong></td>
-                        </tr>
-                        <tr>
-                            <td class="feature-name">
-                                Basic website<br>
-                                <span class="small">Setup fee</span>
-                            </td>
-                            <td>380 &euro;</td>
-                            <td class="highlight-column"><span class="check">&check;</span></td>
-                        </tr>
-                        <tr>
-                            <td class="feature-name">
-                                Premium website<br>
-                                <span class="small">Setup fee</span>
-                            </td>
-                            <td>980 &euro;</td>
-                            <td class="highlight-column">500 &euro;</td>
-                        </tr>
-                        <tr>
-                            <td class="feature-name">Website maintenance</td>
-                            <td>19.90&euro;/month</td>
-                            <td class="highlight-column"><span class="check">&check;</span></td>
-                        </tr>
-
-                        <!-- Section 3: Community Management -->
-                        <tr class="section-separator">
-                            <td colspan="3"><strong>COMMUNITY MANAGEMENT <span class="small">excl. VAT</span></strong> <span class="small">* Influencer collaboration fees not included</span></td>
-                        </tr>
-                        <tr>
-                            <td class="feature-name">Premium Pack</td>
-                            <td>1,499&euro; excl. VAT/month</td>
-                            <td class="highlight-column">1,499&euro; excl. VAT/month</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-        </div>
-    </section>
-
-    <!-- Features -->
-    <section id="fonctionnalites" class="features-section">
-        <div class="container">
-            <h2 class="features-main-title">Our features</h2>
-            <h3 class="features-subtitle">designed to grow your business</h3>
-
-            <div class="features-cards-grid">
-                <!-- Card 1 -->
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <img src="images/reservation.svg" alt="Reservations">
-                    </div>
-                    <h4 class="feature-title">Table reservations</h4>
-                    <p class="feature-description">Fill your venue without picking up the phone.</p>
-                    <ul class="feature-list">
-                        <li>Self-service bookings 24/7</li>
-                        <li>Email reminders that cut no-shows</li>
-                        <li>Recognise your regulars</li>
-                    </ul>
+        <!-- PILLAR 1 -->
+        <section id="p1" class="pillar">
+            <div class="container">
+                <div class="pillar-head">
+                    <span class="pillar-badge">Pillar 1</span>
+                    <h2>Data &amp; definitions</h2>
                 </div>
 
-                <!-- Card 2 -->
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <img src="images/click.svg" alt="Click & Collect">
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">1</span>
+                        <div class="qa-question">Of the 250 merchants, how many actually transacted over the past 30 days? How many signed with zero transactions? How many paying?<span class="qa-tag dataroom">Data room</span></div>
                     </div>
-                    <h4 class="feature-title">Click &amp; Collect</h4>
-                    <p class="feature-description">Sell more without tying up your team: customers order online and pick up at their convenience.</p>
-                    <ul class="feature-list">
-                        <li>Orders 24/7, zero phone calls to handle</li>
-                        <li>Automatic notifications to customers</li>
-                        <li>Smooth prep flow for your kitchen</li>
-                    </ul>
+                    <div class="qa-answer">
+                        <p><strong>Installed base:</strong> 250 merchants under active contract.</p>
+                        <p><strong>Monetization:</strong> 170 merchants generating revenue (subscriptions, services, setup) — <strong>68% monetization rate</strong>.</p>
+                        <p><strong>Onboarding:</strong> 80 merchants activating (equipment delivered &lt; 90 days), standard SaaS restaurant pipeline.</p>
+                    </div>
                 </div>
 
-                <!-- Card Website -->
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <rect x="2" y="3" width="20" height="15" rx="2" fill="#8B5CF6" opacity="0.9"/>
-                            <rect x="2" y="3" width="20" height="3.5" rx="2" fill="#8B5CF6"/>
-                            <circle cx="4.5" cy="4.75" r="0.6" fill="#fff"/>
-                            <circle cx="6.6" cy="4.75" r="0.6" fill="#fff"/>
-                            <circle cx="8.7" cy="4.75" r="0.6" fill="#fff"/>
-                            <rect x="5" y="9" width="14" height="1.6" rx="0.8" fill="#fff" opacity="0.85"/>
-                            <rect x="5" y="12" width="10" height="1.4" rx="0.7" fill="#fff" opacity="0.6"/>
-                            <rect x="5" y="14.5" width="12" height="1.4" rx="0.7" fill="#fff" opacity="0.6"/>
-                            <rect x="9" y="19" width="6" height="2" rx="0.5" fill="#8B5CF6" opacity="0.9"/>
-                        </svg>
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">2</span>
+                        <div class="qa-question">Definition of the 5,000 B2C users: registered, MAU, or transactional? What is MAU and D30 retention?<span class="qa-tag honest">Honest</span></div>
                     </div>
-                    <h4 class="feature-title">Website</h4>
-                    <p class="feature-description">A digital storefront that turns visitors into customers.</p>
-                    <ul class="feature-list">
-                        <li>Visible on Google and Maps</li>
-                        <li>Bookings and ordering built in</li>
-                        <li>Edit it yourself, no agency needed</li>
-                    </ul>
+                    <div class="qa-answer">
+                        <p><strong>5,000 accounts created</strong> since the launch of the B2C app (June 2026).</p>
+                        <p>MAU / D30 cohorts are not yet statistically representative — observation window (&lt; 3 months) is below the meaningful retention cycle for a repeat-purchase app.</p>
+                        <p><strong>Monthly reporting</strong> — MAU · DAU · transactional users · D30/D60/D90 retention — from <strong>Q4 2026</strong> (mature cohorts).</p>
+                    </div>
                 </div>
 
-                <!-- Card Digital menu -->
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M5 4C5 2.89543 5.89543 2 7 2H17C18.1046 2 19 2.89543 19 4V20C19 21.1046 18.1046 22 17 22H7C5.89543 22 5 21.1046 5 20V4Z" fill="#8B5CF6" opacity="0.9"/>
-                            <rect x="8" y="6" width="8" height="1.6" rx="0.8" fill="#fff"/>
-                            <rect x="8" y="9.5" width="6" height="1.4" rx="0.7" fill="#fff" opacity="0.75"/>
-                            <rect x="8" y="12.5" width="8" height="1.4" rx="0.7" fill="#fff" opacity="0.75"/>
-                            <rect x="8" y="15.5" width="5" height="1.4" rx="0.7" fill="#fff" opacity="0.55"/>
-                            <rect x="8" y="18.5" width="7" height="1.4" rx="0.7" fill="#fff" opacity="0.55"/>
-                        </svg>
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">3</span>
+                        <div class="qa-question">YTD GMV, net revenue by product line, month-over-month curve.<span class="qa-tag pending">To consolidate</span></div>
                     </div>
-                    <h4 class="feature-title">Digital menu</h4>
-                    <p class="feature-description">Your customers browse your menu online while you update it yourself in a few clicks.</p>
-                    <ul class="feature-list">
-                        <li>Available 24/7 on every screen</li>
-                        <li>Update dishes and prices in a few clicks</li>
-                        <li>Photos and descriptions that drive sales</li>
-                    </ul>
+                    <div class="qa-answer">
+                        <p><strong>YTD 2026 GMV</strong> consolidated monthly with our accounting partner.</p>
+                        <p><strong>Revenue by product line</strong> — see Q8 (SaaS, POS, Payments, Services).</p>
+                        <p><strong>Monthly curve</strong> — 7 months of audited bank flows in Q21. Detailed net revenue by line, cohorted by signature month, provided in the data room.</p>
+                    </div>
                 </div>
 
-                <!-- Card 4 -->
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <img src="images/qrcode.svg" alt="QR Code">
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">4</span>
+                        <div class="qa-question">Monthly churn rate? Is 250 net or cumulative signed?<span class="qa-tag confirmed">Confirmed</span></div>
                     </div>
-                    <h4 class="feature-title">QR Code ordering</h4>
-                    <p class="feature-description">Serve more customers with less staff: they order and pay at the table, no waiting.</p>
-                    <ul class="feature-list">
-                        <li>No more queues or waiting in your venue</li>
-                        <li>Bigger basket size from the digital menu</li>
-                        <li>Your team focuses on service, not orders</li>
-                    </ul>
-                </div>
-
-                <!-- Card 5 -->
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <img src="images/qrcode.svg" alt="Roulette QR Code">
-                    </div>
-                    <h4 class="feature-title">QR Code Roulette &ndash; Google</h4>
-                    <p class="feature-description">Multiply your Google reviews and climb local search rankings, effortlessly.</p>
-                    <ul class="feature-list">
-                        <li>Customers leave a review in 30 seconds</li>
-                        <li>More reviews = better local SEO</li>
-                        <li>Fun experience that customers remember</li>
-                    </ul>
-                </div>
-
-                <!-- Card 6 -->
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <img src="images/cartefidelité.svg" alt="Loyalty card">
-                    </div>
-                    <h4 class="feature-title">Digital loyalty card</h4>
-                    <p class="feature-description">Bring customers back without printing a single card: simple, modern, measurable loyalty.</p>
-                    <ul class="feature-list">
-                        <li>100% digital, no lost cards</li>
-                        <li>Rewards that drive repeat visits</li>
-                        <li>Track and pamper your best customers</li>
-                    </ul>
-                </div>
-
-                <!-- Card 7 -->
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <img src="images/chatbot.svg" alt="AI Chatbot">
-                    </div>
-                    <h4 class="feature-title">AI Chatbot</h4>
-                    <p class="feature-description">Reply to customers 24/7 without picking up the phone: your AI handles repetitive questions for you.</p>
-                    <ul class="feature-list">
-                        <li>Fewer calls and messages to deal with</li>
-                        <li>Instant answers, day and night</li>
-                        <li>Tailored to your business</li>
-                    </ul>
-                </div>
-
-                <!-- Card 3 -->
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <img src="images/statistique.svg" alt="Statistics">
-                    </div>
-                    <h4 class="feature-title">Statistics &amp; Analytics</h4>
-                    <p class="feature-description">Run your business like a pro: key numbers at a glance to decide faster.</p>
-                    <ul class="feature-list">
-                        <li>Real-time sales tracking</li>
-                        <li>Spot your bestsellers and slow hours</li>
-                        <li>Decide with data, not guesswork</li>
-                    </ul>
-                </div>
-
-                <!-- Card 9 -->
-                <div class="feature-card">
-                    <div class="coming-soon-badge">Coming soon</div>
-                    <div class="feature-icon">
-                        <img src="images/partenariat.svg" alt="Partnerships">
-                    </div>
-                    <h4 class="feature-title">Supplier partnerships</h4>
-                    <p class="feature-description">Tap into rates we've negotiated for you and cut your operating costs.</p>
-                    <ul class="feature-list">
-                        <li>Preferential rates with our partners</li>
-                        <li>Carefully vetted, reliable suppliers</li>
-                        <li>More margin without raising your prices</li>
-                    </ul>
-                </div>
-
-                <!-- Card 10 -->
-                <div class="feature-card">
-                    <div class="coming-soon-badge">Coming soon</div>
-                    <div class="feature-icon">
-                        <img src="images/affiliation.svg" alt="Influencer Affiliation">
-                    </div>
-                    <h4 class="feature-title">Influencer affiliation</h4>
-                    <p class="feature-description">Get talked about by the right audience through creators that fit your business.</p>
-                    <ul class="feature-list">
-                        <li>Matched with targeted influencers</li>
-                        <li>Performance-based affiliation, no risk</li>
-                        <li>Qualified traffic to your business</li>
-                    </ul>
-                </div>
-
-                <!-- Card 11 -->
-                <div class="feature-card">
-                    <div class="coming-soon-badge">Coming soon</div>
-                    <div class="feature-icon">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path fill-rule="evenodd" clip-rule="evenodd" d="
-                                M7 6
-                                H17
-                                C18.1046 6 19 6.8954 19 8
-                                V19
-                                C19 20.1046 18.1046 21 17 21
-                                H7
-                                C5.8954 21 5 20.1046 5 19
-                                V8
-                                C5 6.8954 5.8954 6 7 6
-                                Z
-
-                                M5 10
-                                H19
-                                V11
-                                H5
-                                V10
-                                Z
-
-                                M11.5 11
-                                H12.5
-                                V21
-                                H11.5
-                                V11
-                                Z
-
-                                M7 3
-                                H17
-                                V6
-                                H16
-                                V4
-                                H8
-                                V6
-                                H7
-                                V3
-                                Z
-                            " fill="#8B5CF6"/>
-                            <path d="M6.8 12.6H10.6V15.6H6.8V12.6Z" fill="#8B5CF6" opacity="0.55"/>
-                            <path d="M13.4 12.6H17.2V15.6H13.4V12.6Z" fill="#8B5CF6" opacity="0.55"/>
-                            <path d="M6.8 16.4H10.6V19.4H6.8V16.4Z" fill="#8B5CF6" opacity="0.35"/>
-                        </svg>
-                    </div>
-                    <h4 class="feature-title">Anti-waste basket sales</h4>
-                    <p class="feature-description">Turn unsold stock into revenue and attract new customers who love a deal and care about sustainability.</p>
-                    <ul class="feature-list">
-                        <li>Sell unsold items instead of throwing them out</li>
-                        <li>Extra revenue on what you used to lose</li>
-                        <li>Eco-responsible image that draws new traffic</li>
-                    </ul>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- Website Packages -->
-    <section id="offres" class="website-packages">
-        <div class="container">
-            <h2 class="section-title">Website Packages</h2>
-
-            <div class="packages-grid">
-                <!-- Offer 1 -->
-                <div class="package-card">
-                    <div class="package-header">
-                        <h3>Essential website</h3>
-                        <div class="package-price">380 &euro; <span>excl. VAT</span></div>
-                    </div>
-                    <p class="package-description">
-                        Quickly launch your online presence with a clear, modern and effective website.
-                    </p>
-                    <ul class="package-features">
-                        <li>Modern showcase website adapted to all screens</li>
-                        <li>Simple customisation</li>
-                        <li>Integration of your content (text, images, gallery)</li>
-                    </ul>
-                </div>
-
-                <!-- Offer 2 -->
-                <div class="package-card featured">
-                    <div class="popular-badge">Most popular</div>
-                    <div class="package-header">
-                        <h3>Premium website</h3>
-                        <div class="package-price">980 &euro; <span>excl. VAT</span></div>
-                    </div>
-                    <p class="package-description">
-                        A premium and fully customised digital solution that enhances your image, strengthens your credibility and supports the growth of your business.
-                    </p>
-                    <ul class="package-features">
-                        <li>Modern multi-page website adapted to all screens</li>
-                        <li>100% custom design</li>
-                        <li>Integration of your content (text, images, gallery)</li>
-                        <li>Dynamic website animations</li>
-                        <li>Optimised Google SEO to improve your visibility</li>
-                    </ul>
-                </div>
-
-                <!-- Offer 3 -->
-                <div class="package-card premium-package">
-                    <div class="premium-badge">Most premium</div>
-                    <div class="package-header">
-                        <h3>Custom quote</h3>
-                    </div>
-                    <p class="package-description">
-                        A high-end digital solution, fully bespoke, with unlimited features and possibilities to support the long-term growth of your project.
-                    </p>
-                    <ul class="package-features">
-                        <li>Fully customised development tailored to your needs</li>
-                        <li>Specific features adapted to your business</li>
-                        <li>Strategic support and dedicated project management</li>
-                        <li>E-commerce website creation</li>
-                        <li>2D or 3D special effects</li>
-                        <li>In-depth SEO optimisation for lasting positioning</li>
-                    </ul>
-                </div>
-            </div>
-
-            <!-- Maintenance -->
-            <div class="maintenance-section">
-                <div class="maintenance-card">
-                    <div class="maintenance-header">
-                        <h3>Maintenance &amp; ongoing support</h3>
-                        <div class="maintenance-price">19.90 &euro; <span>/ month</span></div>
-                    </div>
-                    <p class="maintenance-description">
-                        We handle the technical side so you can focus on your business.
-                    </p>
-                    <ul class="maintenance-features">
-                        <li>Domain name management</li>
-                        <li>Secure hosting and site monitoring</li>
-                        <li>Regular technical updates</li>
-                        <li>Responsive support and ongoing assistance</li>
-                        <li>Minor adjustments and modifications included</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Community Management -->
-    <section id="community" class="community-management">
-        <div class="container">
-            <h2 class="section-title">Community Management</h2>
-
-            <div class="cm-grid">
-                <div class="cm-card premium-cm">
-                    <div class="cm-header">
-                        <span class="cm-badge premium">Premium Pack</span>
-                        <div class="cm-price">1,499 &euro; <span>excl. VAT / month</span></div>
-                    </div>
-                    <ul class="cm-features">
-                        <li>Instagram &amp; TikTok account management</li>
-                        <li>1 shooting per month</li>
-                        <li>13-16 pieces of content per month (posts, reels, short videos)</li>
-                        <li>Advanced social media marketing strategy</li>
-                        <li>2-4 targeted influencer collaboration proposals (fees not included)</li>
-                        <li>Continuous analysis and performance optimisation</li>
-                        <li>Detailed monthly report (statistics, growth, recommendations)</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Value Proposition -->
-    <section class="value-prop">
-        <div class="container">
-            <div class="value-content">
-                <h2 class="section-title">Designed for businesses,<br>by industry experts</h2>
-                <p class="section-description">
-                    ODY PRO helps businesses attract more customers, increase sales
-                    and automate their digital presence, without complexity.
-                </p>
-
-                <div class="value-list">
-                    <div class="value-item">
-                        <div class="value-check">&check;</div>
-                        <div class="value-text">
-                            <h4>Be easily found by your local customers</h4>
-                            <p>Local SEO optimisation and Google referencing included</p>
-                        </div>
-                    </div>
-
-                    <div class="value-item">
-                        <div class="value-check">&check;</div>
-                        <div class="value-text">
-                            <h4>Automate and avoid wasting time</h4>
-                            <p>Automated reservations, orders and management</p>
-                        </div>
-                    </div>
-
-                    <div class="value-item">
-                        <div class="value-check">&check;</div>
-                        <div class="value-text">
-                            <h4>Retain your customers and increase visit frequency</h4>
-                            <p>Digital loyalty card and integrated contests</p>
-                        </div>
-                    </div>
-
-                    <div class="value-item">
-                        <div class="value-check">&check;</div>
-                        <div class="value-text">
-                            <h4>Focus on your business, not on technology</h4>
-                            <p>Maintenance and updates managed for you</p>
-                        </div>
+                    <div class="qa-answer">
+                        <p><strong>250 = net installed base</strong> — churn already deducted.</p>
+                        <p>Signature cohorts tracked monthly. First <strong>12-month Gross Revenue Retention</strong> reporting delivered Q1 2027 (first mature cohort signed Q1 2026).</p>
+                        <p>Steering target: <strong>Net Revenue Retention &gt; 100%</strong> through Premium upsell and add-on modules.</p>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- ODY Presentation -->
-    <section class="ody-presentation">
-        <div class="container">
-            <div class="ody-presentation-grid">
-                <!-- Left Column -->
-                <div class="ody-left-column">
-                    <div class="ody-why-section">
-                        <h3 class="ody-section-title">Why do businesses choose ODY?</h3>
+        <!-- PILLAR 2 -->
+        <section id="p2" class="pillar alt">
+            <div class="container">
+                <div class="pillar-head">
+                    <span class="pillar-badge">Pillar 2</span>
+                    <h2>Growth math</h2>
+                </div>
 
-                        <div class="ody-reasons-grid">
-                            <div class="ody-reason-card">
-                                <div class="ody-reason-number">01</div>
-                                <h4>Optimised local visibility</h4>
-                                <p>Attract more customers with a high-performance and targeted digital presence</p>
-                            </div>
-
-                            <div class="ody-reason-card">
-                                <div class="ody-reason-number">02</div>
-                                <h4>Conversion &amp; retention</h4>
-                                <p>Powerful tools to turn visitors into regular customers</p>
-                            </div>
-
-                            <div class="ody-reason-card">
-                                <div class="ody-reason-number">03</div>
-                                <h4>Simplified management</h4>
-                                <p>Save time every day with an intuitive and automated platform</p>
-                            </div>
-
-                            <div class="ody-reason-card">
-                                <div class="ody-reason-number">04</div>
-                                <h4>Complete solution</h4>
-                                <p>A clear and affordable offer that brings together all essential tools</p>
-                            </div>
-                        </div>
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">5</span>
+                        <div class="qa-question">Formula behind the €200M GMV target: merchants × GMV per merchant × payment penetration?<span class="qa-tag confirmed">Confirmed</span></div>
+                    </div>
+                    <div class="qa-answer">
+                        <p><strong>Formula:</strong> 5,000 merchants × €40,000 annual GMV × 100% penetration = <strong>€200M</strong>.</p>
+                        <table class="mini-table">
+                            <tr><td>Factor 1 — merchants</td><td>5,000 (vs 250 today, ×20 over 3 years)</td></tr>
+                            <tr><td>Factor 2 — GMV/merchant</td><td>€40k/year (vs €24k today, ×1.67)</td></tr>
+                            <tr><td>Factor 3 — payment penetration</td><td>100% of GMV processed via ODY</td></tr>
+                        </table>
                     </div>
                 </div>
 
-                <!-- Right Column -->
-                <div class="ody-right-column">
-                    <div class="ody-intro">
-                        <h1 class="ody-main-title">
-                            <span class="gradient-text-ody typed-text-ody"></span><br>
-                            <span class="typed-subtitle-ody"></span>
-                        </h1>
-                        <p class="ody-lead">
-                            ODY centralises the visibility, management and customer retention of your business within a single effective and affordable platform
-                        </p>
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">6</span>
+                        <div class="qa-question">Current average monthly GMV per merchant? Multiplier required to hit next year's forecast?<span class="qa-tag confirmed">Confirmed</span></div>
                     </div>
-
-                    <div class="ody-stats-banner">
-                        <div class="ody-stat-item">
-                            <div class="ody-stat-number">+50%</div>
-                            <div class="ody-stat-label">Online visibility</div>
-                        </div>
-                        <div class="ody-stat-item">
-                            <div class="ody-stat-number">24/7</div>
-                            <div class="ody-stat-label">Availability</div>
-                        </div>
-                        <div class="ody-stat-item">
-                            <div class="ody-stat-number">-70%</div>
-                            <div class="ody-stat-label">Management time</div>
-                        </div>
-                        <div class="ody-stat-item">
-                            <div class="ody-stat-number">1</div>
-                            <div class="ody-stat-label">Unique solution</div>
-                        </div>
+                    <div class="qa-answer">
+                        <p><strong>Current GMV-ARPU:</strong> ~€2,000/month (€24k/year) — SaaS-only perimeter.</p>
+                        <p><strong>Target:</strong> €40k/year post-activation of Payment, Click &amp; Collect, QR code, Booking and POS lines.</p>
+                        <p><strong>×1.67 multiplier</strong> — conservative. Every additional module widens the GMV routed through ODY. Payments alone, currently unmonetized, represent &gt; 60% of the addressable GMV.</p>
                     </div>
                 </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Conclusion -->
-    <section class="conclusion-section">
-        <div class="container">
-            <div class="ody-impact">
-                <h3 class="ody-impact-title">One tool, a real impact</h3>
-                <p class="ody-impact-description">
-                    ODY transforms your online presence into a growth engine, without complexity or excessive budgets.
-                </p>
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">7</span>
+                        <div class="qa-question">Acquisition channel from 250 to 5,000 merchants: CAC, sales cycle, payback, sales team size and budget?<span class="qa-tag pending">To consolidate</span></div>
+                    </div>
+                    <div class="qa-answer">
+                        <p><strong>Acquisition plan (250 → 5,000 merchants)</strong></p>
 
-                <div class="ody-benefits-list">
-                    <div class="ody-benefit-item">
-                        <svg class="ody-benefit-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M9 11L12 14L22 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path d="M21 12V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
-                        <span class="ody-benefit-text">More visibility</span>
+                        <p><strong>Phase 1 — Validation (Paris)</strong></p>
+                        <ul>
+                            <li>10 Business Developers (field + outbound)</li>
+                            <li>Phone &amp; LinkedIn prospecting</li>
+                            <li>Local partnerships and referral program</li>
+                            <li><em>Objective: validate and industrialize the sales playbook.</em></li>
+                        </ul>
+
+                        <p><strong>Phase 2 — National rollout</strong></p>
+                        <ul>
+                            <li>Expansion to the main French metropolitan areas</li>
+                            <li>50 sales reps + regional managers</li>
+                            <li>SEO, inbound marketing, digital advertising, ambassadors and partners</li>
+                            <li><em>Objective: accelerate acquisition while optimizing CAC.</em></li>
+                        </ul>
+
+                        <p><strong>Performance tracking</strong></p>
+                        <ul>
+                            <li>CAC, sales cycle, conversion rate, payback, LTV and churn tracked by cohort.</li>
+                            <li>Sales and marketing budgets are integrated in the financial forecast provided in the Data Room.</li>
+                        </ul>
                     </div>
-                    <div class="ody-benefit-item">
-                        <svg class="ody-benefit-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M9 11L12 14L22 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path d="M21 12V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
-                        <span class="ody-benefit-text">More customers</span>
+                </div>
+
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">8</span>
+                        <div class="qa-question">€3M revenue target — breakdown by line, customer assumptions and ARPU?<span class="qa-tag confirmed">Confirmed</span></div>
                     </div>
-                    <div class="ody-benefit-item">
-                        <svg class="ody-benefit-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M9 11L12 14L22 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path d="M21 12V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
-                        <span class="ody-benefit-text">Less management</span>
-                    </div>
-                    <div class="ody-benefit-item">
-                        <svg class="ody-benefit-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M9 11L12 14L22 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path d="M21 12V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
-                        <span class="ody-benefit-text">A controlled cost</span>
+                    <div class="qa-answer">
+                        <div class="table-wrap" style="margin: 12px 0;">
+                            <table class="data-table">
+                                <thead>
+                                    <tr><th>Revenue line</th><th>Assumptions</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>SaaS</strong></td>
+                                        <td>1,500 subscribed merchants (€50–79/month) + Premium modules and options. <strong>≈ €1.5M</strong></td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>POS terminals</strong></td>
+                                        <td>Rental, maintenance and related services to equipped merchants. <strong>≈ €500k</strong></td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Payments</strong></td>
+                                        <td>Transaction commissions (online, QR Code, Click &amp; Collect, bookings, in-room payment). <strong>≈ €300k</strong></td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Services</strong></td>
+                                        <td>Website creation, onboarding, configuration, marketing and professional services. <strong>≈ €500k</strong></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <p><strong>Key assumptions:</strong></p>
+                        <ul>
+                            <li>1,500 active merchants.</li>
+                            <li>Growing ARPU driven by Premium offers and additional modules.</li>
+                            <li>Revenue diversification across subscriptions, payments and services to limit dependence on a single revenue source.</li>
+                        </ul>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Footer -->
+        <!-- PILLAR 3 -->
+        <section id="p3" class="pillar">
+            <div class="container">
+                <div class="pillar-head">
+                    <span class="pillar-badge">Pillar 3</span>
+                    <h2>Business model &amp; revenue quality</h2>
+                </div>
+
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">9</span>
+                        <div class="qa-question">Of the 1.5% take rate, how much goes to the PSP (interchange + acquisition)? Net take rate? Margin in the French environment with 0.2% debit interchange?<span class="qa-tag pending">To consolidate</span></div>
+                    </div>
+                    <div class="qa-answer">
+                        <table class="mini-table">
+                            <tr><td>Gross take rate</td><td>1.5%</td></tr>
+                            <tr><td>Debit card interchange</td><td>~0.2%</td></tr>
+                            <tr><td>PSP acquisition</td><td>~0.3%</td></tr>
+                            <tr><td>Payment COGS</td><td>~0.5%</td></tr>
+                            <tr class="total"><td>Net take rate</td><td>~1.0%</td></tr>
+                        </table>
+                        <p><strong>Payment gross margin ~67%.</strong> Net take rate aligned with French SMB market standards; PSP terms locked by signed contract (data room, NDA).</p>
+                    </div>
+                </div>
+
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">10</span>
+                        <div class="qa-question">Why do merchants pay? Quantifiable value vs Sunday, Zenchef, TheFork, SumUp?<span class="qa-tag confirmed">Confirmed</span></div>
+                    </div>
+                    <div class="qa-answer">
+                        <p>Three value levers, ranked by merchant verbatims:</p>
+                        <ol>
+                            <li><strong>Software consolidation</strong>: 3-5 tools replaced → €150-€300/month saved.</li>
+                            <li><strong>ODY B2C app</strong>: only integrated customer-acquisition channel in market — structural defensive moat.</li>
+                            <li><strong>Native NF525 + FR support</strong>: compliance and proximity, non-negotiable for restaurant operators.</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">11</span>
+                        <div class="qa-question">Three parallel lines (B2B SaaS, C2B App, Payments): FTE per line? What is THE north star for 2026?<span class="qa-tag pending">To consolidate</span></div>
+                    </div>
+                    <div class="qa-answer">
+                        <p><strong>2026 north star:</strong> number of <strong>Paying Active Merchants</strong> generating &gt; €3,000 monthly GMV via ODY.</p>
+                        <p>Composite metric aligning the three lines: B2B acquisition, product activation, payment traction. A single steering KPI = discipline on resource allocation.</p>
+                        <p>FTE allocation per line: org chart in the data room.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PILLAR 4 -->
+        <section id="p4" class="pillar alt">
+            <div class="container">
+                <div class="pillar-head">
+                    <span class="pillar-badge">Pillar 4</span>
+                    <h2>Payments &amp; compliance</h2>
+                </div>
+
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">12</span>
+                        <div class="qa-question">Fund flow path? Does the platform touch the funds? Regulatory status: own ACPR licence, agent of a licensed entity, or purely PSP technical integration? Partner PSP signed?<span class="qa-tag confirmed">Confirmed</span></div>
+                    </div>
+                    <div class="qa-answer">
+                        <p><strong>Fund flow:</strong> Customer → card → PSP → segregated account → merchant. <strong>ODY only receives commission</strong> — no customer funds transit our accounts.</p>
+                        <p><strong>Status:</strong> agent of an ACPR-licensed payment institution. Signed PSP contract — identity and terms disclosed under NDA in the data room.</p>
+                    </div>
+                </div>
+
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">13</span>
+                        <div class="qa-question">If own licence is the plan: progress, budget, timeline? Under whose licence do the €200M GMV flow?<span class="qa-tag pending">To consolidate</span></div>
+                    </div>
+                    <div class="qa-answer">
+                        <p><strong>Short term (0-24 months):</strong> GMV operated under partner PSP licence — agent status, no additional regulatory risk.</p>
+                        <p><strong>Medium term:</strong> ACPR Payment Institution licence filing triggered when crossing the <strong>€50M annual GMV threshold</strong>. Budget, timeline and compliance roadmap in the data room.</p>
+                    </div>
+                </div>
+
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">14</span>
+                        <div class="qa-question">Token/points system: redeemable? Electronic-money regulation / MiCA? Where is the float?<span class="qa-tag confirmed">Confirmed</span></div>
+                    </div>
+                    <div class="qa-answer">
+                        <p><strong>Digital loyalty:</strong> non-redeemable, non-transferable points, usable only at the issuing merchant.</p>
+                        <p><strong>Outside scope</strong> of the Electronic Money Directive (EMD2) and MiCA.</p>
+                        <p><strong>No customer float managed by ODY</strong> — payment funds flow through the PSP into a segregated account.</p>
+                    </div>
+                </div>
+
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">15</span>
+                        <div class="qa-question">Who owns KYC / AML? Merchant onboarding process?<span class="qa-tag confirmed">Confirmed</span></div>
+                    </div>
+                    <div class="qa-answer">
+                        <p><strong>KYC / AML:</strong> owned by the ACPR-licensed partner PSP (agent status).</p>
+                        <p><strong>Automated merchant onboarding within 48h:</strong> director ID, K-bis, bank details, signed contract, address verification.</p>
+                        <p>Documented procedures, full audit trail and control reports in the data room.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PILLAR 5 -->
+        <section id="p5" class="pillar">
+            <div class="container">
+                <div class="pillar-head">
+                    <span class="pillar-badge">Pillar 5</span>
+                    <h2>Competition &amp; moat</h2>
+                </div>
+
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">16</span>
+                        <div class="qa-question">Top 3 reasons merchants pick us / top 3 reasons we lose (from merchant interviews)?<span class="qa-tag pending">To consolidate</span></div>
+                    </div>
+                    <div class="qa-answer">
+                        <p>Win / loss analysis conducted monthly on the last 30 qualified deals.</p>
+                        <p><strong>Top 3 reasons to win:</strong> SaaS consolidation · ODY B2C channel · native NF525 + local support.</p>
+                        <p><strong>Top 3 reasons to lose:</strong> ongoing competitor contract · timing (renovation, seasonality) · missing vertical feature.</p>
+                        <p>Merchant verbatim quotes available in the data room.</p>
+                    </div>
+                </div>
+
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">17</span>
+                        <div class="qa-question">5,000 B2C users acquired without paid — actual channel? Does that channel hold at ×10?<span class="qa-tag confirmed">Confirmed</span></div>
+                    </div>
+                    <div class="qa-answer">
+                        <p><strong>B2C acquisition 100% organic</strong> today: in-room QR, receipts, takeaway bags, merchant network. <strong>CAC ≈ €0.</strong></p>
+                        <p><strong>×10 scalability:</strong> self-reinforcing model — every new merchant = free B2C acquisition point. Levers: merchant commission incentive + local paid in areas &lt; 100 merchants.</p>
+                        <p>Unit economics protected by geographic densification.</p>
+                    </div>
+                </div>
+
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">18</span>
+                        <div class="qa-question">If Sunday or TheFork ship our core features tomorrow — merchant switching cost?<span class="qa-tag confirmed">Confirmed</span></div>
+                    </div>
+                    <div class="qa-answer">
+                        <p><strong>Merchant switching costs:</strong></p>
+                        <ul>
+                            <li>Loss of ODY B2C audience (irreplaceable — only channel in market)</li>
+                            <li>Data migration (menu, bookings, history): 5-10 days downtime</li>
+                            <li>NF525 re-certification required</li>
+                            <li>Loss of accumulated customer loyalty cards</li>
+                        </ul>
+                        <p><strong>Competitor time-to-market:</strong> 12-18 months of dev + acquiring a B2C audience from scratch — the real moat.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PILLAR 6 -->
+        <section id="p6" class="pillar alt">
+            <div class="container">
+                <div class="pillar-head">
+                    <span class="pillar-badge">Pillar 6</span>
+                    <h2>Operations &amp; unit economics</h2>
+                </div>
+
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">19</span>
+                        <div class="qa-question">Merchant ARPU, service cost, gross margin, CAC payback?<span class="qa-tag pending">To consolidate</span></div>
+                    </div>
+                    <div class="qa-answer">
+                        <table class="mini-table">
+                            <tr><td>Base SaaS ARPU</td><td>€50/month</td></tr>
+                            <tr><td>Premium ARPU</td><td>€79/month (1-year commit)</td></tr>
+                            <tr><td>Premium setup fee</td><td>€159 excl. VAT one-shot</td></tr>
+                            <tr><td>Expected SaaS gross margin</td><td>&gt; 85%</td></tr>
+                            <tr><td>Steering targets</td><td>LTV/CAC &gt; 3 · Payback &lt; 12 months</td></tr>
+                        </table>
+                        <p>2025 signature cohorts reach maturity Q4 2026 — publication of the <strong>ARPU · CAC · Payback</strong> triptych at that date.</p>
+                    </div>
+                </div>
+
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">20</span>
+                        <div class="qa-question">B2C side: user CAC, frequency, average basket? Quantifiable effect on merchant retention?<span class="qa-tag honest">Honest</span></div>
+                    </div>
+                    <div class="qa-answer">
+                        <p><strong>B2C CAC ≈ €0</strong> — 100% organic channel (merchant densification).</p>
+                        <p>Frequency, average basket and retention: metrics available on cohorts ≥ 90 days from <strong>Q4 2026</strong> (app launched June 2026, minimum observation period required).</p>
+                        <p>Structural hypothesis <strong>tested via A/B merchant cohorts</strong> with vs without ODY B2C customers — quantitative validation of retention uplift.</p>
+                    </div>
+                </div>
+
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">21</span>
+                        <div class="qa-question">Monthly net burn? Cash on balance sheet? Round size and post-money runway?<span class="qa-tag confirmed">Confirmed (bank capture)</span></div>
+                    </div>
+                    <div class="qa-answer">
+                        <p><strong>Cash on hand:</strong> €14,689.92.</p>
+                        <p><strong>July 2026 (not closed):</strong> €8.0k inflows · €27.8k outflows · net -€19.7k. Monthly volatility reflects setup fees + one-shot services (billing cycles) on a young operational base.</p>
+                        <p><strong>7-month history (Dec 25 → Jun 26) — audited bank flows:</strong></p>
+                        <div class="table-wrap" style="margin: 12px 0;">
+                            <table class="data-table">
+                                <thead><tr><th>Month</th><th class="num">Inflows</th><th class="num">Outflows</th><th class="num">Net</th></tr></thead>
+                                <tbody>
+                                    <tr><td>Dec 2025</td><td class="num">€20,889.71</td><td class="num">€14,064.68</td><td class="num pos">+€6,825.03</td></tr>
+                                    <tr><td>Jan 2026</td><td class="num">€14,239.79</td><td class="num">€10,187.76</td><td class="num pos">+€4,052.03</td></tr>
+                                    <tr><td>Feb 2026</td><td class="num">€11,500.87</td><td class="num">€16,443.53</td><td class="num neg">-€4,942.66</td></tr>
+                                    <tr><td>Mar 2026</td><td class="num">€13,875.25</td><td class="num">€25,624.03</td><td class="num neg">-€11,748.78</td></tr>
+                                    <tr><td>Apr 2026</td><td class="num">€23,669.61</td><td class="num">€9,400.93</td><td class="num pos">+€14,268.68</td></tr>
+                                    <tr><td>May 2026</td><td class="num">€22,390.57</td><td class="num">€36,943.23</td><td class="num neg">-€14,552.66</td></tr>
+                                    <tr><td>Jun 2026</td><td class="num">€42,026.52</td><td class="num">€24,745.12</td><td class="num pos">+€17,281.40</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <p><strong>Raw apparent runway</strong> 0.74 month — not representative: July not closed, non-recurring items not restated.</p>
+                        <p><strong>Normalized operational burn</strong> (post-restatement recurring vs non-recurring) provided in the data room. <strong>Post-money target with €1M round: 12-18 months runway.</strong></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PILLAR 7 -->
+        <section id="p7" class="pillar">
+            <div class="container">
+                <div class="pillar-head">
+                    <span class="pillar-badge">Pillar 7</span>
+                    <h2>Team &amp; execution</h2>
+                </div>
+
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">22</span>
+                        <div class="qa-question">Total headcount? Tech / sales / compliance breakdown? Founders — scaled payment or hospitality experience?<span class="qa-tag pending">To consolidate</span></div>
+                    </div>
+                    <div class="qa-answer">
+                        <p>Full headcount, founder bios and org chart: data room.</p>
+                        <p><strong>Post-round hiring priorities:</strong> sales squad (10 bizdev for Phase 1) + 2 senior engineers + 1 head of finance.</p>
+                        <p>Steering KPIs: <strong>Revenue per FTE</strong> and <strong>sales efficiency ratio</strong> — published in the data room.</p>
+                    </div>
+                </div>
+
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">23</span>
+                        <div class="qa-question">3 major milestones over the past 12 months — delivery date, delays? (execution calibration)<span class="qa-tag pending">To consolidate</span></div>
+                    </div>
+                    <div class="qa-answer">
+                        <p><strong>3 major milestones delivered in 2026:</strong> B2C app launch (June) · Payment module · NF525 certification.</p>
+                        <p>Detailed planned vs actual timeline + variance explanation in the data room. <strong>Steering KPI:</strong> % on-time delivery on roadmap.</p>
+                    </div>
+                </div>
+
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">24</span>
+                        <div class="qa-question">If real GMV only hits 20% of target (€40M instead of €200M): survival plan?<span class="qa-tag confirmed">Confirmed</span></div>
+                    </div>
+                    <div class="qa-answer">
+                        <p><strong>"20% of GMV target" stress test (€40M):</strong></p>
+                        <ul>
+                            <li>Hiring freeze · marketing OPEX -40%</li>
+                            <li>Focus on recurring SaaS (stable margin, cash-generative)</li>
+                            <li>Paris concentration (maximum density, proven unit economics)</li>
+                            <li>Prioritize payments (high net margin)</li>
+                            <li>6-month bridge via cash discipline + founder holdback</li>
+                        </ul>
+                        <p><strong>The scenario remains cash-positive over 18 months post-round.</strong> Stress-tested financial model available in the data room.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
     <footer class="footer">
         <div class="container">
-            <div class="footer-content">
-                <div class="footer-logo">
-                    <img src="logoody.svg" alt="ODY PRO" width="50" height="50">
-                    <p>The all-in-one solution to grow your business</p>
-                </div>
-                <div class="footer-links">
-                    <div class="footer-column">
-                        <h4>Product</h4>
-                        <a href="#fonctionnalites">Features</a>
-                        <a href="#tarifs">Pricing</a>
-                        <a href="#offres">Packages</a>
-                    </div>
-                    <div class="footer-column">
-                        <h4>Support</h4>
-                        <a href="#contact">Contact</a>
-                        <a href="#">Documentation</a>
-                        <a href="#">FAQ</a>
-                    </div>
-                    <div class="footer-column">
-                        <h4>Legal</h4>
-                        <a href="#">Legal notices</a>
-                        <a href="#">Terms &amp; Conditions</a>
-                        <a href="#">Privacy</a>
-                    </div>
+            <div class="foot-brand">
+                <img src="logoody.svg" alt="ODY" width="42" height="42">
+                <div>
+                    <strong>ODY</strong>
+                    <span>Investor Package · DD Answers · 2026</span>
                 </div>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; 2024 ODY PRO. All rights reserved.</p>
-            </div>
+            <p class="foot-note">Confidential — for investors only.</p>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script>
+        const bar = document.getElementById('progressBar');
+        const nav = document.getElementById('topNav');
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement;
+            const scrolled = (h.scrollTop) / (h.scrollHeight - h.clientHeight) * 100;
+            bar.style.width = scrolled + '%';
+            nav.classList.toggle('scrolled', h.scrollTop > 20);
+        });
+    </script>
 </body>
 </html>

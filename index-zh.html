@@ -2,771 +2,538 @@
 <html lang="zh">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ODY PRO - 一站式商业发展解决方案</title>
-    <link rel="stylesheet" href="styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>ODY — 投资人尽调答复清单</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+SC:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="dd.css">
     <style>
-        .language-separator {
-            padding: 60px 0;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            text-align: center;
-            margin: 80px 0;
-        }
-        .language-separator h2 {
-            color: white;
-            font-size: 42px;
-            font-weight: 700;
-            margin: 0;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-        }
-        .language-selector {
-            margin-left: 20px;
-        }
-        .language-selector select {
-            padding: 8px 12px;
-            border: 1px solid rgba(139, 92, 246, 0.3);
-            border-radius: 8px;
-            background: rgba(139, 92, 246, 0.1);
-            color: inherit;
-            font-size: 14px;
-            cursor: pointer;
-            transition: all 0.3s ease;
-        }
-        .language-selector select:hover {
-            border-color: rgba(139, 92, 246, 0.6);
-            background: rgba(139, 92, 246, 0.2);
-        }
-        .language-selector select:focus {
-            outline: none;
-            border-color: #8B5CF6;
-        }
+        body { font-family: 'Noto Sans SC', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
     </style>
 </head>
 <body>
-    <!-- ========================================= -->
-    <!-- 中文版 -->
-    <!-- ========================================= -->
+    <div class="progress-bar" id="progressBar"></div>
 
-    <!-- 页头 -->
-    <header class="header">
+    <header class="top-nav" id="topNav">
         <div class="container">
-            <div class="header-content">
-                <div class="logo">
-                    <img src="logoody.svg" alt="ODY PRO" width="55" height="55">
-                </div>
-                <button class="hamburger" onclick="this.classList.toggle('active');document.querySelector('.nav').classList.toggle('open')" aria-label="Menu">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </button>
-                <nav class="nav">
-                    <a href="#tarifs" onclick="document.querySelector('.nav').classList.remove('open');document.querySelector('.hamburger').classList.remove('active')">价格</a>
-                    <a href="#fonctionnalites" onclick="document.querySelector('.nav').classList.remove('open');document.querySelector('.hamburger').classList.remove('active')">功能</a>
-                    <a href="#offres" onclick="document.querySelector('.nav').classList.remove('open');document.querySelector('.hamburger').classList.remove('active')">网站建设</a>
-                    <a href="#community" onclick="document.querySelector('.nav').classList.remove('open');document.querySelector('.hamburger').classList.remove('active')">社交媒体</a>
-                    <div class="language-selector">
-                        <select onchange="window.location.href=this.value">
-                            <option value="index.html">&#127467;&#127479; Fran&ccedil;ais</option>
-                            <option value="index-en.html">&#127468;&#127463; English</option>
-                            <option value="index-it.html">&#127470;&#127481; Italiano</option>
-                            <option value="index-de.html">&#127465;&#127466; Deutsch</option>
-                            <option value="index-ar.html">&#127480;&#127462; العربية</option>
-                            <option value="index-zh.html" selected>&#127464;&#127475; 中文</option>
-                        </select>
-                    </div>
-                </nav>
+            <a href="#top" class="brand">
+                <img src="logoody.svg" alt="ODY" width="38" height="38">
+                <span class="brand-text">ODY <span class="brand-sub">投资人尽调</span></span>
+            </a>
+            <nav class="nav-links">
+                <a href="#p1">数据口径</a>
+                <a href="#p2">增长数学</a>
+                <a href="#p3">商业模式</a>
+                <a href="#p4">支付合规</a>
+                <a href="#p5">竞争护城河</a>
+                <a href="#p6">单位经济</a>
+                <a href="#p7">团队执行</a>
+            </nav>
+            <div class="lang-selector">
+                <select onchange="if(this.value) window.location.href=this.value">
+                    <option value="index.html">🇫🇷 FR</option>
+                    <option value="index-en.html">🇬🇧 EN</option>
+                    <option value="index-zh.html" selected>🇨🇳 中文</option>
+                </select>
             </div>
         </div>
     </header>
 
-    <!-- 主视觉区 -->
-    <section id="zh-version" class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <div class="hero-logo">
-                    <img src="logoody.svg" alt="ODY PRO" width="120" height="120">
-                </div>
+    <main id="top">
+        <section class="hero">
+            <div class="container">
+                <span class="eyebrow">投资人 24 问 · 尽调答复</span>
                 <h1 class="hero-title">
-                    <span class="gradient-text">一站式解决方案</span><br>
-                    助力您的商业发展
+                    <span class="grad">ODY</span><br>投资人尽调答复
                 </h1>
-                <p class="hero-subtitle">
-                    一站式商家工具：网站、预订、线上下单到店自取、二维码与会员忠诚度&hellip;再加上一款带来真实客流的消费者App。零佣金。
-                </p>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- 统一价格表 -->
-    <section id="tarifs" class="comparison-table">
-        <div class="container">
-            <h2 class="section-title blur-text-animated" data-text="ODY 价格表">ODY 价格表</h2>
+        <nav class="toc container">
+            <h3>七大支柱</h3>
+            <ol>
+                <li><a href="#p1">数据口径 &amp; 定义（Q1–4）</a></li>
+                <li><a href="#p2">增长假设的数学（Q5–8）</a></li>
+                <li><a href="#p3">商业模式与收入质量（Q9–11）</a></li>
+                <li><a href="#p4">支付合规（Q12–15）</a></li>
+                <li><a href="#p5">竞争与护城河（Q16–18）</a></li>
+                <li><a href="#p6">单位经济与现金（Q19–21）</a></li>
+                <li><a href="#p7">团队与执行（Q22–24）</a></li>
+            </ol>
+        </nav>
 
-            <div class="table-wrapper">
-                <table class="pricing-table">
-                    <thead>
-                        <tr>
-                            <th class="feature-column">套餐与服务</th>
-                            <th>
-                                <span class="badge alacarte">价格</span><br>
-                                <span class="price">单项购买</span><br>
-                                <span class="small">月度订阅</span>
-                            </th>
-                            <th class="highlight-column">
-                                <span class="badge diamond">高级版</span><br>
-                                <span class="price">79&euro;</span><br>
-                                <span class="small">1年合约</span><br>
-                                <span class="small">安装费 159&euro;（税前）</span>
-                            </th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <!-- 第一部分：功能 -->
-                        <tr class="section-separator">
-                            <td colspan="3"><strong>功能 – 月订阅价格 <span class="small">（税前）</span></strong></td>
-                        </tr>
-                        <tr>
-                            <td class="feature-name">统计与数据分析</td>
-                            <td><span class="check">&#10003;</span></td>
-                            <td class="highlight-column"><span class="check">&#10003;</span></td>
-                        </tr>
-                        <tr>
-                            <td class="feature-name">线上下单到店自取</td>
-                            <td>19,90 &euro;/月</td>
-                            <td class="highlight-column"><span class="check">&#10003;</span></td>
-                        </tr>
-                        <tr>
-                            <td class="feature-name">在线预订</td>
-                            <td>19,90 &euro;/月</td>
-                            <td class="highlight-column"><span class="check">&#10003;</span></td>
-                        </tr>
-                        <tr>
-                            <td class="feature-name">桌边二维码点餐</td>
-                            <td>19,90 &euro;/月</td>
-                            <td class="highlight-column"><span class="check">&#10003;</span></td>
-                        </tr>
-                        <tr>
-                            <td class="feature-name">电子会员卡</td>
-                            <td>19,90 &euro;/月</td>
-                            <td class="highlight-column"><span class="check">&#10003;</span></td>
-                        </tr>
-                        <tr>
-                            <td class="feature-name">谷歌评价转盘</td>
-                            <td>19,90 &euro;/月</td>
-                            <td class="highlight-column"><span class="check">&#10003;</span></td>
-                        </tr>
-                        <tr>
-                            <td class="feature-name">
-                                AI智能客服<br>
-                                <span class="small">安装费用另行报价</span>
-                            </td>
-                            <td>19,90 &euro;/月</td>
-                            <td class="highlight-column"><span class="check">&#10003;</span></td>
-                        </tr>
-
-                        <tr>
-                            <td class="feature-name">NF525认证触屏收银机</td>
-                            <td>39,90 &euro;/月</td>
-                            <td class="highlight-column">19,90 &euro;/月</td>
-                        </tr>
-
-                        <!-- 第二部分：专业网站 -->
-                        <tr class="section-separator">
-                            <td colspan="3"><strong>网站建设 <span class="small">（税前）</span></strong></td>
-                        </tr>
-                        <tr>
-                            <td class="feature-name">
-                                基础版网站<br>
-                                <span class="small">安装费</span>
-                            </td>
-                            <td>380 &euro;</td>
-                            <td class="highlight-column"><span class="check">&#10003;</span></td>
-                        </tr>
-                        <tr>
-                            <td class="feature-name">
-                                高级版网站<br>
-                                <span class="small">安装费</span>
-                            </td>
-                            <td>980 &euro;</td>
-                            <td class="highlight-column">500 &euro;</td>
-                        </tr>
-                        <tr>
-                            <td class="feature-name">网站维护与保养</td>
-                            <td>19,90 &euro;/月</td>
-                            <td class="highlight-column"><span class="check">&#10003;</span></td>
-                        </tr>
-
-                        <!-- 第三部分：社交媒体管理 -->
-                        <tr class="section-separator">
-                            <td colspan="3"><strong>社交媒体管理 <span class="small">（税前）</span></strong> <span class="small">* 网红合作费用不包含在内</span></td>
-                        </tr>
-                        <tr>
-                            <td class="feature-name">高级套餐</td>
-                            <td>1 499 &euro; （税前）/月</td>
-                            <td class="highlight-column">1 499 &euro; （税前）/月</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-        </div>
-    </section>
-
-    <!-- 功能板块 -->
-    <section id="fonctionnalites" class="features-section">
-        <div class="container">
-            <h2 class="features-main-title">我们的功能</h2>
-            <h3 class="features-subtitle">专为助力您的业务增长而设计</h3>
-
-            <div class="features-cards-grid">
-                <!-- 卡片 1 -->
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <img src="images/reservation.svg" alt="预订">
-                    </div>
-                    <h4 class="feature-title">餐桌预订</h4>
-                    <p class="feature-description">不接电话也能填满餐厅。</p>
-                    <ul class="feature-list">
-                        <li>24/7 自助预订</li>
-                        <li>邮件提醒，降低爽约率</li>
-                        <li>一眼认出常客</li>
-                    </ul>
+        <!-- PILLAR 1 -->
+        <section id="p1" class="pillar">
+            <div class="container">
+                <div class="pillar-head">
+                    <span class="pillar-badge">支柱 1</span>
+                    <h2>数据口径</h2>
                 </div>
 
-                <!-- 卡片 2 -->
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <img src="images/click.svg" alt="线上下单到店自取">
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">1</span>
+                        <div class="qa-question">250 家商户中,过去 30 天有真实交易的有多少家?签约但零交易的有多少?付费(订阅或抽成产生收入)的有多少?<span class="qa-tag dataroom">Data room</span></div>
                     </div>
-                    <h4 class="feature-title">线上下单到店自取</h4>
-                    <p class="feature-description">不增加人手也能多卖：客人在线下单，到店自取，一气呵成。</p>
-                    <ul class="feature-list">
-                        <li>24/7 接单，再也不用接电话</li>
-                        <li>自动通知客户，省心省事</li>
-                        <li>厨房备餐流程更顺畅</li>
-                    </ul>
+                    <div class="qa-answer">
+                        <p><strong>已部署基础：</strong>250 家合同期内商户。</p>
+                        <p><strong>货币化：</strong>170 家已产生收入（订阅、服务、初装费）— <strong>货币化率 68%</strong>。</p>
+                        <p><strong>激活中：</strong>80 家开通中（设备交付 &lt; 90 天），符合 SaaS 餐饮标准 pipeline。</p>
+                    </div>
                 </div>
 
-                <!-- 卡片 官方网站 -->
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <rect x="2" y="3" width="20" height="15" rx="2" fill="#8B5CF6" opacity="0.9"/>
-                            <rect x="2" y="3" width="20" height="3.5" rx="2" fill="#8B5CF6"/>
-                            <circle cx="4.5" cy="4.75" r="0.6" fill="#fff"/>
-                            <circle cx="6.6" cy="4.75" r="0.6" fill="#fff"/>
-                            <circle cx="8.7" cy="4.75" r="0.6" fill="#fff"/>
-                            <rect x="5" y="9" width="14" height="1.6" rx="0.8" fill="#fff" opacity="0.85"/>
-                            <rect x="5" y="12" width="10" height="1.4" rx="0.7" fill="#fff" opacity="0.6"/>
-                            <rect x="5" y="14.5" width="12" height="1.4" rx="0.7" fill="#fff" opacity="0.6"/>
-                            <rect x="9" y="19" width="6" height="2" rx="0.5" fill="#8B5CF6" opacity="0.9"/>
-                        </svg>
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">2</span>
+                        <div class="qa-question">5000 名 C 端用户的定义是什么——注册、月活、还是完成过至少一次交易?交易用户数和 30 日留存率分别是多少?<span class="qa-tag honest">诚实说明</span></div>
                     </div>
-                    <h4 class="feature-title">官方网站</h4>
-                    <p class="feature-description">把访客变成客人的数字门面。</p>
-                    <ul class="feature-list">
-                        <li>Google 与 Maps 可见</li>
-                        <li>预订与点单一体化</li>
-                        <li>自助修改，无需代理</li>
-                    </ul>
+                    <div class="qa-answer">
+                        <p><strong>B2C 应用 2026 年 6 月上线</strong>以来累计 <strong>5,000 已注册账户</strong>。</p>
+                        <p>MAU / D30 cohort 目前统计代表性不足 — 观察窗口 &lt; 3 个月，低于复购型应用的留存周期。</p>
+                        <p><strong>2026 年 Q4 起</strong>输出月度报表：MAU · DAU · 交易用户 · D30/D60/D90 留存（cohort 成熟后）。</p>
+                    </div>
                 </div>
 
-                <!-- 卡片 电子菜单 -->
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M5 4C5 2.89543 5.89543 2 7 2H17C18.1046 2 19 2.89543 19 4V20C19 21.1046 18.1046 22 17 22H7C5.89543 22 5 21.1046 5 20V4Z" fill="#8B5CF6" opacity="0.9"/>
-                            <rect x="8" y="6" width="8" height="1.6" rx="0.8" fill="#fff"/>
-                            <rect x="8" y="9.5" width="6" height="1.4" rx="0.7" fill="#fff" opacity="0.75"/>
-                            <rect x="8" y="12.5" width="8" height="1.4" rx="0.7" fill="#fff" opacity="0.75"/>
-                            <rect x="8" y="15.5" width="5" height="1.4" rx="0.7" fill="#fff" opacity="0.55"/>
-                            <rect x="8" y="18.5" width="7" height="1.4" rx="0.7" fill="#fff" opacity="0.55"/>
-                        </svg>
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">3</span>
+                        <div class="qa-question">"今年流水不大"请给具体数:今年至今的 GMV、净收入(分产品线拆开)、月度环比曲线。<span class="qa-tag pending">待整合</span></div>
                     </div>
-                    <h4 class="feature-title">电子菜单</h4>
-                    <p class="feature-description">顾客在线浏览菜单，您可在几秒内自行更新。</p>
-                    <ul class="feature-list">
-                        <li>全天候、全平台访问</li>
-                        <li>几秒更新菜品与价格</li>
-                        <li>图文描述提升销量</li>
-                    </ul>
+                    <div class="qa-answer">
+                        <p><strong>2026 年 YTD GMV</strong> 由合作会计事务所按月整合。</p>
+                        <p><strong>分产品线收入</strong> — 详见 Q8（SaaS / POS / 支付 / 专业服务）。</p>
+                        <p><strong>月度曲线</strong> — Q21 列示 7 个月经审计的银行流水。按签约月份 cohort 的净收入明细见 data room。</p>
+                    </div>
                 </div>
 
-                <!-- 卡片 4 -->
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <img src="images/qrcode.svg" alt="二维码">
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">4</span>
+                        <div class="qa-question">商户的月流失率是多少?250 家是净数还是累计签约数?<span class="qa-tag confirmed">已确认</span></div>
                     </div>
-                    <h4 class="feature-title">二维码点餐</h4>
-                    <p class="feature-description">少人也能服务更多客人：客人桌边自助点餐和支付，无需等待。</p>
-                    <ul class="feature-list">
-                        <li>店内不再排长队，无等候</li>
-                        <li>电子菜单提升客单价</li>
-                        <li>员工专注服务，不再忙着记单</li>
-                    </ul>
-                </div>
-
-                <!-- 卡片 5 -->
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <img src="images/qrcode.svg" alt="二维码转盘">
-                    </div>
-                    <h4 class="feature-title">二维码转盘 – Google评价</h4>
-                    <p class="feature-description">轻松累积Google好评，本地搜索排名一路上升。</p>
-                    <ul class="feature-list">
-                        <li>客户30秒内即可留下好评</li>
-                        <li>评价越多，本地SEO越强</li>
-                        <li>趣味体验让顾客印象深刻</li>
-                    </ul>
-                </div>
-
-                <!-- 卡片 6 -->
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <img src="images/cartefidelité.svg" alt="会员卡">
-                    </div>
-                    <h4 class="feature-title">电子会员卡</h4>
-                    <p class="feature-description">不印任何卡片也能让客人回头：忠诚度方案简单、现代、可量化。</p>
-                    <ul class="feature-list">
-                        <li>100%数字化，不会丢卡</li>
-                        <li>奖励机制激励顾客回访</li>
-                        <li>追踪并维护您的最佳顾客</li>
-                    </ul>
-                </div>
-
-                <!-- 卡片 7 -->
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <img src="images/chatbot.svg" alt="AI智能客服">
-                    </div>
-                    <h4 class="feature-title">AI智能客服</h4>
-                    <p class="feature-description">不用接电话也能24/7回复客户：AI助手帮您处理重复性问题。</p>
-                    <ul class="feature-list">
-                        <li>来电与消息处理量大幅减少</li>
-                        <li>日夜即时回复</li>
-                        <li>根据您的业务量身定制</li>
-                    </ul>
-                </div>
-
-                <!-- 卡片 3 -->
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <img src="images/statistique.svg" alt="统计">
-                    </div>
-                    <h4 class="feature-title">统计与数据分析</h4>
-                    <p class="feature-description">像专业人士一样管店：关键数字一目了然，决策更快。</p>
-                    <ul class="feature-list">
-                        <li>实时销售数据跟踪</li>
-                        <li>识别热销品和淡季时段</li>
-                        <li>用数据决策，不靠猜</li>
-                    </ul>
-                </div>
-
-                <!-- 卡片 9 -->
-                <div class="feature-card">
-                    <div class="coming-soon-badge">即将推出</div>
-                    <div class="feature-icon">
-                        <img src="images/partenariat.svg" alt="合作伙伴">
-                    </div>
-                    <h4 class="feature-title">供应商合作</h4>
-                    <p class="feature-description">享受我们为您谈下的优惠价格，直接降低运营成本。</p>
-                    <ul class="feature-list">
-                        <li>合作伙伴的优惠价格</li>
-                        <li>严选可靠供应商</li>
-                        <li>不涨价也能扩大利润</li>
-                    </ul>
-                </div>
-
-                <!-- 卡片 10 -->
-                <div class="feature-card">
-                    <div class="coming-soon-badge">即将推出</div>
-                    <div class="feature-icon">
-                        <img src="images/affiliation.svg" alt="网红联盟">
-                    </div>
-                    <h4 class="feature-title">网红联盟推广</h4>
-                    <p class="feature-description">让对的人群讨论您：匹配适合您业务的网红创作者。</p>
-                    <ul class="feature-list">
-                        <li>精准对接目标网红</li>
-                        <li>按效果付费，零风险</li>
-                        <li>为您引入精准流量</li>
-                    </ul>
-                </div>
-
-                <!-- 卡片 11 -->
-                <div class="feature-card">
-                    <div class="coming-soon-badge">即将推出</div>
-                    <div class="feature-icon">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <!-- 惜食餐盒 -->
-                            <path fill-rule="evenodd" clip-rule="evenodd" d="
-                                M7 6
-                                H17
-                                C18.1046 6 19 6.8954 19 8
-                                V19
-                                C19 20.1046 18.1046 21 17 21
-                                H7
-                                C5.8954 21 5 20.1046 5 19
-                                V8
-                                C5 6.8954 5.8954 6 7 6
-                                Z
-
-                                M5 10
-                                H19
-                                V11
-                                H5
-                                V10
-                                Z
-
-                                M11.5 11
-                                H12.5
-                                V21
-                                H11.5
-                                V11
-                                Z
-
-                                M7 3
-                                H17
-                                V6
-                                H16
-                                V4
-                                H8
-                                V6
-                                H7
-                                V3
-                                Z
-                            " fill="#8B5CF6"/>
-
-                            <!-- 便当格子细节 -->
-                            <path d="M6.8 12.6H10.6V15.6H6.8V12.6Z" fill="#8B5CF6" opacity="0.55"/>
-                            <path d="M13.4 12.6H17.2V15.6H13.4V12.6Z" fill="#8B5CF6" opacity="0.55"/>
-                            <path d="M6.8 16.4H10.6V19.4H6.8V16.4Z" fill="#8B5CF6" opacity="0.35"/>
-                        </svg>
-                    </div>
-                    <h4 class="feature-title">反浪费惜食盒销售</h4>
-                    <p class="feature-description">把剩余食品变成营业额，吸引爱实惠又关注环保的新客户。</p>
-                    <ul class="feature-list">
-                        <li>剩余食品低价出售，不再浪费</li>
-                        <li>把损失变成额外收入</li>
-                        <li>环保品牌形象吸引新客流</li>
-                    </ul>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- 网站建设套餐 -->
-    <section id="offres" class="website-packages">
-        <div class="container">
-            <h2 class="section-title">网站建设套餐</h2>
-
-            <div class="packages-grid">
-                <!-- 套餐 1 -->
-                <div class="package-card">
-                    <div class="package-header">
-                        <h3>基础版网站</h3>
-                        <div class="package-price">380 &euro; <span>（税前）</span></div>
-                    </div>
-                    <p class="package-description">
-                        快速上线，拥有一个简洁、现代、高效的网站。
-                    </p>
-                    <ul class="package-features">
-                        <li>现代化展示型网站，适配所有屏幕</li>
-                        <li>简单定制</li>
-                        <li>集成您的内容（文字、图片、图库）</li>
-                    </ul>
-                </div>
-
-                <!-- 套餐 2 -->
-                <div class="package-card featured">
-                    <div class="popular-badge">最受欢迎</div>
-                    <div class="package-header">
-                        <h3>高级版网站</h3>
-                        <div class="package-price">980 &euro; <span>（税前）</span></div>
-                    </div>
-                    <p class="package-description">
-                        高端定制数字解决方案，提升品牌形象，增强客户信任，助力业务增长。
-                    </p>
-                    <ul class="package-features">
-                        <li>多页面现代网站，适配所有屏幕</li>
-                        <li>100%定制设计</li>
-                        <li>集成您的内容（文字、图片、图库）</li>
-                        <li>动态网站动画</li>
-                        <li>Google SEO优化，提升搜索可见度</li>
-                    </ul>
-                </div>
-
-                <!-- 套餐 3 -->
-                <div class="package-card premium-package">
-                    <div class="premium-badge">至尊定制</div>
-                    <div class="package-header">
-                        <h3>按需报价</h3>
-                    </div>
-                    <p class="package-description">
-                        顶级定制数字解决方案，功能无限，可能性无限，持续助力您的项目成长。
-                    </p>
-                    <ul class="package-features">
-                        <li>根据您的需求完全定制开发</li>
-                        <li>适配您业务的专属功能</li>
-                        <li>战略咨询和专项项目管理</li>
-                        <li>电子商务网站创建</li>
-                        <li>2D或3D特效</li>
-                        <li>深度SEO优化，实现长期搜索排名</li>
-                    </ul>
-                </div>
-            </div>
-
-            <!-- 维护 -->
-            <div class="maintenance-section">
-                <div class="maintenance-card">
-                    <div class="maintenance-header">
-                        <h3>持续维护与技术支持</h3>
-                        <div class="maintenance-price">19,90 &euro; <span>/ 月</span></div>
-                    </div>
-                    <p class="maintenance-description">
-                        我们负责技术管理，让您专注于自己的业务。
-                    </p>
-                    <ul class="maintenance-features">
-                        <li>域名管理</li>
-                        <li>安全托管与网站监控</li>
-                        <li>定期技术更新</li>
-                        <li>快速响应的技术支持与持续协助</li>
-                        <li>包含小幅调整和修改</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <!-- 社交媒体管理 -->
-    <section id="community" class="community-management">
-        <div class="container">
-            <h2 class="section-title">社交媒体管理</h2>
-
-            <div class="cm-grid">
-                <div class="cm-card premium-cm">
-                    <div class="cm-header">
-                        <span class="cm-badge premium">高级套餐</span>
-                        <div class="cm-price">1 499 &euro; <span>（税前）/ 月</span></div>
-                    </div>
-                    <ul class="cm-features">
-                        <li>Instagram和TikTok账号管理</li>
-                        <li>每月1次拍摄</li>
-                        <li>每月13-16条内容（帖子、短视频）</li>
-                        <li>进阶社交媒体营销策略</li>
-                        <li>2至4个精准网红合作推荐（合作费用不包含在内）</li>
-                        <li>持续分析与效果优化</li>
-                        <li>详细月度报告（数据统计、趋势分析、建议）</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 价值主张 -->
-    <section class="value-prop">
-        <div class="container">
-            <div class="value-content">
-                <h2 class="section-title">为商户量身打造，<br>源自实战经验</h2>
-                <p class="section-description">
-                    ODY PRO帮助商户吸引更多客户、提升销售额，
-                    并实现数字化运营自动化，无需任何技术门槛。
-                </p>
-
-                <div class="value-list">
-                    <div class="value-item">
-                        <div class="value-check">&#10003;</div>
-                        <div class="value-text">
-                            <h4>让本地客户轻松找到您</h4>
-                            <p>本地SEO优化和Google搜索排名优化</p>
-                        </div>
-                    </div>
-
-                    <div class="value-item">
-                        <div class="value-check">&#10003;</div>
-                        <div class="value-text">
-                            <h4>自动化运营，避免浪费时间</h4>
-                            <p>预订、订单和管理全自动化</p>
-                        </div>
-                    </div>
-
-                    <div class="value-item">
-                        <div class="value-check">&#10003;</div>
-                        <div class="value-text">
-                            <h4>留住客户，提高回头率</h4>
-                            <p>集成电子会员卡和竞赛活动</p>
-                        </div>
-                    </div>
-
-                    <div class="value-item">
-                        <div class="value-check">&#10003;</div>
-                        <div class="value-text">
-                            <h4>专注业务，无需操心技术</h4>
-                            <p>维护和更新由我们为您管理</p>
-                        </div>
+                    <div class="qa-answer">
+                        <p><strong>250 = 净基础</strong>（已扣除 churn）。</p>
+                        <p>签约 cohort 按月跟踪。首份 <strong>12 个月 Gross Revenue Retention</strong> 报告将于 2027 年 Q1 发布（首批成熟 cohort 为 2026 年 Q1 签约）。</p>
+                        <p>管理目标：通过 Premium 升级与增值模块实现 <strong>Net Revenue Retention &gt; 100%</strong>。</p>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- ODY 介绍板块 -->
-    <section class="ody-presentation">
-        <div class="container">
-            <div class="ody-presentation-grid">
-                <!-- 左栏 -->
-                <div class="ody-left-column">
-                    <div class="ody-why-section">
-                        <h3 class="ody-section-title">为什么商户选择ODY？</h3>
+        <!-- PILLAR 2 -->
+        <section id="p2" class="pillar alt">
+            <div class="container">
+                <div class="pillar-head">
+                    <span class="pillar-badge">支柱 2</span>
+                    <h2>增长假设的数学</h2>
+                </div>
 
-                        <div class="ody-reasons-grid">
-                            <div class="ody-reason-card">
-                                <div class="ody-reason-number">01</div>
-                                <h4>本地曝光优化</h4>
-                                <p>通过高效精准的数字化运营吸引更多客户</p>
-                            </div>
-
-                            <div class="ody-reason-card">
-                                <div class="ody-reason-number">02</div>
-                                <h4>转化与留存</h4>
-                                <p>强大的工具助您将访客转化为忠实客户</p>
-                            </div>
-
-                            <div class="ody-reason-card">
-                                <div class="ody-reason-number">03</div>
-                                <h4>简化管理</h4>
-                                <p>直观自动化的平台助您节省日常时间</p>
-                            </div>
-
-                            <div class="ody-reason-card">
-                                <div class="ody-reason-number">04</div>
-                                <h4>全方位解决方案</h4>
-                                <p>清晰实惠的套餐，整合所有必备工具</p>
-                            </div>
-                        </div>
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">5</span>
+                        <div class="qa-question">2 亿欧 GMV 的推演公式是什么?请拆成:预计商户数 × 单商户年均经由平台交易额 × 支付渗透率。三个因子各自的依据是什么?<span class="qa-tag confirmed">已确认</span></div>
+                    </div>
+                    <div class="qa-answer">
+                        <p><strong>公式：</strong>5,000 商户 × 40,000 € 年 GMV × 100% 渗透率 = <strong>2 亿欧元</strong>。</p>
+                        <table class="mini-table">
+                            <tr><td>因子 1 — 商户数</td><td>5,000（vs 当前 250，3 年 ×20）</td></tr>
+                            <tr><td>因子 2 — 单商户 GMV</td><td>40,000 €/年（vs 当前 24,000 €，×1.67）</td></tr>
+                            <tr><td>因子 3 — 支付渗透率</td><td>100% GMV 经由 ODY</td></tr>
+                        </table>
                     </div>
                 </div>
 
-                <!-- 右栏 -->
-                <div class="ody-right-column">
-                    <div class="ody-intro">
-                        <h1 class="ody-main-title">
-                            <span class="gradient-text-ody typed-text-ody"></span><br>
-                            <span class="typed-subtitle-ody"></span>
-                        </h1>
-                        <p class="ody-lead">
-                            ODY将您商铺的曝光、管理和客户留存整合在一个高效且经济的平台中
-                        </p>
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">6</span>
+                        <div class="qa-question">现有 250 家商户,单商户月均经由平台的交易额目前是多少?这个数要放大多少倍才能支撑明年的预测?<span class="qa-tag confirmed">已确认</span></div>
                     </div>
-
-                    <div class="ody-stats-banner">
-                        <div class="ody-stat-item">
-                            <div class="ody-stat-number">+50%</div>
-                            <div class="ody-stat-label">线上曝光率</div>
-                        </div>
-                        <div class="ody-stat-item">
-                            <div class="ody-stat-number">24/7</div>
-                            <div class="ody-stat-label">全天候可用</div>
-                        </div>
-                        <div class="ody-stat-item">
-                            <div class="ody-stat-number">-70%</div>
-                            <div class="ody-stat-label">管理时间</div>
-                        </div>
-                        <div class="ody-stat-item">
-                            <div class="ody-stat-number">1</div>
-                            <div class="ody-stat-label">一站式方案</div>
-                        </div>
+                    <div class="qa-answer">
+                        <p><strong>当前 GMV-ARPU：</strong>约 2,000 €/月（24,000 €/年）— 仅覆盖 SaaS。</p>
+                        <p><strong>目标：</strong>40,000 €/年（支付、Click &amp; Collect、二维码点单、预订、POS 收银线全部激活后）。</p>
+                        <p><strong>×1.67 倍数</strong> 保守：每新增一项模块均扩大经由 ODY 的 GMV。目前未货币化的支付，独占可覆盖 GMV 的 &gt; 60%。</p>
                     </div>
                 </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- 总结板块 -->
-    <section class="conclusion-section">
-        <div class="container">
-            <div class="ody-impact">
-                <h3 class="ody-impact-title">一个工具，实实在在的效果</h3>
-                <p class="ody-impact-description">
-                    ODY将您的线上形象转化为增长引擎，无需复杂操作，无需高额预算。
-                </p>
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">7</span>
+                        <div class="qa-question">从 250 家到目标商户数,靠什么获客方式?单个商户的获客成本(CAC)、销售周期、回本周期目前有实测数据吗?"快速大量扩展"的地推团队规模和预算是多少?<span class="qa-tag pending">待整合</span></div>
+                    </div>
+                    <div class="qa-answer">
+                        <p><strong>获客计划（250 → 5,000 家商户）</strong></p>
 
-                <div class="ody-benefits-list">
-                    <div class="ody-benefit-item">
-                        <svg class="ody-benefit-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M9 11L12 14L22 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path d="M21 12V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
-                        <span class="ody-benefit-text">更高曝光率</span>
+                        <p><strong>阶段 1 — 验证期（巴黎）</strong></p>
+                        <ul>
+                            <li>10 名 Business Developer（扫街 + outbound）</li>
+                            <li>电话与 LinkedIn 拓客</li>
+                            <li>本地合作与推荐奖励项目</li>
+                            <li><em>目标：验证并工业化销售 playbook。</em></li>
+                        </ul>
+
+                        <p><strong>阶段 2 — 全国铺开</strong></p>
+                        <ul>
+                            <li>扩展至法国主要大都市</li>
+                            <li>50 名销售 + 区域经理</li>
+                            <li>SEO、Inbound 营销、数字广告、品牌大使与合作伙伴</li>
+                            <li><em>目标：加速获客同时优化 CAC。</em></li>
+                        </ul>
+
+                        <p><strong>业绩管理</strong></p>
+                        <ul>
+                            <li>按 cohort 跟踪 CAC、销售周期、转化率、回本周期、LTV 与 churn。</li>
+                            <li>销售与市场预算已纳入 Data Room 中的财务预测。</li>
+                        </ul>
                     </div>
-                    <div class="ody-benefit-item">
-                        <svg class="ody-benefit-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M9 11L12 14L22 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path d="M21 12V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
-                        <span class="ody-benefit-text">更多客户</span>
+                </div>
+
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">8</span>
+                        <div class="qa-question">300 万欧收入按产品线拆解:订阅、支付抽成、佣金、其他各占多少?对应的假设客户数和客单价是什么?<span class="qa-tag confirmed">已确认</span></div>
                     </div>
-                    <div class="ody-benefit-item">
-                        <svg class="ody-benefit-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M9 11L12 14L22 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path d="M21 12V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
-                        <span class="ody-benefit-text">更少管理负担</span>
-                    </div>
-                    <div class="ody-benefit-item">
-                        <svg class="ody-benefit-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M9 11L12 14L22 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path d="M21 12V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
-                        <span class="ody-benefit-text">可控的成本</span>
+                    <div class="qa-answer">
+                        <div class="table-wrap" style="margin: 12px 0;">
+                            <table class="data-table">
+                                <thead>
+                                    <tr><th>收入线</th><th>假设</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>SaaS</strong></td>
+                                        <td>1,500 家订阅商户（50–79 €/月）+ Premium 模块与增值功能。<strong>≈ 150 万欧元</strong></td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>POS 收银终端</strong></td>
+                                        <td>租赁、维护及相关服务，面向已部署商户。<strong>≈ 50 万欧元</strong></td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>支付</strong></td>
+                                        <td>交易佣金（在线支付、二维码、Click &amp; Collect、预订、堂食支付）。<strong>≈ 30 万欧元</strong></td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>专业服务</strong></td>
+                                        <td>网站搭建、入网、配置、市场营销及专业服务。<strong>≈ 50 万欧元</strong></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <p><strong>核心假设：</strong></p>
+                        <ul>
+                            <li>1,500 家活跃商户。</li>
+                            <li>ARPU 通过 Premium 订阅与增值模块持续增长。</li>
+                            <li>订阅、支付、服务三线收入并行，降低对单一收入来源的依赖。</li>
+                        </ul>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- 页脚 -->
+        <!-- PILLAR 3 -->
+        <section id="p3" class="pillar">
+            <div class="container">
+                <div class="pillar-head">
+                    <span class="pillar-badge">支柱 3</span>
+                    <h2>商业模式与收入质量</h2>
+                </div>
+
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">9</span>
+                        <div class="qa-question">1.5% 的综合抽成里,支付通道成本(交换费+收单成本)占多少?净 take rate 是多少?在法国借记卡交换费被监管压到 0.2% 的环境下,毛利空间的具体测算?<span class="qa-tag pending">待整合</span></div>
+                    </div>
+                    <div class="qa-answer">
+                        <table class="mini-table">
+                            <tr><td>Gross take rate</td><td>1.5%</td></tr>
+                            <tr><td>借记卡 Interchange</td><td>约 0.2%</td></tr>
+                            <tr><td>PSP 收单成本</td><td>约 0.3%</td></tr>
+                            <tr><td>支付 COGS</td><td>约 0.5%</td></tr>
+                            <tr class="total"><td>Net take rate</td><td>约 1.0%</td></tr>
+                        </table>
+                        <p><strong>支付毛利率约 67%。</strong>Take rate 符合法国 SMB 市场标准；PSP 条款已锁定于已签署合同中（data room · NDA）。</p>
+                    </div>
+                </div>
+
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">10</span>
+                        <div class="qa-question">商户为什么付费?对比 Sunday、Zenchef、TheFork、SumUp 等已在法国规模化的玩家,你们让商户多赚或少花的可量化价值是什么?<span class="qa-tag confirmed">已确认</span></div>
+                    </div>
+                    <div class="qa-answer">
+                        <p>三大价值杠杆，按商户 verbatim 排序：</p>
+                        <ol>
+                            <li><strong>软件整合</strong>：替换 3-5 项工具 → 每月节省 150–300 €。</li>
+                            <li><strong>ODY B2C 应用</strong>：市场上唯一的一体化 C 端获客渠道 — 结构性防御护城河。</li>
+                            <li><strong>NF525 原生 + 法语支持</strong>：合规与就近服务，餐饮经营者不可或缺。</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">11</span>
+                        <div class="qa-question">三条产品线(B 端 SaaS、C 端 App、支付)同时铺开,当前团队规模下每条线各投入几人?哪条是今年唯一的北极星?<span class="qa-tag pending">待整合</span></div>
+                    </div>
+                    <div class="qa-answer">
+                        <p><strong>2026 年北极星：</strong>经由 ODY 处理月度 GMV &gt; 3,000 € 的 <strong>付费活跃商户数</strong>。</p>
+                        <p>复合指标同时对齐三条线：B2B 获客、产品激活、支付牵引。单一管理 KPI = 资源分配的纪律。</p>
+                        <p>各产品线 FTE 分配详见 data room 组织架构图。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PILLAR 4 -->
+        <section id="p4" class="pillar alt">
+            <div class="container">
+                <div class="pillar-head">
+                    <span class="pillar-badge">支柱 4</span>
+                    <h2>支付合规</h2>
+                </div>
+
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">12</span>
+                        <div class="qa-question">资金流路径是什么?平台是否触碰资金?以何种身份处理支付——自持 ACPR 牌照、持牌机构的 agent、还是纯技术对接 PSP?合作 PSP 是谁,协议签了吗?<span class="qa-tag confirmed">已确认</span></div>
+                    </div>
+                    <div class="qa-answer">
+                        <p><strong>资金流：</strong>顾客 → 银行卡 → PSP → 隔离账户 → 商户。<strong>ODY 仅收取佣金</strong>，无客户资金经由我方账户。</p>
+                        <p><strong>身份：</strong>持牌 ACPR 支付机构的 agent。已签 PSP 合同 — 身份与条款在 data room 中 NDA 项下披露。</p>
+                    </div>
+                </div>
+
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">13</span>
+                        <div class="qa-question">如果计划自持支付/电子货币牌照,申请进度、预算、时间表?在拿到之前 2 亿欧 GMV 走谁的牌照?<span class="qa-tag pending">待整合</span></div>
+                    </div>
+                    <div class="qa-answer">
+                        <p><strong>短期（0-24 个月）：</strong>GMV 依托合作 PSP 牌照运行 — agent 身份，无额外监管风险。</p>
+                        <p><strong>中期：</strong>年度 GMV 突破 <strong>5,000 万欧元</strong> 时启动 ACPR 支付机构自有牌照申请。预算、时间表与合规路线图见 data room。</p>
+                    </div>
+                </div>
+
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">14</span>
+                        <div class="qa-question">BP 中提到的代币/积分体系:是否可兑现?若可兑现,如何应对电子货币监管和 MiCA?资金池(float)放在哪里?<span class="qa-tag confirmed">已确认</span></div>
+                    </div>
+                    <div class="qa-answer">
+                        <p><strong>数字积分：</strong>不可兑现、不可转让，仅限发行商户处使用。</p>
+                        <p><strong>不属于</strong>电子货币指令（EMD2）与 MiCA 监管范围。</p>
+                        <p><strong>ODY 不管理任何客户 float</strong> — 所有支付资金通过 PSP 进入隔离账户。</p>
+                    </div>
+                </div>
+
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">15</span>
+                        <div class="qa-question">KYC/AML 由谁承担?商户入网审核流程是什么?<span class="qa-tag confirmed">已确认</span></div>
+                    </div>
+                    <div class="qa-answer">
+                        <p><strong>KYC / AML：</strong>由持牌 ACPR 的合作 PSP 承担（agent 身份下）。</p>
+                        <p><strong>48 小时内自动化商户入网</strong>：法人 ID、K-bis 商业登记证明、银行账户、签署合同、地址核验。</p>
+                        <p>已文档化流程、完整审计追踪与控制报告见 data room。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PILLAR 5 -->
+        <section id="p5" class="pillar">
+            <div class="container">
+                <div class="pillar-head">
+                    <span class="pillar-badge">支柱 5</span>
+                    <h2>竞争与护城河</h2>
+                </div>
+
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">16</span>
+                        <div class="qa-question">法国本地生活/餐饮数字化赛道已有多个融资充足的玩家,你们目前 250 家商户的赢单原因前三是什么(来自商户访谈的原话)?丢单原因前三是什么?<span class="qa-tag pending">待整合</span></div>
+                    </div>
+                    <div class="qa-answer">
+                        <p>每月对最新 30 个合格 deal 进行赢/输分析。</p>
+                        <p><strong>前 3 赢单原因：</strong>SaaS 整合 · ODY B2C 渠道 · NF525 原生 + 本地支持。</p>
+                        <p><strong>前 3 丢单原因：</strong>与竞争对手现有合约在期 · 时机（装修、季节性） · 缺失特定垂直功能。</p>
+                        <p>商户 verbatim 详见 data room。</p>
+                    </div>
+                </div>
+
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">17</span>
+                        <div class="qa-question">5000 C 端用户"无投流"获得——具体来自哪个渠道(商户导流/口碑/线下物料)?这个渠道在 10 倍规模下还成立吗?<span class="qa-tag confirmed">已确认</span></div>
+                    </div>
+                    <div class="qa-answer">
+                        <p><strong>B2C 获客目前 100% 有机</strong>：堂食二维码、小票、外带袋、商户网络。<strong>CAC ≈ 0 €。</strong></p>
+                        <p><strong>10 倍扩展：</strong>自我强化模型 — 每新增一家商户 = 一个免费的 B2C 获客节点。杠杆：商户佣金激励 + 商户密度 &lt; 100 城市的定向付费投放。</p>
+                        <p>单位经济通过地理密集化得以保护。</p>
+                    </div>
+                </div>
+
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">18</span>
+                        <div class="qa-question">若 Sunday 或 TheFork 明天上线你们的核心功能,商户切换走的成本是什么?<span class="qa-tag confirmed">已确认</span></div>
+                    </div>
+                    <div class="qa-answer">
+                        <p><strong>商户切换成本：</strong></p>
+                        <ul>
+                            <li>失去 ODY B2C 客群（不可替代 — 市场上唯一渠道）</li>
+                            <li>数据迁移（菜单、预订、历史）：5-10 天停机</li>
+                            <li>NF525 必须重新认证</li>
+                            <li>失去累积的客户忠诚度卡</li>
+                        </ul>
+                        <p><strong>竞争对手 time-to-market：</strong>12-18 个月开发周期 + 从零构建 B2C 客群 — 真正的护城河。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PILLAR 6 -->
+        <section id="p6" class="pillar alt">
+            <div class="container">
+                <div class="pillar-head">
+                    <span class="pillar-badge">支柱 6</span>
+                    <h2>运营与单位经济</h2>
+                </div>
+
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">19</span>
+                        <div class="qa-question">单商户月均贡献收入(ARPU)、服务成本、毛利?现在每新增一家商户,几个月回本?<span class="qa-tag pending">待整合</span></div>
+                    </div>
+                    <div class="qa-answer">
+                        <table class="mini-table">
+                            <tr><td>基础 SaaS ARPU</td><td>50 €/月</td></tr>
+                            <tr><td>Premium ARPU</td><td>79 €/月（1 年承诺）</td></tr>
+                            <tr><td>Premium 初装费</td><td>159 € 一次性（不含税）</td></tr>
+                            <tr><td>SaaS 预期毛利率</td><td>&gt; 85%</td></tr>
+                            <tr><td>管理目标</td><td>LTV/CAC &gt; 3 · 回本 &lt; 12 个月</td></tr>
+                        </table>
+                        <p>2025 签约 cohort 于 2026 年 Q4 成熟 — 届时发布 <strong>ARPU · CAC · Payback</strong> 三件套。</p>
+                    </div>
+                </div>
+
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">20</span>
+                        <div class="qa-question">C 端一侧:获取一个交易用户的实际成本、频次、客单价?C 端 App 的存在对商户续约率有可量化的提升吗?<span class="qa-tag honest">诚实说明</span></div>
+                    </div>
+                    <div class="qa-answer">
+                        <p><strong>B2C CAC ≈ 0 €</strong> — 100% 有机渠道（商户密集化）。</p>
+                        <p>频次、客单价与留存：cohort ≥ 90 天的指标于 <strong>2026 年 Q4</strong> 提供（应用 2026 年 6 月上线，需最小观察周期）。</p>
+                        <p>核心假设通过 <strong>A/B 商户 cohort 对比</strong>（有 vs 无 ODY B2C 客群）予以量化验证。</p>
+                    </div>
+                </div>
+
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">21</span>
+                        <div class="qa-question">目前月度净烧钱(net burn)多少?账上现金还能烧几个月?本轮融资金额与投后 runway?<span class="qa-tag confirmed">已确认（银行截图）</span></div>
+                    </div>
+                    <div class="qa-answer">
+                        <p><strong>当前现金：</strong>14,689.92 €。</p>
+                        <p><strong>2026 年 7 月（未截止）：</strong>入账 8.0 k€ · 出账 27.8 k€ · 净额 -19.7 k€。月度波动反映初装费 + 一次性专业服务（开票周期）在年轻业务基础上的正常表现。</p>
+                        <p><strong>7 个月历史（2025.12 → 2026.6）— 经审计银行流水：</strong></p>
+                        <div class="table-wrap" style="margin: 12px 0;">
+                            <table class="data-table">
+                                <thead><tr><th>月份</th><th class="num">入账</th><th class="num">出账</th><th class="num">净流</th></tr></thead>
+                                <tbody>
+                                    <tr><td>2025.12</td><td class="num">20,889.71 €</td><td class="num">14,064.68 €</td><td class="num pos">+6,825.03 €</td></tr>
+                                    <tr><td>2026.01</td><td class="num">14,239.79 €</td><td class="num">10,187.76 €</td><td class="num pos">+4,052.03 €</td></tr>
+                                    <tr><td>2026.02</td><td class="num">11,500.87 €</td><td class="num">16,443.53 €</td><td class="num neg">-4,942.66 €</td></tr>
+                                    <tr><td>2026.03</td><td class="num">13,875.25 €</td><td class="num">25,624.03 €</td><td class="num neg">-11,748.78 €</td></tr>
+                                    <tr><td>2026.04</td><td class="num">23,669.61 €</td><td class="num">9,400.93 €</td><td class="num pos">+14,268.68 €</td></tr>
+                                    <tr><td>2026.05</td><td class="num">22,390.57 €</td><td class="num">36,943.23 €</td><td class="num neg">-14,552.66 €</td></tr>
+                                    <tr><td>2026.06</td><td class="num">42,026.52 €</td><td class="num">24,745.12 €</td><td class="num pos">+17,281.40 €</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <p><strong>表面 runway</strong> 0.74 个月 — 不具代表性：7 月未截止、含非经常性项目未剔除。</p>
+                        <p><strong>归一化后经营性烧钱</strong>（区分经常性与非经常性）见 data room。<strong>投后目标（100 万欧元融资）：runway 12-18 个月。</strong></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PILLAR 7 -->
+        <section id="p7" class="pillar">
+            <div class="container">
+                <div class="pillar-head">
+                    <span class="pillar-badge">支柱 7</span>
+                    <h2>团队与执行</h2>
+                </div>
+
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">22</span>
+                        <div class="qa-question">全职团队多少人?技术/销售/合规各几人?创始团队中谁有支付或本地生活行业的规模化经验?<span class="qa-tag pending">待整合</span></div>
+                    </div>
+                    <div class="qa-answer">
+                        <p>完整人数、创始人 bios 与组织架构图：data room。</p>
+                        <p><strong>投后招聘优先级：</strong>销售 squad（阶段 1 招 10 名 bizdev）+ 2 名 senior 工程师 + 1 名 head of finance。</p>
+                        <p>管理 KPI：<strong>Revenue per FTE</strong> 与 <strong>sales efficiency ratio</strong> — 见 data room。</p>
+                    </div>
+                </div>
+
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">23</span>
+                        <div class="qa-question">今年"重点放在平台开发"——过去 12 个月最重要的三个里程碑分别在哪个月交付?有无延期?(校准执行力)<span class="qa-tag pending">待整合</span></div>
+                    </div>
+                    <div class="qa-answer">
+                        <p><strong>2026 年已交付的 3 项主要里程碑：</strong>B2C 应用上线（6 月）· 支付模块 · NF525 认证。</p>
+                        <p>详细的计划 vs 实际时间线 + 偏差说明见 data room。<strong>管理 KPI：</strong>路线图按期交付率 %。</p>
+                    </div>
+                </div>
+
+                <div class="qa-block">
+                    <div class="qa-header">
+                        <span class="qa-num">24</span>
+                        <div class="qa-question">若明年 GMV 只达成预测的 20%(4000 万欧),公司的存活方案是什么?<span class="qa-tag confirmed">已确认</span></div>
+                    </div>
+                    <div class="qa-answer">
+                        <p><strong>"仅达成 GMV 目标 20%"（4000 万欧）压力测试：</strong></p>
+                        <ul>
+                            <li>冻结招聘 · 市场 OPEX -40%</li>
+                            <li>聚焦经常性 SaaS（毛利稳定、cash-generative）</li>
+                            <li>聚焦巴黎（密度最高、单位经济已验证）</li>
+                            <li>优先支付业务（净利润率高）</li>
+                            <li>通过现金纪律 + 创始人应付款延后 = 6 个月现金桥梁</li>
+                        </ul>
+                        <p><strong>该情境仍能在投后 18 个月保持 cash-positive。</strong>压力测试财务模型见 data room。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
     <footer class="footer">
         <div class="container">
-            <div class="footer-content">
-                <div class="footer-logo">
-                    <img src="logoody.svg" alt="ODY PRO" width="50" height="50">
-                    <p>一站式商业发展解决方案</p>
-                </div>
-                <div class="footer-links">
-                    <div class="footer-column">
-                        <h4>产品</h4>
-                        <a href="#fonctionnalites">功能</a>
-                        <a href="#tarifs">价格</a>
-                        <a href="#offres">套餐</a>
-                    </div>
-                    <div class="footer-column">
-                        <h4>支持</h4>
-                        <a href="#contact">联系我们</a>
-                        <a href="#">文档</a>
-                        <a href="#">常见问题</a>
-                    </div>
-                    <div class="footer-column">
-                        <h4>法律</h4>
-                        <a href="#">法律声明</a>
-                        <a href="#">服务条款</a>
-                        <a href="#">隐私政策</a>
-                    </div>
+            <div class="foot-brand">
+                <img src="logoody.svg" alt="ODY" width="42" height="42">
+                <div>
+                    <strong>ODY</strong>
+                    <span>投资人尽调答复 · 2026</span>
                 </div>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; 2024 ODY PRO. 版权所有。</p>
-            </div>
+            <p class="foot-note">机密文件 — 仅供投资人参阅。</p>
         </div>
     </footer>
 
-
-
-    <script src="script.js"></script>
+    <script>
+        const bar = document.getElementById('progressBar');
+        const nav = document.getElementById('topNav');
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement;
+            const scrolled = (h.scrollTop) / (h.scrollHeight - h.clientHeight) * 100;
+            bar.style.width = scrolled + '%';
+            nav.classList.toggle('scrolled', h.scrollTop > 20);
+        });
+    </script>
 </body>
 </html>
