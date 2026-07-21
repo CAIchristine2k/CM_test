@@ -121,13 +121,25 @@ a { color: inherit; text-decoration: none; }
 
 /* Hero */
 .hero {
-    padding: 160px 0 80px;
+    padding: 160px 0 120px;
     background:
-        radial-gradient(1200px 500px at 90% -10%, rgba(255, 96, 54, 0.12), transparent 55%),
-        radial-gradient(900px 400px at -10% 20%, rgba(132, 66, 255, 0.10), transparent 60%),
+        radial-gradient(1200px 500px at 90% -10%, rgba(255, 96, 54, 0.14), transparent 55%),
+        radial-gradient(900px 400px at -10% 20%, rgba(132, 66, 255, 0.12), transparent 60%),
         linear-gradient(180deg, #FFFFFF 0%, var(--bg-soft) 100%);
     border-bottom: 1px solid var(--border-soft);
+    position: relative;
+    overflow: hidden;
 }
+.hero::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0; right: 0;
+    height: 80px;
+    background: linear-gradient(180deg, transparent, var(--bg));
+    pointer-events: none;
+}
+.hero .container { position: relative; z-index: 1; }
 .eyebrow {
     display: inline-block;
     padding: 6px 14px;
@@ -862,34 +874,39 @@ a { color: inherit; text-decoration: none; }
 /* Q&A blocks */
 .qa-block {
     background: white;
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    padding: 28px 32px;
-    margin-bottom: 20px;
-    box-shadow: var(--shadow-sm);
-    transition: box-shadow 0.2s, transform 0.2s;
+    border: 1px solid var(--border-soft);
+    border-radius: 20px;
+    padding: 32px 36px;
+    margin-bottom: 18px;
+    box-shadow: 0 1px 3px rgba(16, 20, 34, 0.03);
+    transition: box-shadow 0.25s ease, transform 0.25s ease, border-color 0.25s ease;
 }
 .qa-block:hover {
-    box-shadow: var(--shadow-md);
+    box-shadow: 0 12px 32px rgba(16, 20, 34, 0.08);
+    transform: translateY(-2px);
+    border-color: rgba(132, 66, 255, 0.20);
 }
 .qa-header {
     display: flex;
     align-items: flex-start;
-    gap: 14px;
-    margin-bottom: 14px;
+    gap: 16px;
+    margin-bottom: 18px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--border-soft);
 }
 .qa-num {
     flex-shrink: 0;
-    width: 34px;
-    height: 34px;
+    width: 36px;
+    height: 36px;
     background: var(--gradient);
     color: white;
-    border-radius: 8px;
+    border-radius: 10px;
     display: flex;
     align-items: center;
     justify-content: center;
     font-weight: 800;
     font-size: 14px;
+    box-shadow: 0 3px 10px rgba(132, 66, 255, 0.30);
 }
 .qa-question {
     font-size: 16px;
@@ -897,12 +914,13 @@ a { color: inherit; text-decoration: none; }
     line-height: 1.5;
     color: var(--text);
     flex: 1;
+    padding-top: 4px;
 }
 .qa-answer {
-    padding-left: 48px;
+    padding-left: 52px;
     font-size: 15px;
     color: var(--text-soft);
-    line-height: 1.65;
+    line-height: 1.7;
 }
 .qa-answer p { margin-bottom: 10px; }
 .qa-answer p:last-child { margin-bottom: 0; }
@@ -913,28 +931,48 @@ a { color: inherit; text-decoration: none; }
 }
 .qa-answer li { margin-bottom: 4px; }
 .qa-answer .mini-table {
-    margin: 12px 0;
+    margin: 16px 0;
     width: 100%;
-    border-collapse: collapse;
-    font-size: 14px;
+    border-collapse: separate;
+    border-spacing: 0;
+    font-size: 14.5px;
+    background: var(--bg-soft);
+    border-radius: 12px;
+    overflow: hidden;
 }
 .qa-answer .mini-table td {
-    padding: 8px 12px;
-    border-bottom: 1px solid var(--border-soft);
+    padding: 12px 16px;
+    border-bottom: 1px solid rgba(232, 234, 240, 0.6);
+    vertical-align: top;
+}
+.qa-answer .mini-table td:first-child {
+    color: var(--text-soft);
+    font-weight: 500;
 }
 .qa-answer .mini-table td:last-child {
     text-align: right;
     font-weight: 600;
     color: var(--text);
     font-variant-numeric: tabular-nums;
+    white-space: normal;
 }
 .qa-answer .mini-table tr:last-child td { border-bottom: none; }
+.qa-answer .mini-table tr:hover td { background: rgba(255,255,255,0.6); }
 .qa-answer .mini-table tr.total td {
     border-top: 2px solid var(--border);
-    padding-top: 12px;
+    padding-top: 14px;
     font-weight: 800;
     color: var(--accent-purple);
+    background: rgba(132, 66, 255, 0.04);
 }
+
+.qa-answer ul, .qa-answer ol {
+    padding-left: 22px;
+    margin: 10px 0 12px;
+}
+.qa-answer li { margin-bottom: 6px; }
+.qa-answer li:last-child { margin-bottom: 0; }
+.qa-answer p + p { margin-top: 12px; }
 
 .qa-tag {
     display: inline-block;
@@ -953,39 +991,64 @@ a { color: inherit; text-decoration: none; }
 .qa-tag.honest { background: rgba(255, 96, 54, 0.10); color: var(--accent-orange); }
 
 .pillar {
-    padding: 100px 0 40px;
+    padding: 96px 0 64px;
     border-bottom: 1px solid var(--border-soft);
     background: white;
+    position: relative;
 }
-.pillar.alt { background: var(--bg-alt); }
+.pillar.alt {
+    background: linear-gradient(180deg, var(--bg-alt) 0%, #F4F5FA 100%);
+}
 .pillar-head {
-    margin-bottom: 32px;
-    padding-bottom: 24px;
-    border-bottom: 2px solid var(--border);
+    margin-bottom: 40px;
+    padding-bottom: 28px;
+    position: relative;
+}
+.pillar-head::after {
+    content: '';
+    position: absolute;
+    left: 0; bottom: 0;
+    width: 60px;
+    height: 3px;
+    background: var(--gradient);
+    border-radius: 2px;
 }
 .pillar-badge {
     display: inline-block;
-    padding: 6px 14px;
+    padding: 7px 16px;
     background: var(--gradient);
     color: white;
-    border-radius: 6px;
+    border-radius: 100px;
     font-size: 11px;
     font-weight: 800;
-    letter-spacing: 1.5px;
+    letter-spacing: 1.8px;
     text-transform: uppercase;
-    margin-bottom: 14px;
+    margin-bottom: 16px;
+    box-shadow: 0 4px 14px rgba(132, 66, 255, 0.25);
 }
 .pillar-head h2 {
-    font-size: clamp(24px, 3vw, 36px);
+    font-size: clamp(28px, 3.4vw, 40px);
     font-weight: 800;
-    letter-spacing: -0.01em;
-    line-height: 1.2;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
     color: var(--text);
 }
 
-@media (max-width: 700px) {
-    .qa-block { padding: 20px; }
-    .qa-answer { padding-left: 0; margin-top: 8px; }
+@media (max-width: 780px) {
+    .pillar { padding: 64px 0 40px; }
+    .pillar-head { margin-bottom: 28px; padding-bottom: 20px; }
+    .qa-block {
+        padding: 22px;
+        border-radius: 16px;
+    }
+    .qa-header { gap: 12px; margin-bottom: 14px; padding-bottom: 12px; }
+    .qa-num { width: 32px; height: 32px; font-size: 13px; }
+    .qa-question { font-size: 15px; padding-top: 3px; }
+    .qa-answer { padding-left: 0; font-size: 14.5px; }
+    .qa-answer .mini-table { font-size: 13.5px; }
+    .qa-answer .mini-table td { padding: 10px 12px; }
+    .hero { padding: 120px 0 90px; }
+    .data-table thead th, .data-table tbody td { padding: 12px 14px; font-size: 13.5px; }
 }
 
 /* Footer */
