@@ -643,6 +643,65 @@ a { color: inherit; text-decoration: none; }
 }
 .cta-card strong { color: white; }
 
+/* Flow chart */
+.flow-chart {
+    margin: 20px 0;
+    padding: 20px 4px 8px;
+    background: var(--bg-soft);
+    border-radius: 14px;
+    border: 1px solid var(--border-soft);
+}
+.flow-chart svg {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.flow-chart .grid line {
+    stroke: var(--border);
+    stroke-dasharray: 3,3;
+    stroke-width: 1;
+}
+.flow-chart .axis-label {
+    font-size: 10px;
+    fill: var(--text-muted);
+    font-family: inherit;
+    font-weight: 500;
+}
+.flow-chart .line-in { stroke: #FF8A3D; stroke-width: 3; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+.flow-chart .line-out { stroke: var(--accent-pink); stroke-width: 3; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+.flow-chart .dot-in { fill: #FF8A3D; stroke: white; stroke-width: 2; }
+.flow-chart .dot-out { fill: var(--accent-pink); stroke: white; stroke-width: 2; }
+.flow-chart .area-in { opacity: 1; }
+.flow-chart .area-out { opacity: 1; }
+.flow-chart .chart-title { font-size: 20px; font-weight: 800; fill: var(--text); font-family: inherit; letter-spacing: -0.01em; }
+.flow-chart .chart-subtitle { font-size: 13px; fill: var(--text-muted); font-family: inherit; }
+.flow-chart .legend-text { font-size: 13px; fill: var(--text); font-family: inherit; font-weight: 500; }
+.chart-totals {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+    margin-top: 12px;
+    padding: 0 12px 4px;
+    font-size: 13.5px;
+    color: var(--text-soft);
+}
+.chart-totals > div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.chart-totals .dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+    flex-shrink: 0;
+}
+.chart-totals .dot.green { background: #16A34A; }
+.chart-totals .dot.red { background: #DC2626; }
+.chart-totals .dot.dark { background: var(--text); }
+.chart-totals strong { color: var(--text); font-variant-numeric: tabular-nums; }
+
 /* Cash snapshot cards */
 .cash-grid {
     display: grid;

@@ -64,7 +64,10 @@
                         <div class="qa-question">250 家商户中,过去 30 天有真实交易的有多少家?签约但零交易的有多少?付费(订阅或抽成产生收入)的有多少?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>250 家商户合同当前有效（已扣除 churn）。</strong>168 家已完成支付，82 家尚未完成支付。</p>
+                        <p><strong>250 家商户合同当前有效（已扣除 churn）。</strong></p>
+                        <p>我们的 <strong>生产版本</strong> 于 <strong>2026 年 3 月</strong> 正式上线。商户获客主要集中在此之后：当前客户基础对应约 4 个月的全量运营。</p>
+                        <p><strong>168 家已按月度或年度支付 ODY SaaS 订阅费</strong>；82 家尚未付费。</p>
+                        <p>过去 <strong>30 天滚动</strong> 有真实交易的商户数（通过 B2C 应用）正在追踪中 — 应用于 2026 年 6 月上线。</p>
                     </div>
                 </div>
 
@@ -85,11 +88,89 @@
                     </div>
                     <div class="qa-answer">
                         <table class="mini-table">
-                            <tr><td>成立以来累计收入</td><td><strong>181,645 €</strong></td></tr>
-                            <tr><td>成立以来累计支出</td><td><strong>175,511 €</strong></td></tr>
-                            <tr><td>当前现金余额</td><td><strong>34,432 €</strong></td></tr>
-                            <tr><td>月均现金流入增长（MoM）</td><td><strong>≈ +48.3 %</strong></td></tr>
+                            <tr><td>成立以来累计收入</td><td><strong>148,592 €</strong></td></tr>
+                            <tr><td>成立以来累计支出</td><td><strong>207,009 €</strong></td></tr>
+                            <tr><td>月复合增长（MoM）</td><td><strong>+12 %</strong></td></tr>
                         </table>
+                        <p><strong>分产品线：</strong>当前收入主要来自 <strong>SaaS</strong>（商户按月度和年度支付的订阅费）。<strong>支付</strong> 线尚未正式商业上线，暂不贡献收入。</p>
+
+                        <div class="flow-chart">
+                            <svg viewBox="0 0 900 470" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="7 个月银行流水">
+                                <defs>
+                                    <linearGradient id="gradIn" x1="0" x2="0" y1="0" y2="1">
+                                        <stop offset="0%" stop-color="#FF8A3D" stop-opacity="0.32"/>
+                                        <stop offset="100%" stop-color="#FF8A3D" stop-opacity="0"/>
+                                    </linearGradient>
+                                    <linearGradient id="gradOut" x1="0" x2="0" y1="0" y2="1">
+                                        <stop offset="0%" stop-color="#FF3EB5" stop-opacity="0.28"/>
+                                        <stop offset="100%" stop-color="#FF3EB5" stop-opacity="0"/>
+                                    </linearGradient>
+                                    <linearGradient id="logoGrad" x1="0" x2="1" y1="0" y2="0">
+                                        <stop offset="0%" stop-color="#FF8A3D"/>
+                                        <stop offset="100%" stop-color="#8442FF"/>
+                                    </linearGradient>
+                                </defs>
+                                <text x="40" y="42" class="chart-title">7 个月银行流水</text>
+                                <text x="40" y="66" class="chart-subtitle">(2025.12 → 2026.6)</text>
+                                <text x="860" y="46" font-size="28" font-weight="900" fill="url(#logoGrad)" text-anchor="end" font-family="Inter, sans-serif" letter-spacing="-0.02em">ODY</text>
+                                <g>
+                                    <line x1="378" y1="82" x2="398" y2="82" stroke="#FF8A3D" stroke-width="3" stroke-linecap="round"/>
+                                    <circle cx="388" cy="82" r="4" fill="#FF8A3D"/>
+                                    <text x="406" y="86" class="legend-text">入账</text>
+                                    <line x1="470" y1="82" x2="490" y2="82" stroke="#FF3EB5" stroke-width="3" stroke-linecap="round"/>
+                                    <circle cx="480" cy="82" r="4" fill="#FF3EB5"/>
+                                    <text x="498" y="86" class="legend-text">出账</text>
+                                </g>
+                                <text class="axis-label" transform="translate(24, 255) rotate(-90)" text-anchor="middle">金额 (€)</text>
+                                <g class="grid">
+                                    <line x1="90" y1="100" x2="860" y2="100"/>
+                                    <line x1="90" y1="160" x2="860" y2="160"/>
+                                    <line x1="90" y1="220" x2="860" y2="220"/>
+                                    <line x1="90" y1="280" x2="860" y2="280"/>
+                                    <line x1="90" y1="340" x2="860" y2="340"/>
+                                    <line x1="90" y1="400" x2="860" y2="400"/>
+                                </g>
+                                <g class="axis-label">
+                                    <text x="82" y="104" text-anchor="end">50,000 €</text>
+                                    <text x="82" y="164" text-anchor="end">40,000 €</text>
+                                    <text x="82" y="224" text-anchor="end">30,000 €</text>
+                                    <text x="82" y="284" text-anchor="end">20,000 €</text>
+                                    <text x="82" y="344" text-anchor="end">10,000 €</text>
+                                    <text x="82" y="404" text-anchor="end">0 €</text>
+                                </g>
+                                <path fill="url(#gradOut)" d="M 90 274 C 154 274, 154 297, 218 297 S 282 259, 347 259 S 411 204, 475 204 S 539 254, 603 254 S 668 136, 732 136 S 796 132, 860 132 L 860 400 L 90 400 Z"/>
+                                <path fill="url(#gradIn)" d="M 90 275 C 154 275, 154 315, 218 315 S 282 331, 347 331 S 411 317, 475 317 S 539 258, 603 258 S 668 266, 732 266 S 796 148, 860 148 L 860 400 L 90 400 Z"/>
+                                <path class="line-out" d="M 90 274 C 154 274, 154 297, 218 297 S 282 259, 347 259 S 411 204, 475 204 S 539 254, 603 254 S 668 136, 732 136 S 796 132, 860 132" fill="none"/>
+                                <path class="line-in" d="M 90 275 C 154 275, 154 315, 218 315 S 282 331, 347 331 S 411 317, 475 317 S 539 258, 603 258 S 668 266, 732 266 S 796 148, 860 148" fill="none"/>
+                                <g class="dot-in">
+                                    <circle cx="90" cy="275" r="5"/>
+                                    <circle cx="218" cy="315" r="5"/>
+                                    <circle cx="347" cy="331" r="5"/>
+                                    <circle cx="475" cy="317" r="5"/>
+                                    <circle cx="603" cy="258" r="5"/>
+                                    <circle cx="732" cy="266" r="5"/>
+                                    <circle cx="860" cy="148" r="5"/>
+                                </g>
+                                <g class="dot-out">
+                                    <circle cx="90" cy="274" r="5"/>
+                                    <circle cx="218" cy="297" r="5"/>
+                                    <circle cx="347" cy="259" r="5"/>
+                                    <circle cx="475" cy="204" r="5"/>
+                                    <circle cx="603" cy="254" r="5"/>
+                                    <circle cx="732" cy="136" r="5"/>
+                                    <circle cx="860" cy="132" r="5"/>
+                                </g>
+                                <g class="axis-label">
+                                    <text x="90" y="425" text-anchor="middle">2025.12</text>
+                                    <text x="218" y="425" text-anchor="middle">2026.01</text>
+                                    <text x="347" y="425" text-anchor="middle">2026.02</text>
+                                    <text x="475" y="425" text-anchor="middle">2026.03</text>
+                                    <text x="603" y="425" text-anchor="middle">2026.04</text>
+                                    <text x="732" y="425" text-anchor="middle">2026.05</text>
+                                    <text x="860" y="425" text-anchor="middle">2026.06</text>
+                                </g>
+                            </svg>
+                        </div>
                     </div>
                 </div>
 
@@ -99,7 +180,7 @@
                         <div class="qa-question">商户的月流失率是多少?250 家是净数还是累计签约数?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>当前流失率：3 %</strong>（包括餐厅关闭、股权变更等）。</p>
+                        <p><strong>当前年度流失率：3 %</strong>（包括餐厅关闭、股权变更等）。</p>
                         <p><strong>250 家为累计签约数</strong>。</p>
                     </div>
                 </div>
@@ -120,12 +201,13 @@
                         <div class="qa-question">2 亿欧 GMV 的推演公式是什么?请拆成:预计商户数 × 单商户年均经由平台交易额 × 支付渗透率。三个因子各自的依据是什么?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>2 亿欧元目标依托 3 项独立假设，分别管理：</strong></p>
+                        <p><strong>2 亿欧元 GMV 目标通过大型客户与小型餐厅组合实现，合格资金流的支付渗透率为 100 %（到店付款 + 在线支付）：</strong></p>
                         <table class="mini-table">
-                            <tr><td>活跃商户基础</td><td>1,000（vs 当前 250）</td></tr>
-                            <tr><td>单商户年度 GMV</td><td><strong>大型餐厅：</strong>约 800 万欧元/年（≥ 20 家合作）<br><strong>小型餐厅：</strong>约 8 万欧元/年</td></tr>
-                            <tr><td>TPE、在线支付</td><td></td></tr>
+                            <tr><td>大型餐厅 — 20 家 × 800 万欧元/年</td><td><strong>1.6 亿欧元</strong></td></tr>
+                            <tr><td>小型餐厅 — 500 家 × 8 万欧元/年</td><td><strong>4000 万欧元</strong></td></tr>
+                            <tr class="total"><td>目标 GMV 合计</td><td><strong>2 亿欧元</strong></td></tr>
                         </table>
+                        <p>即目标商户基础约为 <strong>520 家活跃商户</strong>（vs 当前 250 家）。三项因子（账户数量、各细分市场平均 GMV、支付渗透率）分别管理。</p>
                     </div>
                 </div>
 
@@ -161,10 +243,11 @@
                             <li>SEO、Inbound、数字广告、品牌大使与合作伙伴</li>
                         </ul>
 
-                        <p><strong>预算与 CAC</strong></p>
+                        <p><strong>核心指标</strong></p>
                         <ul>
                             <li>阶段 2 合计预算：<strong>≈ 255 000 €/月</strong></li>
                             <li>单客户获客成本（CAC）：<strong>400–500 €</strong></li>
+                            <li>当前销售周期：从首次接触到签约 <strong>数天至 2 周</strong></li>
                         </ul>
 
                         <p><strong>业绩管理</strong></p>
@@ -274,13 +357,13 @@
                         <div class="qa-question">三条产品线(B 端 SaaS、C 端 App、支付)同时铺开,当前团队规模下每条线各投入几人?哪条是今年唯一的北极星?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>专职团队 — 合计 23 人：</strong></p>
+                        <p><strong>专职团队 — 合计 16 人：</strong></p>
                         <ul>
-                            <li><strong>B2B SaaS — 15 人</strong>：产品、工程师、销售、客户成功</li>
-                            <li><strong>B2C 应用 — 5 人</strong>：产品、增长</li>
+                            <li><strong>B2B SaaS — 9 人</strong>：产品、工程师、销售、客户成功</li>
+                            <li><strong>B2C 应用 — 4 人</strong>：产品、增长</li>
                             <li><strong>支付 — 3 人</strong>：工程师 + 支付运营</li>
                         </ul>
-                        <p><strong>2026 年北极星：B2B SaaS。</strong>聚焦经常性、cash-generative 的核心产品线以稳固 ARR；B2C 应用与支付保持受控投入，与资源分配纪律保持一致。</p>
+                        <p><strong>2026 年北极星：付费 B2B SaaS。</strong>聚焦经常性、cash-generative 的核心产品线以稳固 ARR；B2C 应用与支付保持受控投入，与资源分配纪律保持一致。</p>
                     </div>
                 </div>
             </div>
@@ -322,8 +405,8 @@
                         <div class="qa-question">BP 中提到的代币/积分体系:是否可兑现?若可兑现,如何应对电子货币监管和 MiCA?资金池(float)放在哪里?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>数字积分：</strong>不可兑现、不可转让，仅限发行商户处使用。</p>
-                        <p><strong>未受监管的 utility token</strong>，可参照 TikTok token 模式兑换为货币。</p>
+                        <p><strong>商户与 ODY 面向客户的数字积分：</strong>不可兑现、不可转让，仅限发行方处使用。</p>
+                        <p><strong>本平台 utility token</strong>，可参照 TikTok token 模式兑换为货币。</p>
                     </div>
                 </div>
 
@@ -356,7 +439,7 @@
                     <div class="qa-answer">
                         <p>每月对最新 30 个合格 deal 进行赢/输分析。</p>
                         <p><strong>前 3 赢单原因：</strong><strong>软件整合</strong>（每月节省 150-300 € + 免除 TheFork 类每位客人最高 5 € HT 佣金）· <strong>ODY B2C 应用</strong>（市场上唯一一体化 C 端获客渠道）· <strong>完整生态系统</strong>汇聚所有功能并带来客源。</p>
-                        <p><strong>前 3 丢单原因：</strong>ODY 品牌知名度尚有限 · 与竞争对手现有合约在期 · 时机（装修、季节性） · 缺失特定垂直功能。</p>
+                        <p><strong>前 3 丢单原因：</strong>ODY 品牌知名度尚有限 · 与竞争对手现有合约在期 · 时机（装修、季节性）。</p>
                     </div>
                 </div>
 
@@ -413,8 +496,9 @@
                             <tr><td>Premium ARPU</td><td>79 €/月（1 年承诺）</td></tr>
                             <tr><td>Premium 初装费</td><td>159 € 一次性（不含税）</td></tr>
                             <tr><td>SaaS 预期毛利率</td><td>&gt; 85%</td></tr>
-                            <tr><td>盈利能力</td><td><strong>每激活商户 3 个月内实现盈亏平衡</strong> · LTV/CAC &gt; 3（SaaS 高毛利 + Premium 升级）· CAC 回本 &lt; 12 个月</td></tr>
+                            <tr class="total"><td>CAC 回本</td><td><strong>约 4.3 个月</strong></td></tr>
                         </table>
+                        <p><strong>计算：</strong>CAC 约 450 € ÷ 月度毛利约 67 €（79 € × 85 %），并计入签约时收取的 159 € 初装费。<strong>预计 LTV/CAC &gt; 3</strong>，基于经常性订阅的稳定性与 Premium 升级。</p>
                     </div>
                 </div>
 
@@ -435,22 +519,13 @@
                         <div class="qa-question">目前月度净烧钱(net burn)多少?账上现金还能烧几个月?本轮融资金额与投后 runway?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>7 个月历史（2025.12 → 2026.6）— 经审计银行流水：</strong></p>
-                        <div class="table-wrap" style="margin: 12px 0;">
-                            <table class="data-table">
-                                <thead><tr><th>月份</th><th class="num">入账</th></tr></thead>
-                                <tbody>
-                                    <tr><td>2025.12</td><td class="num">20,889.71 €</td></tr>
-                                    <tr><td>2026.01</td><td class="num">14,239.79 €</td></tr>
-                                    <tr><td>2026.02</td><td class="num">11,500.87 €</td></tr>
-                                    <tr><td>2026.03</td><td class="num">13,875.25 €</td></tr>
-                                    <tr><td>2026.04</td><td class="num">23,669.61 €</td></tr>
-                                    <tr><td>2026.05</td><td class="num">22,390.57 €</td></tr>
-                                    <tr><td>2026.06</td><td class="num">42,026.52 €</td></tr>
-                                </tbody>
-                            </table>
-                        </div>
-                        <p><strong>当前 Runway：</strong>4-6 个月。</p>
+                        <table class="mini-table">
+                            <tr><td>月度净烧钱平均</td><td><strong>约 25 k€</strong></td></tr>
+                            <tr><td>当前 Runway（burn rate）</td><td><strong>4-6 个月</strong></td></tr>
+                            <tr class="total"><td>本轮融资金额</td><td><strong>5 M€</strong></td></tr>
+                            <tr><td>投后 Runway</td><td><strong>12 个月</strong></td></tr>
+                        </table>
+                        <p><strong>投后 12 个月 Runway</strong> — 已涵盖向其他欧洲国家的市场扩张。</p>
                     </div>
                 </div>
             </div>
@@ -470,14 +545,13 @@
                         <div class="qa-question">全职团队多少人?技术/销售/合规各几人?创始团队中谁有支付或本地生活行业的规模化经验?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>全职团队 — 合计 23 人：</strong></p>
+                        <p><strong>全职团队 — 合计 16 人：</strong></p>
                         <ul>
-                            <li><strong>B2B SaaS — 15 人</strong>：产品、工程师、销售、客户成功</li>
-                            <li><strong>B2C 应用 — 5 人</strong>：产品、增长</li>
+                            <li><strong>B2B SaaS — 9 人</strong>：产品、工程师、销售、客户成功</li>
+                            <li><strong>B2C 应用 — 4 人</strong>：产品、增长</li>
                             <li><strong>支付 — 3 人</strong>：工程师 + 支付运营</li>
                         </ul>
                         <p><strong>创始人 — Alexandre Liu：</strong>聚焦战略与增长的创业者，擅长业务发展与公司结构搭建。主导 ODY 的愿景、合作伙伴关系与扩张。曾任 <strong>估值达 5000 万欧元</strong>（经多轮融资）公司的首席战略官。</p>
-                        <p><strong>投后招聘优先级：</strong>销售 squad（阶段 1 招 10 名 bizdev）+ 2 名 senior 工程师 + 1 名 head of finance。</p>
                     </div>
                 </div>
 

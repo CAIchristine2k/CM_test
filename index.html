@@ -61,7 +61,10 @@
                         <div class="qa-question">Sur les 250 commerçants, combien ont réellement transacté sur 30 jours ? Combien signés à zéro transaction ? Combien payants ?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>250 commerçants sous contrat actif à date, hors churn.</strong> 168 avec paiement effectué ; 82 sans paiement à ce stade.</p>
+                        <p><strong>250 commerçants sous contrat actif à date, hors churn.</strong></p>
+                        <p>Notre <strong>version de production</strong> a été officiellement lancée en <strong>mars 2026</strong>. L'essentiel de l'acquisition commerçants s'est fait après cette date : la base client actuelle reflète donc environ 4 mois d'exploitation à pleine échelle.</p>
+                        <p><strong>168 commerçants avec abonnement SaaS payé à ODY</strong> (mensuel ou annuel) ; 82 sans paiement à ce stade.</p>
+                        <p>Le nombre de commerçants transactionnels sur <strong>30 jours glissants</strong> (via l'application B2C) est en cours de mesure — l'app ayant été lancée en juin 2026.</p>
                     </div>
                 </div>
 
@@ -82,11 +85,89 @@
                     </div>
                     <div class="qa-answer">
                         <table class="mini-table">
-                            <tr><td>Cumul des revenus depuis création</td><td><strong>181 645 €</strong></td></tr>
-                            <tr><td>Cumul des dépenses depuis création</td><td><strong>175 511 €</strong></td></tr>
-                            <tr><td>Trésorerie disponible à date</td><td><strong>34 432 €</strong></td></tr>
-                            <tr><td>Croissance MoM cash-in moyenne</td><td><strong>≈ +48,3 %</strong></td></tr>
+                            <tr><td>Cumul des revenus depuis création</td><td><strong>148 592 €</strong></td></tr>
+                            <tr><td>Cumul des dépenses depuis création</td><td><strong>207 009 €</strong></td></tr>
+                            <tr><td>Croissance mensuelle composée (MoM)</td><td><strong>+12 %</strong></td></tr>
                         </table>
+                        <p><strong>Répartition par ligne :</strong> les revenus actuels proviennent principalement du <strong>SaaS</strong> (abonnements mensuels et annuels payés par les commerçants). La ligne <strong>Paiement</strong> n'est pas encore lancée commercialement et ne contribue donc pas encore au chiffre d'affaires.</p>
+
+                        <div class="flow-chart">
+                            <svg viewBox="0 0 900 470" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Flux bancaires sur 7 mois">
+                                <defs>
+                                    <linearGradient id="gradIn" x1="0" x2="0" y1="0" y2="1">
+                                        <stop offset="0%" stop-color="#FF8A3D" stop-opacity="0.32"/>
+                                        <stop offset="100%" stop-color="#FF8A3D" stop-opacity="0"/>
+                                    </linearGradient>
+                                    <linearGradient id="gradOut" x1="0" x2="0" y1="0" y2="1">
+                                        <stop offset="0%" stop-color="#FF3EB5" stop-opacity="0.28"/>
+                                        <stop offset="100%" stop-color="#FF3EB5" stop-opacity="0"/>
+                                    </linearGradient>
+                                    <linearGradient id="logoGrad" x1="0" x2="1" y1="0" y2="0">
+                                        <stop offset="0%" stop-color="#FF8A3D"/>
+                                        <stop offset="100%" stop-color="#8442FF"/>
+                                    </linearGradient>
+                                </defs>
+                                <text x="40" y="42" class="chart-title">Flux bancaires sur 7 mois</text>
+                                <text x="40" y="66" class="chart-subtitle">(déc. 25 → juin 26)</text>
+                                <text x="860" y="46" font-size="28" font-weight="900" fill="url(#logoGrad)" text-anchor="end" font-family="Inter, sans-serif" letter-spacing="-0.02em">ODY</text>
+                                <g>
+                                    <line x1="358" y1="82" x2="378" y2="82" stroke="#FF8A3D" stroke-width="3" stroke-linecap="round"/>
+                                    <circle cx="368" cy="82" r="4" fill="#FF8A3D"/>
+                                    <text x="386" y="86" class="legend-text">Entrées</text>
+                                    <line x1="480" y1="82" x2="500" y2="82" stroke="#FF3EB5" stroke-width="3" stroke-linecap="round"/>
+                                    <circle cx="490" cy="82" r="4" fill="#FF3EB5"/>
+                                    <text x="508" y="86" class="legend-text">Sorties</text>
+                                </g>
+                                <text class="axis-label" transform="translate(24, 255) rotate(-90)" text-anchor="middle">Montant (€)</text>
+                                <g class="grid">
+                                    <line x1="90" y1="100" x2="860" y2="100"/>
+                                    <line x1="90" y1="160" x2="860" y2="160"/>
+                                    <line x1="90" y1="220" x2="860" y2="220"/>
+                                    <line x1="90" y1="280" x2="860" y2="280"/>
+                                    <line x1="90" y1="340" x2="860" y2="340"/>
+                                    <line x1="90" y1="400" x2="860" y2="400"/>
+                                </g>
+                                <g class="axis-label">
+                                    <text x="82" y="104" text-anchor="end">50 000 €</text>
+                                    <text x="82" y="164" text-anchor="end">40 000 €</text>
+                                    <text x="82" y="224" text-anchor="end">30 000 €</text>
+                                    <text x="82" y="284" text-anchor="end">20 000 €</text>
+                                    <text x="82" y="344" text-anchor="end">10 000 €</text>
+                                    <text x="82" y="404" text-anchor="end">0 €</text>
+                                </g>
+                                <path fill="url(#gradOut)" d="M 90 274 C 154 274, 154 297, 218 297 S 282 259, 347 259 S 411 204, 475 204 S 539 254, 603 254 S 668 136, 732 136 S 796 132, 860 132 L 860 400 L 90 400 Z"/>
+                                <path fill="url(#gradIn)" d="M 90 275 C 154 275, 154 315, 218 315 S 282 331, 347 331 S 411 317, 475 317 S 539 258, 603 258 S 668 266, 732 266 S 796 148, 860 148 L 860 400 L 90 400 Z"/>
+                                <path class="line-out" d="M 90 274 C 154 274, 154 297, 218 297 S 282 259, 347 259 S 411 204, 475 204 S 539 254, 603 254 S 668 136, 732 136 S 796 132, 860 132" fill="none"/>
+                                <path class="line-in" d="M 90 275 C 154 275, 154 315, 218 315 S 282 331, 347 331 S 411 317, 475 317 S 539 258, 603 258 S 668 266, 732 266 S 796 148, 860 148" fill="none"/>
+                                <g class="dot-in">
+                                    <circle cx="90" cy="275" r="5"/>
+                                    <circle cx="218" cy="315" r="5"/>
+                                    <circle cx="347" cy="331" r="5"/>
+                                    <circle cx="475" cy="317" r="5"/>
+                                    <circle cx="603" cy="258" r="5"/>
+                                    <circle cx="732" cy="266" r="5"/>
+                                    <circle cx="860" cy="148" r="5"/>
+                                </g>
+                                <g class="dot-out">
+                                    <circle cx="90" cy="274" r="5"/>
+                                    <circle cx="218" cy="297" r="5"/>
+                                    <circle cx="347" cy="259" r="5"/>
+                                    <circle cx="475" cy="204" r="5"/>
+                                    <circle cx="603" cy="254" r="5"/>
+                                    <circle cx="732" cy="136" r="5"/>
+                                    <circle cx="860" cy="132" r="5"/>
+                                </g>
+                                <g class="axis-label">
+                                    <text x="90" y="425" text-anchor="middle">Déc. 2025</text>
+                                    <text x="218" y="425" text-anchor="middle">Janv. 2026</text>
+                                    <text x="347" y="425" text-anchor="middle">Févr. 2026</text>
+                                    <text x="475" y="425" text-anchor="middle">Mars 2026</text>
+                                    <text x="603" y="425" text-anchor="middle">Avr. 2026</text>
+                                    <text x="732" y="425" text-anchor="middle">Mai 2026</text>
+                                    <text x="860" y="425" text-anchor="middle">Juin 2026</text>
+                                </g>
+                            </svg>
+                        </div>
                     </div>
                 </div>
 
@@ -96,7 +177,7 @@
                         <div class="qa-question">Taux de churn mensuel ? 250 est-il net ou cumulé ?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>Taux de perte actuel : 3 %</strong> (y compris fermetures d'établissement, changements de propriétaire, etc.).</p>
+                        <p><strong>Taux de perte annuel actuel : 3 %</strong> (y compris fermetures d'établissement, changements de propriétaire, etc.).</p>
                         <p><strong>250 = cumul des signatures</strong>.</p>
                     </div>
                 </div>
@@ -117,12 +198,13 @@
                         <div class="qa-question">Formule de l'objectif 200 M€ de GMV : commerçants × GMV/commerçant × pénétration paiement ?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>L'objectif 200 M€ repose sur 3 hypothèses distinctes, pilotées séparément :</strong></p>
+                        <p><strong>L'objectif 200 M€ de GMV est atteint par un mix grands comptes / petits restaurants, avec pénétration paiement 100 % (TPE + paiement en ligne) sur les flux éligibles :</strong></p>
                         <table class="mini-table">
-                            <tr><td>Base commerçants active</td><td>1 000 (vs 250 actuels)</td></tr>
-                            <tr><td>GMV annuel routé par commerçant</td><td><strong>Grands restaurants :</strong> ~8 M€/an (≥ 20 partenaires)<br><strong>Petits restaurants :</strong> ~80 k€/an</td></tr>
-                            <tr><td>TPE, paiement en ligne</td><td></td></tr>
+                            <tr><td>Grands restaurants — 20 comptes × 8 M€/an</td><td><strong>160 M€</strong></td></tr>
+                            <tr><td>Petits restaurants — 500 comptes × 80 k€/an</td><td><strong>40 M€</strong></td></tr>
+                            <tr class="total"><td>Total GMV cible</td><td><strong>200 M€</strong></td></tr>
                         </table>
+                        <p>Soit une base cible d'environ <strong>520 commerçants actifs</strong> (vs 250 actuels). Chaque facteur (nombre de comptes, GMV moyen par segment, taux de pénétration paiement) est piloté séparément.</p>
                     </div>
                 </div>
 
@@ -158,10 +240,11 @@
                             <li>SEO, inbound, publicité digitale, ambassadeurs et partenaires</li>
                         </ul>
 
-                        <p><strong>Budget &amp; CAC</strong></p>
+                        <p><strong>Métriques clés</strong></p>
                         <ul>
                             <li>Budget total Phase 2 : <strong>≈ 255 000 €/mois</strong></li>
                             <li>Coût d'acquisition client (CAC) : <strong>400–500 €</strong></li>
+                            <li>Cycle de vente actuel : <strong>de quelques jours à 2 semaines</strong> entre premier contact et signature</li>
                         </ul>
 
                         <p><strong>Pilotage de la performance</strong></p>
@@ -271,13 +354,13 @@
                         <div class="qa-question">Trois lignes en parallèle (B2B SaaS, App C2B, Paiements) : effectif dédié par ligne ? Quelle est LA north star 2026 ?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>Effectif dédié — 23 FTE au total :</strong></p>
+                        <p><strong>Effectif dédié — 16 FTE au total :</strong></p>
                         <ul>
-                            <li><strong>SaaS B2B — 15 FTE</strong> : produit, développeurs, sales, customer success</li>
-                            <li><strong>App B2C — 5 FTE</strong> : produit, growth</li>
+                            <li><strong>SaaS B2B — 9 FTE</strong> : produit, développeurs, sales, customer success</li>
+                            <li><strong>App B2C — 4 FTE</strong> : produit, growth</li>
                             <li><strong>Paiement — 3 FTE</strong> : ingénieurs + ops paiement</li>
                         </ul>
-                        <p><strong>North star 2026 : SaaS B2B.</strong> Priorité claire donnée à la ligne récurrente et cash-generative pour asseoir l'ARR ; l'App B2C et le Paiement restent en investissement contrôlé, alignés sur la discipline d'allocation des ressources.</p>
+                        <p><strong>North star 2026 : SaaS B2B payant.</strong> Priorité claire donnée à la ligne récurrente et cash-generative pour asseoir l'ARR ; l'App B2C et le Paiement restent en investissement contrôlé, alignés sur la discipline d'allocation des ressources.</p>
                     </div>
                 </div>
             </div>
@@ -319,8 +402,8 @@
                         <div class="qa-question">Système de tokens/points : convertible ? Réglementation monnaie électronique / MiCA ? Où est le float ?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>Fidélité digitale :</strong> points non-convertibles, non-transférables, usage exclusif chez l'émetteur.</p>
-                        <p><strong>Utility token non réglementé</strong>, convertible en monnaie sur le modèle des tokens TikTok.</p>
+                        <p><strong>Fidélité digitale des commerçants et d'ODY pour les clients :</strong> points non-convertibles, non-transférables, usage exclusif chez l'émetteur.</p>
+                        <p><strong>Utility token de notre plateforme</strong>, convertible en monnaie sur le modèle des tokens TikTok.</p>
                     </div>
                 </div>
 
@@ -353,7 +436,7 @@
                     <div class="qa-answer">
                         <p>Analyse gagné / perdu conduite mensuellement sur les 30 derniers deals qualifiés.</p>
                         <p><strong>Top 3 raisons de gagner :</strong> <strong>consolidation logicielle</strong> (économies 150-300 €/mois + suppression des commissions type TheFork jusqu'à 5 € HT/couvert) · <strong>application B2C ODY</strong> (seul canal d'acquisition clients intégré au marché) · <strong>écosystème complet</strong> réunissant toutes les fonctionnalités et apportant des clients.</p>
-                        <p><strong>Top 3 raisons de perdre :</strong> notoriété encore limitée d'ODY · contrat concurrent en cours · timing (rénovation, saisonnalité) · fonctionnalité verticale spécifique manquante.</p>
+                        <p><strong>Top 3 raisons de perdre :</strong> notoriété encore limitée d'ODY · contrat concurrent en cours · timing (rénovation, saisonnalité).</p>
                     </div>
                 </div>
 
@@ -410,8 +493,9 @@
                             <tr><td>ARPU Premium</td><td>79 €/mois (engagement 1 an)</td></tr>
                             <tr><td>Setup fee Premium</td><td>159 € HT one-shot</td></tr>
                             <tr><td>Marge brute SaaS attendue</td><td>&gt; 85 %</td></tr>
-                            <tr><td>Rentabilité</td><td><strong>Rentable sous 3 mois</strong> par commerçant activé · LTV/CAC &gt; 3 (marge SaaS élevée + upsell Premium) · Payback CAC &lt; 12 mois</td></tr>
+                            <tr class="total"><td>Payback CAC</td><td><strong>~4,3 mois</strong></td></tr>
                         </table>
+                        <p><strong>Calcul :</strong> CAC ~450 € ÷ marge brute mensuelle ~67 € (79 € × 85 %), en incluant le setup fee de 159 € encaissé à la signature. <strong>LTV/CAC &gt; 3</strong> attendu grâce à la stabilité de l'abonnement récurrent et à l'upsell Premium.</p>
                     </div>
                 </div>
 
@@ -432,22 +516,13 @@
                         <div class="qa-question">Net burn mensuel ? Cash au bilan ? Montant de la levée et runway post-money ?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>Historique 7 mois (déc. 25 → juin 26) — flux bancaires audités :</strong></p>
-                        <div class="table-wrap" style="margin: 12px 0;">
-                            <table class="data-table">
-                                <thead><tr><th>Mois</th><th class="num">Entrées</th></tr></thead>
-                                <tbody>
-                                    <tr><td>Déc. 2025</td><td class="num">20 889,71 €</td></tr>
-                                    <tr><td>Janv. 2026</td><td class="num">14 239,79 €</td></tr>
-                                    <tr><td>Févr. 2026</td><td class="num">11 500,87 €</td></tr>
-                                    <tr><td>Mars 2026</td><td class="num">13 875,25 €</td></tr>
-                                    <tr><td>Avr. 2026</td><td class="num">23 669,61 €</td></tr>
-                                    <tr><td>Mai 2026</td><td class="num">22 390,57 €</td></tr>
-                                    <tr><td>Juin 2026</td><td class="num">42 026,52 €</td></tr>
-                                </tbody>
-                            </table>
-                        </div>
-                        <p><strong>Runway actuel :</strong> 4 à 6 mois.</p>
+                        <table class="mini-table">
+                            <tr><td>Net burn mensuel moyen</td><td><strong>~25 k€</strong></td></tr>
+                            <tr><td>Runway actuel (burn rate)</td><td><strong>4 à 6 mois</strong></td></tr>
+                            <tr class="total"><td>Montant de la levée</td><td><strong>5 M€</strong></td></tr>
+                            <tr><td>Runway post-levée</td><td><strong>12 mois</strong></td></tr>
+                        </table>
+                        <p><strong>Runway post-levée de 12 mois</strong> — incluant l'expansion vers d'autres pays européens.</p>
                     </div>
                 </div>
             </div>
@@ -467,14 +542,13 @@
                         <div class="qa-question">Effectif total ? Répartition tech / sales / conformité ? Fondateurs — expérience paiement ou horeca scalé ?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>Effectif total — 23 FTE :</strong></p>
+                        <p><strong>Effectif total — 16 FTE :</strong></p>
                         <ul>
-                            <li><strong>SaaS B2B — 15 FTE</strong> : produit, développeurs, sales, customer success</li>
-                            <li><strong>App B2C — 5 FTE</strong> : produit, growth</li>
+                            <li><strong>SaaS B2B — 9 FTE</strong> : produit, développeurs, sales, customer success</li>
+                            <li><strong>App B2C — 4 FTE</strong> : produit, growth</li>
                             <li><strong>Paiement — 3 FTE</strong> : ingénieurs + ops paiement</li>
                         </ul>
                         <p><strong>Fondateur — Alexandre Liu :</strong> entrepreneur stratégie et croissance, expérience en business development et structuration d'entreprise. Pilote la vision d'ODY, les partenariats et l'expansion. Ancien Chief Strategy Officer d'une société ayant atteint <strong>50 M€ de valorisation</strong> après plusieurs levées de fonds.</p>
-                        <p><strong>Priorités recrutement post-levée :</strong> squad sales (10 bizdev Phase 1) + 2 senior devs + 1 head of finance.</p>
                     </div>
                 </div>
 
