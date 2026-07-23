@@ -61,10 +61,14 @@
                         <div class="qa-question">Sur les 250 commerçants, combien ont réellement transacté sur 30 jours ? Combien signés à zéro transaction ? Combien payants ?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>250 commerçants sous contrat actif à date, hors churn.</strong></p>
-                        <p>Notre <strong>version de production</strong> a été officiellement lancée en <strong>mars 2026</strong>. L'essentiel de l'acquisition commerçants s'est fait après cette date : la base client actuelle reflète donc environ 4 mois d'exploitation à pleine échelle.</p>
-                        <p><strong>168 commerçants avec abonnement SaaS payé à ODY</strong> (mensuel ou annuel) ; 82 sans paiement à ce stade.</p>
-                        <p>Le nombre de commerçants transactionnels sur <strong>30 jours glissants</strong> (via l'application B2C) est en cours de mesure — l'app ayant été lancée en juin 2026.</p>
+                        <p><strong>250 commerçants sous contrat actif à date</strong> (churnés déjà exclus).</p>
+                        <p>Notre version commerciale <strong>B2B 2.0</strong> a été lancée en <strong>mars 2026</strong> ; l'essentiel de l'acquisition commerçants s'est fait après cette date — la base actuelle reflète environ <strong>4 mois de déploiement à l'échelle</strong>.</p>
+                        <p><strong>122 commerçants payants</strong> sur abonnement SaaS (mensuel ou annuel).</p>
+                        <p>Sur les 128 restants :</p>
+                        <ul>
+                            <li>~<strong>80 en cours d'onboarding</strong> (activation post-signature, pas encore de premier événement transactionnel)</li>
+                            <li>~<strong>48 premiers testeurs</strong> bénéficiant de <strong>1 an d'accès gratuit</strong></li>
+                        </ul>
                     </div>
                 </div>
 
@@ -118,7 +122,6 @@
                                     <circle cx="490" cy="82" r="4" fill="#FF3EB5"/>
                                     <text x="508" y="86" class="legend-text">Sorties</text>
                                 </g>
-                                <text class="axis-label" transform="translate(24, 255) rotate(-90)" text-anchor="middle">Montant (€)</text>
                                 <g class="grid">
                                     <line x1="90" y1="100" x2="860" y2="100"/>
                                     <line x1="90" y1="160" x2="860" y2="160"/>
@@ -177,7 +180,7 @@
                         <div class="qa-question">Taux de churn mensuel ? 250 est-il net ou cumulé ?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>Taux de perte annuel actuel : 3 %</strong> (y compris fermetures d'établissement, changements de propriétaire, etc.).</p>
+                        <p><strong>Taux de churn annualisé des commerçants : 3 %</strong> (incluant fermetures d'établissement, changements de propriétaire et autres scénarios de perte).</p>
                         <p><strong>250 = cumul des signatures</strong>.</p>
                     </div>
                 </div>
@@ -198,13 +201,13 @@
                         <div class="qa-question">Formule de l'objectif 200 M€ de GMV : commerçants × GMV/commerçant × pénétration paiement ?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>L'objectif 200 M€ de GMV est atteint par un mix grands comptes / petits restaurants, avec pénétration paiement 100 % (TPE + paiement en ligne) sur les flux éligibles :</strong></p>
+                        <p><strong>L'objectif 200 M€ de GMV est atteint via un mix grands comptes + petits restaurants</strong>, avec un objectif de pénétration paiement <strong>85 %</strong> sur les flux éligibles (TPE + paiement en ligne) — les ~15 % restants transitent via des plateformes tierces (Uber Eats, Deliveroo…) :</p>
                         <table class="mini-table">
-                            <tr><td>Grands restaurants — 20 comptes × 8 M€/an</td><td><strong>160 M€</strong></td></tr>
-                            <tr><td>Petits restaurants — 500 comptes × 80 k€/an</td><td><strong>40 M€</strong></td></tr>
+                            <tr><td>Grands comptes — 20 × 8 M€ GMV annuel / point de vente</td><td><strong>160 M€</strong></td></tr>
+                            <tr><td>Petits restaurants — 500 × 80 k€ GMV annuel / point de vente</td><td><strong>40 M€</strong></td></tr>
                             <tr class="total"><td>Total GMV cible</td><td><strong>200 M€</strong></td></tr>
                         </table>
-                        <p>Soit une base cible d'environ <strong>520 commerçants actifs</strong> (vs 250 actuels). Chaque facteur (nombre de comptes, GMV moyen par segment, taux de pénétration paiement) est piloté séparément.</p>
+                        <p><strong>Formule :</strong> Pénétration paiement = GMV routé via ODY Pay ÷ GMV total × 100 %</p>
                     </div>
                 </div>
 
@@ -224,34 +227,28 @@
                         <div class="qa-question">Canal d'acquisition pour passer de 250 à 1 000 commerçants : CAC, cycle de vente, payback, effectif commercial et budget ?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>Plan d'acquisition (250 → 1 000 commerçants)</strong></p>
+                        <p><strong>Plan d'expansion commerçants (250 → 1 000)</strong></p>
 
-                        <p><strong>Phase 1 — Validation (Paris)</strong></p>
+                        <p><strong>Phase 1 — Validation marché Paris</strong></p>
                         <ul>
-                            <li>10 Business Developers (terrain + outbound), prospection téléphonique &amp; démarchage</li>
-                            <li>Partenariats locaux et programme de parrainage</li>
-                            <li>Budget total : <strong>≈ 50 000 €/mois</strong></li>
-                            <li><em>Objectif : mesurer coût de signature, cycle de vente, taux d'activation et productivité par BD avant extension géographique.</em></li>
+                            <li>10 Business Developers terrain : prospection terrain + démarchage téléphonique</li>
+                            <li>Partenariats de canaux locaux + programme d'incitation au parrainage clients</li>
+                            <li>Budget mensuel total : <strong>≈ 50 000 €</strong></li>
+                            <li><em>Objectif : avant le déploiement national, mesurer coût de signature, cycle de vente, taux d'activation commerçant et productivité individuelle des BD.</em></li>
                         </ul>
 
-                        <p><strong>Phase 2 — Déploiement national</strong></p>
+                        <p><strong>Phase 2 — Déploiement national à l'échelle</strong></p>
                         <ul>
-                            <li>50 commerciaux + managers régionaux — chaque ville ouverte avec budget, quota et cohorte dédiés</li>
-                            <li>SEO, inbound, publicité digitale, ambassadeurs et partenaires</li>
+                            <li>50 commerciaux + managers régionaux — budget, KPI de performance et segmentation clients dédiés par ville</li>
+                            <li>Déploiement en parallèle : SEO, acquisition en ligne, publicité digitale, influenceurs locaux, canaux partenaires</li>
+                            <li>Budget mensuel total Phase 2 : <strong>≈ 255 000 €</strong></li>
                         </ul>
 
-                        <p><strong>Métriques clés</strong></p>
+                        <p><strong>Indicateurs opérationnels clés</strong></p>
                         <ul>
-                            <li>Budget total Phase 2 : <strong>≈ 255 000 €/mois</strong></li>
-                            <li>Coût d'acquisition client (CAC) : <strong>400–500 €</strong></li>
-                            <li>Cycle de vente actuel : <strong>de quelques jours à 2 semaines</strong> entre premier contact et signature</li>
-                        </ul>
-
-                        <p><strong>Pilotage de la performance</strong></p>
-                        <ul>
-                            <li><strong>CAC suivi par canal</strong> ; <strong>payback</strong> calculé sur la marge brute mensuelle par commerçant activé</li>
-                            <li>Suivi mensuel par canal et par cohorte : CAC · cycle de vente · conversion · activation · LTV · logo &amp; revenue churn</li>
-                            <li>Revenue per rep suivi mensuellement</li>
+                            <li>Coût d'acquisition par commerçant (CAC) : <strong>400–500 €</strong></li>
+                            <li>Cycle de vente actuel : de premier contact à signature, <strong>quelques jours à 2 semaines</strong></li>
+                            <li>Payback CAC : environ <strong>4 à 6 mois</strong></li>
                         </ul>
                     </div>
                 </div>
@@ -269,31 +266,24 @@
                                 </thead>
                                 <tbody>
                                     <tr>
-                                        <td><strong>SaaS</strong></td>
-                                        <td>1 000 commerçants abonnés (moyenne 79 €/mois) + modules Premium et options. <strong>≈ 1 M€</strong></td>
+                                        <td><strong>Abonnements SaaS</strong></td>
+                                        <td>120 commerçants payants, ARPU moyen 79 €/mois, complété par les modules Premium avancés et services sur-mesure — revenu ~<strong>1 M€</strong></td>
                                     </tr>
                                     <tr>
                                         <td><strong>Terminaux de paiement (TPE)</strong></td>
-                                        <td>Location, maintenance et services associés auprès des commerçants équipés. <strong>≈ 1 M€</strong></td>
+                                        <td>Location d'équipements + services de maintenance associés auprès des commerçants — revenu ~<strong>500 k€</strong></td>
                                     </tr>
                                     <tr>
-                                        <td><strong>Paiements</strong></td>
-                                        <td>Commissions sur les transactions (online, QR Code, Click &amp; Collect, réservations, paiement à table). <strong>≈ 500 k€</strong></td>
+                                        <td><strong>Commissions paiement</strong></td>
+                                        <td>Commissions sur transactions (en ligne, QR code, Click &amp; Collect, pré-paiement à table, commission plateforme…) — revenu ~<strong>1 M€</strong></td>
                                     </tr>
                                     <tr>
-                                        <td><strong>Prestations</strong></td>
-                                        <td>Création de sites web, onboarding, configuration, marketing et services professionnels. <strong>≈ 500 k€</strong></td>
+                                        <td><strong>Autres services</strong></td>
+                                        <td>Sites web premium, onboarding, formation, configuration système, marketing géré — revenu ~<strong>500 k€</strong></td>
                                     </tr>
                                 </tbody>
                             </table>
                         </div>
-
-                        <p><strong>Hypothèses clés :</strong></p>
-                        <ul>
-                            <li>1 000 commerçants actifs · ARPU en croissance via Premium et modules additionnels</li>
-                            <li>Diversification abonnements / paiements / services pour limiter la dépendance à une source unique</li>
-                        </ul>
-
                     </div>
                 </div>
             </div>
@@ -329,7 +319,7 @@
                             <tr class="total"><td>Net take rate</td><td>~0,24 %</td></tr>
                         </table>
 
-                        <p>Take rate net aligné sur les standards SMB français ; conditions PSP figées par contrat signé (sous NDA).</p>
+                        <p>Le net take rate est aligné sur les standards du marché des PME/TPE françaises ; l'accord de coopération avec notre PSP est signé, les détails sont couverts par un accord de confidentialité.</p>
                     </div>
                 </div>
 
@@ -339,11 +329,11 @@
                         <div class="qa-question">Pourquoi les commerçants payent ? Valeur quantifiable vs Sunday, Zenchef, TheFork, SumUp ?</div>
                     </div>
                     <div class="qa-answer">
-                        <p>Trois leviers de valeur :</p>
+                        <p><strong>Trois piliers de valeur core :</strong></p>
                         <ul>
-                            <li><strong>Consolidation logicielle</strong> : 3-5 outils remplacés → 150-300 €/mois économisés. Beaucoup de ces plateformes (TheFork, etc.) prélèvent en plus des commissions <strong>jusqu'à 5 € HT par couvert</strong>.</li>
-                            <li><strong>Application B2C ODY</strong> : seul canal d'acquisition clients intégré au marché — asset défensif structurant.</li>
-                            <li><strong>ODY est un écosystème complet</strong> : toutes les fonctionnalités regroupées, et en plus ODY apporte des clients aux commerçants.</li>
+                            <li><strong>Économies par consolidation logicielle</strong> : remplace 3–5 outils indépendants du commerçant, économies de <strong>150–300 €/mois</strong> ; les concurrents type TheFork prélèvent en plus des commissions <strong>jusqu'à 5 €/couvert</strong>.</li>
+                            <li><strong>App B2C propriétaire</strong> : canal d'acquisition commerçant natif unique du marché — barrière compétitive centrale de la plateforme.</li>
+                            <li><strong>Écosystème complet one-stop</strong> : agrégation complète des fonctionnalités, avec apport continu de nouveaux clients aux commerçants.</li>
                         </ul>
                     </div>
                 </div>
@@ -354,13 +344,13 @@
                         <div class="qa-question">Trois lignes en parallèle (B2B SaaS, App C2B, Paiements) : effectif dédié par ligne ? Quelle est LA north star 2026 ?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>Effectif dédié — 16 FTE au total :</strong></p>
+                        <p><strong>Effectif total à temps plein : 16 personnes</strong></p>
                         <ul>
-                            <li><strong>SaaS B2B — 9 FTE</strong> : produit, développeurs, sales, customer success</li>
-                            <li><strong>App B2C — 4 FTE</strong> : produit, growth</li>
-                            <li><strong>Paiement — 3 FTE</strong> : ingénieurs + ops paiement</li>
+                            <li><strong>Équipe SaaS B2B (9 personnes)</strong> : produit, R&amp;D, sales, customer success</li>
+                            <li><strong>Équipe App B2C (4 personnes)</strong> : produit, growth utilisateurs</li>
+                            <li><strong>Équipe Paiement (3 personnes)</strong> : R&amp;D, ops paiement</li>
                         </ul>
-                        <p><strong>North star 2026 : SaaS B2B payant.</strong> Priorité claire donnée à la ligne récurrente et cash-generative pour asseoir l'ARR ; l'App B2C et le Paiement restent en investissement contrôlé, alignés sur la discipline d'allocation des ressources.</p>
+                        <p><strong>North star 2026 : SaaS B2B payant.</strong> Priorité au développement de l'activité récurrente et cash-generative pour asseoir l'ARR ; l'App B2C et le Paiement restent en investissement contrôlé, l'allocation des ressources s'aligne sur la stratégie globale.</p>
                     </div>
                 </div>
             </div>
@@ -381,7 +371,7 @@
                     </div>
                     <div class="qa-answer">
                         <p><strong>Flux fonds :</strong> Client → carte → PSP → compte ségrégué → commerçant. <strong>ODY perçoit uniquement sa commission</strong> — aucun fond client ne transite sur nos comptes.</p>
-                        <p><strong>Statut :</strong> agent d'un établissement de paiement agréé ACPR. Contrat PSP signé — identité et conditions divulguées sous NDA.</p>
+                        <p><strong>Statut actuel :</strong> <strong>agent</strong> d'un établissement de paiement agréé. Nous opérons aujourd'hui avec <strong>Stripe</strong> et <strong>Marketpay (groupe Carrefour)</strong> comme partenaires PSP. ODY vise l'obtention de sa propre licence PSP délivrée par l'<strong>ACPR (Autorité de Contrôle Prudentiel et de Résolution)</strong> — le régulateur français des activités bancaires et de paiement — sous <strong>3 à 6 mois</strong>, pour opérer le paiement en direct.</p>
                     </div>
                 </div>
 
@@ -391,8 +381,9 @@
                         <div class="qa-question">Si licence propre visée : avancement, budget, calendrier ? Sous quelle licence les 200 M€ transiteront-ils ?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>Court terme (0-24 mois) :</strong> GMV opéré sous licence PSP partenaire.</p>
-                        <p><strong>Moyen terme :</strong> dossier d'obtention d'une licence d'Établissement de Paiement ACPR déposé sous <strong>3 à 6 mois</strong>.</p>
+                        <p><strong>Avant l'obtention de la licence :</strong> les flux GMV passent par nos PSP partenaires (<strong>Stripe, Marketpay</strong>).</p>
+                        <p><strong>Après l'obtention :</strong> les flux passeront directement via ODY sous notre <strong>licence PSP propre</strong>, pour opérer le paiement en direct.</p>
+                        <p><strong>Budget d'obtention de la licence :</strong> selon les frais d'audit · <strong>délai 3 à 6 mois</strong>.</p>
                     </div>
                 </div>
 
@@ -434,9 +425,19 @@
                         <div class="qa-question">Top 3 des raisons d'achat / top 3 des raisons de perte (issus d'interviews commerçants) ?</div>
                     </div>
                     <div class="qa-answer">
-                        <p>Analyse gagné / perdu conduite mensuellement sur les 30 derniers deals qualifiés.</p>
-                        <p><strong>Top 3 raisons de gagner :</strong> <strong>consolidation logicielle</strong> (économies 150-300 €/mois + suppression des commissions type TheFork jusqu'à 5 € HT/couvert) · <strong>application B2C ODY</strong> (seul canal d'acquisition clients intégré au marché) · <strong>écosystème complet</strong> réunissant toutes les fonctionnalités et apportant des clients.</p>
-                        <p><strong>Top 3 raisons de perdre :</strong> notoriété encore limitée d'ODY · contrat concurrent en cours · timing (rénovation, saisonnalité).</p>
+                        <p>Analyse mensuelle des <strong>30 derniers deals gagnés / perdus</strong> — principaux facteurs identifiés :</p>
+                        <p><strong>Top 3 raisons de gagner</strong></p>
+                        <ul>
+                            <li>Consolidation logicielle qui réduit fortement les coûts (économies de <strong>150–300 €/mois</strong>, suppression des commissions par couvert type TheFork)</li>
+                            <li>App B2C propriétaire d'ODY, canal d'acquisition natif unique du marché</li>
+                            <li>Écosystème complet one-stop, avec apport continu de nouveaux clients aux commerçants</li>
+                        </ul>
+                        <p><strong>Top 3 raisons de perdre</strong></p>
+                        <ul>
+                            <li>Notoriété d'ODY encore limitée sur le marché</li>
+                            <li>Commerçant déjà lié à un concurrent par un contrat de longue durée</li>
+                            <li>Timing inadéquat (rénovation en cours, saisonnalité haute/basse)</li>
+                        </ul>
                     </div>
                 </div>
 
@@ -446,13 +447,13 @@
                         <div class="qa-question">5 000 utilisateurs B2C sans paid — canal réel ? Ce canal tient-il à ×10 ?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>Acquisition B2C 100 % organique</strong> à date : QR salle, tickets, cartes de fidélité, système de réservation, commande, réseaux sociaux, bouche-à-oreille, réseau merchant. <strong>CAC ≈ 0 €.</strong></p>
-                        <p><strong>Scalabilité ×10 :</strong> ce modèle tient encore à ×10 — et il devient même <strong>exponentiellement plus rapide</strong> avec la densification (chaque nouveau restaurant partenaire devient un point d'acquisition supplémentaire pour l'application B2C).</p>
+                        <p><strong>Acquisition B2C 100 % organique</strong> à date : QR sur table, tickets de caisse, cartes de fidélité, réservation / commande, plateformes sociales, bouche-à-oreille, canaux offline des commerçants — CAC quasi <strong>0 €</strong>.</p>
+                        <p><strong>La scalabilité ×10 est viable :</strong> à mesure que la densité des commerçants partenaires augmente, l'efficacité d'acquisition croît de manière <strong>exponentielle</strong>.</p>
                         <p><strong>Trois leviers d'accélération :</strong></p>
                         <ul>
-                            <li>Commission d'incentive versée aux commerçants qui apportent activement des clients</li>
-                            <li>Publicité locale ciblée sur les zones à densité &lt; 100 restaurants</li>
-                            <li>Partenariats &amp; ambassadeurs (créateurs locaux, réseaux d'influence)</li>
+                            <li>Inciter les commerçants à promouvoir activement l'app via une commission de recommandation</li>
+                            <li>Publicité locale ciblée dans les zones où la densité de commerçants est inférieure à 100</li>
+                            <li>Partenariats avec des créateurs locaux et canaux sectoriels</li>
                         </ul>
                     </div>
                 </div>
@@ -463,11 +464,16 @@
                         <div class="qa-question">Si Sunday ou TheFork sortent nos fonctionnalités demain — coût de switch pour le commerçant ?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>Coûts de switch commerçant :</strong></p>
+                        <p>Un commerçant qui bascule vers un concurrent fait face à plusieurs <strong>coûts de switch irréversibles</strong> :</p>
                         <ul>
-                            <li>Perte de l'audience B2C ODY (irremplaçable — seul canal du marché)</li>
-                            <li>Migration data (menu, réservations, historique) : 5-10 jours de downtime</li>
-                            <li>Perte des données clients cumulées</li>
+                            <li><strong>Barrière de trafic</strong> : perte totale du trafic C-end propriétaire d'ODY — aucune plateforme équivalente sur le marché ne peut le remplacer.</li>
+                            <li><strong>Reconstruction du système marketing</strong> : programme de fidélité, points, coupons, cartes cadeaux électroniques, workflows d'automation marketing à recréer de zéro — impact direct sur l'expérience client et la fréquentation.</li>
+                            <li><strong>Risque de migration des données opérationnelles</strong> : menu, réservations, historique commandes — activité potentiellement perturbée 5 à 10 jours.</li>
+                            <li><strong>Perte permanente des actifs clients</strong> : profils CRM, historiques d'achat, tags membres, personas utilisateurs accumulés — non transférables, à reconstituer.</li>
+                            <li><strong>Coûts humains opérationnels accrus</strong> : refonte des workflows caisse, réservation, marketing, gestion membres + formation système de toute l'équipe.</li>
+                            <li><strong>Renouvellement complet des supports offline</strong> : liens site web, QR de paiement, stickers table, supports promo, entrées réseaux sociaux — à refaire.</li>
+                            <li><strong>Perte des actifs digitaux</strong> : contenus communauté ODY, favoris utilisateurs, followers, notoriété plateforme — non transférables.</li>
+                            <li><strong>Coûts d'onboarding paiement / conformité</strong> : refaire KYC merchant, signer nouveau PSP, revalider compte bancaire, intégration technique — charge administrative &amp; compliance importante.</li>
                         </ul>
                     </div>
                 </div>
@@ -489,13 +495,13 @@
                     </div>
                     <div class="qa-answer">
                         <table class="mini-table">
-                            <tr><td>ARPU SaaS base</td><td>50 €/mois</td></tr>
-                            <tr><td>ARPU Premium</td><td>79 €/mois (engagement 1 an)</td></tr>
-                            <tr><td>Setup fee Premium</td><td>159 € HT one-shot</td></tr>
+                            <tr><td>ARPU SaaS de base</td><td>50 €/mois</td></tr>
+                            <tr><td>ARPU SaaS Premium (engagement 1 an)</td><td>79 €/mois</td></tr>
+                            <tr><td>Frais d'ouverture Premium (one-shot)</td><td>159 € HT</td></tr>
                             <tr><td>Marge brute SaaS attendue</td><td>&gt; 85 %</td></tr>
-                            <tr class="total"><td>Payback CAC</td><td><strong>~4,3 mois</strong></td></tr>
+                            <tr class="total"><td>Payback CAC par commerçant</td><td><strong>~4,3 mois</strong></td></tr>
                         </table>
-                        <p><strong>Calcul :</strong> CAC ~450 € ÷ marge brute mensuelle ~67 € (79 € × 85 %), en incluant le setup fee de 159 € encaissé à la signature. <strong>LTV/CAC &gt; 3</strong> attendu grâce à la stabilité de l'abonnement récurrent et à l'upsell Premium.</p>
+                        <p><strong>Logique de calcul :</strong> CAC moyen <strong>450 €</strong> ÷ marge brute mensuelle par commerçant ~<strong>67 €</strong> (79 € × 85 % de marge), en incluant les <strong>159 €</strong> de frais d'ouverture encaissés à la signature. Modèle porté par la stabilité des renouvellements d'abonnement et l'upsell Premium.</p>
                     </div>
                 </div>
 
@@ -505,8 +511,9 @@
                         <div class="qa-question">Côté B2C : CAC utilisateur, fréquence, panier moyen ? Impact quantifiable sur la rétention commerçant ?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>CAC B2C &lt; 1 €</strong> — canal 100 % organique.</p>
-                        <p>Fréquence moyenne, panier moyen et rétention : <strong>statistiques pas encore disponibles</strong>. L'application B2C n'a été lancée qu'en juin 2026 — la fenêtre d'observation est trop courte pour publier des indicateurs représentatifs.</p>
+                        <p><strong>CAC utilisateur B2C inférieur à 1 €</strong>, 100 % via canaux organiques.</p>
+                        <p>L'application B2C ayant été lancée en <strong>juin 2026</strong>, aucune donnée représentative sur la <strong>fréquence de consommation, le panier moyen et la rétention utilisateur</strong> n'est encore disponible.</p>
+                        <p><strong>L'application B2C apporte un flux continu de clients aux commerçants partenaires</strong> et constitue la barrière différenciante propre à ODY — les intentions de renouvellement des commerçants sont sensiblement supérieures à celles observées sur les offres SaaS pures concurrentes. Nous mènerons une analyse comparative en groupes de commerçants — commerçants disposant d'une clientèle B2C ODY vs commerçants sans clientèle B2C — pour quantifier cet effet.</p>
                     </div>
                 </div>
 
@@ -522,7 +529,7 @@
                             <tr class="total"><td>Montant de la levée</td><td><strong>5 M€</strong></td></tr>
                             <tr><td>Runway post-levée</td><td><strong>12 mois</strong></td></tr>
                         </table>
-                        <p><strong>Runway post-levée de 12 mois</strong> — incluant l'expansion vers d'autres pays européens.</p>
+                        <p><strong>Le cycle de trésorerie de 12 mois post-levée intègre les investissements de déploiement sur plusieurs marchés européens.</strong></p>
                     </div>
                 </div>
             </div>
@@ -548,7 +555,8 @@
                             <li><strong>App B2C — 4 FTE</strong> : produit, growth</li>
                             <li><strong>Paiement — 3 FTE</strong> : ingénieurs + ops paiement</li>
                         </ul>
-                        <p><strong>Fondateur — Alexandre Liu :</strong> entrepreneur stratégie et croissance, expérience en business development et structuration d'entreprise. Pilote la vision d'ODY, les partenariats et l'expansion. Ancien Chief Strategy Officer d'une société ayant atteint <strong>50 M€ de valorisation</strong> après plusieurs levées de fonds.</p>
+                        <p><strong>Co-fondateur — Alexandre Liu :</strong> entrepreneur stratégie et croissance, expérience en business development et structuration d'entreprise. Pilote la vision d'ODY, les partenariats et l'expansion. Ancien Chief Strategy Officer d'une société ayant atteint <strong>50 M€ de valorisation</strong> après plusieurs levées de fonds.</p>
+                        <p><strong>Co-fondatrice &amp; COO — Christine Cai :</strong> ancienne Chief Marketing Officer du <strong>groupe Pacific</strong>, qu'elle a contribué à faire croître jusqu'à devenir une chaîne de restauration réalisant <strong>plus de 100 M€ de revenus annuels</strong>. Réseau sectoriel solide et expertise marché approfondie.</p>
                     </div>
                 </div>
 
@@ -558,14 +566,13 @@
                         <div class="qa-question">3 milestones majeures des 12 derniers mois — date de livraison, retards éventuels ? (calibrer l'exécution)</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>Principaux jalons livrés au cours des 12 derniers mois :</strong></p>
+                        <p><strong>Principaux jalons livrés sur les 12 derniers mois :</strong></p>
                         <ul>
-                            <li><strong>Août 2025 – Lancement du MVP B2B</strong> : première version commerciale permettant l'acquisition des premiers commerçants et la validation du product-market fit.</li>
-                            <li><strong>Mars 2026 – Refonte majeure de la plateforme B2B</strong> : nouvelle architecture, nouvelles fonctionnalités (CRM, fidélité, réservations, commandes, marketing…). Livraison avec environ 2 mois de décalage afin d'intégrer les retours des premiers clients et d'améliorer la stabilité de la plateforme.</li>
-                            <li><strong>Juin 2026 – Lancement public de l'application B2C ODY</strong> : publication sur iOS et Android après un mois de décalage, principalement pour finaliser l'expérience utilisateur, la qualité du produit et la préparation des premiers partenariats commerciaux.</li>
+                            <li><strong>Août 2025</strong> : mise en production de la version B2B minimum commercialisable, tests des premiers commerçants et validation du product-market fit.</li>
+                            <li><strong>Mars 2026</strong> : refonte majeure de la plateforme B2B avec l'ajout des modules complets — CRM, fidélité, réservations, commande en ligne, marketing. Livraison retardée d'environ 2 mois afin d'intégrer les retours des premiers commerçants et d'améliorer la stabilité du système.</li>
+                            <li><strong>Juin 2026</strong> : lancement officiel de l'application B2C sur toutes les plateformes (iOS + Android), retardé d'1 mois, principalement pour affiner l'expérience utilisateur, la qualité produit et la préparation des premiers partenariats commerçants.</li>
                         </ul>
-                        <p><strong>Exécution :</strong> les reports ont été volontaires afin de privilégier la qualité produit plutôt qu'un lancement prématuré. Les versions ont toutes été livrées et sont aujourd'hui exploitées commercialement.</p>
-                        <p><strong>KPI de pilotage :</strong> taux de livraison des jalons stratégiques (% des milestones livrés dans le trimestre prévu).</p>
+                        <p>Les décalages sont des <strong>ajustements volontaires</strong> — priorité à la qualité produit, aucune mise en ligne prématurée d'un produit inachevé. <strong>Tous les jalons ont été livrés et sont en exploitation commerciale.</strong></p>
                     </div>
                 </div>
 
@@ -577,17 +584,17 @@
                     <div class="qa-answer">
                         <p>Notre objectif n'est pas de poursuivre la croissance du GMV à tout prix, mais d'assurer la <strong>pérennité de l'entreprise dans tous les scénarios de marché</strong>. Si le GMV ne représente que 20 % de notre objectif, nous mettrons immédiatement en œuvre notre plan de repli.</p>
 
-                        <p><strong>Passage à une approche plus efficiente :</strong> nous quitterons la stratégie d'expansion rapide, suspendrons l'acquisition massive de nouveaux commerçants et concentrerons nos efforts sur l'augmentation du volume de transactions, du taux d'adoption du paiement et du taux de renouvellement des commerçants existants.</p>
+                        <p><strong>Passage à un mode opérationnel stable :</strong> nous passerons d'un mode d'expansion à haute vitesse à un <strong>mode opérationnel stable</strong>, en concentrant nos efforts sur l'augmentation du volume de transactions, du taux d'adoption du paiement et du taux de renouvellement des commerçants existants, plutôt que sur la seule croissance du nombre de commerçants.</p>
 
-                        <p><strong>Discipline financière renforcée :</strong> réduction des dépenses non essentielles (projets secondaires, certaines actions marketing) pour concentrer les ressources sur les activités les plus génératrices de revenus, services de paiement et plateforme SaaS B2B.</p>
+                        <p><strong>Discipline financière renforcée :</strong> réduction des dépenses non essentielles (projets secondaires, certaines actions marketing), <strong>réduction de l'équipe de développement</strong>, pour concentrer les ressources sur les activités les plus génératrices de revenus, services de paiement et plateforme SaaS B2B.</p>
 
-                        <p><strong>Optimisation du modèle économique :</strong> augmentation de la proportion de commerçants payants, du net take rate et de la marge brute, pour atteindre une croissance durable.</p>
+                        <p><strong>Upsell des clients acquis :</strong> concentration sur l'upselling des commerçants déjà signés — montée en gamme Premium, activation des modules paiement, TPE, services de marketing géré — pour maximiser la valeur de la base existante plutôt que de chercher uniquement à acquérir de nouveaux comptes.</p>
 
-                        <p><strong>Trésorerie :</strong> ajustement du rythme de financement et d'exécution pour maintenir au moins <strong>plus de 18 mois</strong> de runway.</p>
+                        <p><strong>Trésorerie :</strong> ajustement du rythme de financement et d'exécution pour maintenir au moins <strong>10 mois</strong> de runway.</p>
 
                         <p>Notre ambition n'est pas d'atteindre un chiffre de GMV, mais de construire une entreprise solide, résiliente et créatrice de valeur sur le long terme.</p>
 
-                        <p><strong>Écosystème SaaS + B2C, structurellement difficile à couler :</strong> notre SaaS forme un écosystème intégré avec l'application B2C ; même dans un scénario de forte contraction, la seule ligne SaaS suffit à maintenir l'activité et la trésorerie.</p>
+                        <p><strong>Écosystème SaaS + Paiement + B2C, structurellement difficile à couler :</strong> notre SaaS, notre activité Paiement et l'application B2C forment un écosystème intégré ; même dans un scénario de forte contraction, les seules lignes SaaS et Paiement suffisent à maintenir l'activité et la trésorerie.</p>
                     </div>
                 </div>
             </div>
