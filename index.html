@@ -1,13 +1,16 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="zh">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>ODY — Dossier investisseurs · Réponses DD</title>
+    <title>ODY — 投资人尽调答复清单</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+SC:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="dd.css">
+    <style>
+        body { font-family: 'Noto Sans SC', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+    </style>
 </head>
 <body>
     <div class="progress-bar" id="progressBar"></div>
@@ -16,22 +19,22 @@
         <div class="container">
             <a href="#top" class="brand">
                 <img src="logoody.svg" alt="ODY" width="38" height="38">
-                <span class="brand-text">ODY <span class="brand-sub">Investor Q&amp;A</span></span>
+                <span class="brand-text">ODY <span class="brand-sub">投资人尽调</span></span>
             </a>
             <nav class="nav-links">
-                <a href="#p1">Données</a>
-                <a href="#p2">Croissance</a>
-                <a href="#p3">Modèle</a>
-                <a href="#p4">Paiements</a>
-                <a href="#p5">Concurrence</a>
-                <a href="#p6">Unit econ</a>
-                <a href="#p7">Équipe</a>
+                <a href="#p1">数据口径</a>
+                <a href="#p2">增长数学</a>
+                <a href="#p3">商业模式</a>
+                <a href="#p4">支付合规</a>
+                <a href="#p5">竞争护城河</a>
+                <a href="#p6">单位经济</a>
+                <a href="#p7">团队执行</a>
             </nav>
             <div class="lang-selector">
                 <select onchange="if(this.value) window.location.href=this.value">
-                    <option value="index.html" selected>🇫🇷 FR</option>
+                    <option value="index-fr.html">🇫🇷 FR</option>
                     <option value="index-en.html">🇬🇧 EN</option>
-                    <option value="index-zh.html">🇨🇳 中文</option>
+                    <option value="index.html" selected>🇨🇳 中文</option>
                 </select>
             </div>
         </div>
@@ -40,9 +43,9 @@
     <main id="top">
         <section class="hero">
             <div class="container">
-                <span class="eyebrow">Réponses aux 24 questions de due diligence</span>
+                <span class="eyebrow">投资人 24 问 · 尽调答复</span>
                 <h1 class="hero-title">
-                    <span class="grad">ODY</span><br>Dossier investisseurs
+                    <span class="grad">ODY</span><br>投资人尽调答复
                 </h1>
             </div>
         </section>
@@ -51,23 +54,23 @@
         <section id="p1" class="pillar">
             <div class="container">
                 <div class="pillar-head">
-                    <span class="pillar-badge">Pilier 1</span>
-                    <h2>Données &amp; définitions</h2>
+                    <span class="pillar-badge">支柱 1</span>
+                    <h2>数据口径</h2>
                 </div>
 
                 <div class="qa-block">
                     <div class="qa-header">
                         <span class="qa-num">1</span>
-                        <div class="qa-question">Sur les 250 commerçants, combien ont réellement transacté sur 30 jours ? Combien signés à zéro transaction ? Combien payants ?</div>
+                        <div class="qa-question">250 家商户中,过去 30 天有真实交易的有多少家?签约但零交易的有多少?付费(订阅或抽成产生收入)的有多少?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>250 commerçants sous contrat actif à date</strong> (churnés déjà exclus).</p>
-                        <p>Notre version commerciale <strong>B2B 2.0</strong> a été lancée en <strong>mars 2026</strong> ; l'essentiel de l'acquisition commerçants s'est fait après cette date — la base actuelle reflète environ <strong>4 mois de déploiement à l'échelle</strong>.</p>
-                        <p><strong>122 commerçants payants</strong> sur abonnement SaaS (mensuel ou annuel).</p>
-                        <p>Sur les 128 restants :</p>
+                        <p><strong>当前有效签约商户合计 250 家</strong>（已剔除已流失商户）。</p>
+                        <p>我们的正式商用版本 <strong>B2B 2.0</strong> 于 <strong>2026 年 3 月</strong> 上线，商户拓展基本在该时间节点之后启动 — 当前商户基数仅代表约 <strong>4 个月规模化拓展</strong>的成果。</p>
+                        <p><strong>付费 SaaS 商户共计 122 家</strong>，涵盖月付、年付两类订阅套餐。</p>
+                        <p>其余 128 家中：</p>
                         <ul>
-                            <li>~<strong>80 en cours d'onboarding</strong> (activation post-signature, pas encore de premier événement transactionnel)</li>
-                            <li>~<strong>48 premiers testeurs</strong> bénéficiant de <strong>1 an d'accès gratuit</strong></li>
+                            <li>约 <strong>80 家仍在 onboarding 阶段</strong>（签约后激活中，尚未完成首个交易事件）</li>
+                            <li>约 <strong>48 家为首批测试用户</strong>，享 <strong>1 年免费</strong> 试用权益</li>
                         </ul>
                     </div>
                 </div>
@@ -75,28 +78,28 @@
                 <div class="qa-block">
                     <div class="qa-header">
                         <span class="qa-num">2</span>
-                        <div class="qa-question">Définition des 5 000 utilisateurs B2C : inscrits, MAU, ou transactionnels ? MAU et rétention D30 ?</div>
+                        <div class="qa-question">5000 名 C 端用户的定义是什么——注册、月活、还是完成过至少一次交易?交易用户数和 30 日留存率分别是多少?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>L'application B2C n'a été lancée qu'en juin 2026</strong> : 5 000 comptes B2C créés depuis. <strong>La majorité des utilisateurs n'ont pas encore atteint une fenêtre d'observation de 30 jours.</strong> Les métriques de rétention seront publiées dès que les cohortes seront suffisamment matures ; publication mensuelle <strong>MAU, DAU, utilisateurs transactionnels et D30/D60/D90</strong> à compter de Q4 2026.</p>
+                        <p><strong>B2C 应用仅于 2026 年 6 月上线</strong>，此后累计创建 5,000 个 B2C 账户。<strong>大部分用户尚未达到 30 天观察窗口。</strong>留存相关指标将在 cohort 达到充分成熟度后发布；2026 年 Q4 起按月公开 <strong>MAU、DAU、交易用户及 D30/D60/D90</strong>。</p>
                     </div>
                 </div>
 
                 <div class="qa-block">
                     <div class="qa-header">
                         <span class="qa-num">3</span>
-                        <div class="qa-question">GMV YTD, revenus nets par ligne, courbe mensuelle en glissement.</div>
+                        <div class="qa-question">"今年流水不大"请给具体数:今年至今的 GMV、净收入(分产品线拆开)、月度环比曲线。</div>
                     </div>
                     <div class="qa-answer">
                         <table class="mini-table">
-                            <tr><td>Cumul des revenus depuis création</td><td><strong>148 592 €</strong></td></tr>
-                            <tr><td>Cumul des dépenses depuis création</td><td><strong>207 009 €</strong></td></tr>
-                            <tr><td>Croissance mensuelle composée (MoM)</td><td><strong>+12 %</strong></td></tr>
+                            <tr><td>成立以来累计收入</td><td><strong>148,592 €</strong></td></tr>
+                            <tr><td>成立以来累计支出</td><td><strong>207,009 €</strong></td></tr>
+                            <tr><td>月复合增长（MoM）</td><td><strong>+12 %</strong></td></tr>
                         </table>
-                        <p><strong>Répartition par ligne :</strong> les revenus actuels proviennent principalement du <strong>SaaS</strong> (abonnements mensuels et annuels payés par les commerçants). La ligne <strong>Paiement</strong> n'est pas encore lancée commercialement et ne contribue donc pas encore au chiffre d'affaires.</p>
+                        <p><strong>分产品线：</strong>当前收入主要来自 <strong>SaaS</strong>（商户按月度和年度支付的订阅费）。<strong>支付</strong> 线尚未正式商业上线，暂不贡献收入。</p>
 
                         <div class="flow-chart">
-                            <svg viewBox="0 0 900 470" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Flux bancaires sur 7 mois">
+                            <svg viewBox="0 0 900 470" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="7 个月银行流水">
                                 <defs>
                                     <linearGradient id="gradIn" x1="0" x2="0" y1="0" y2="1">
                                         <stop offset="0%" stop-color="#FF8A3D" stop-opacity="0.32"/>
@@ -111,16 +114,16 @@
                                         <stop offset="100%" stop-color="#8442FF"/>
                                     </linearGradient>
                                 </defs>
-                                <text x="40" y="42" class="chart-title">Flux bancaires sur 7 mois</text>
-                                <text x="40" y="66" class="chart-subtitle">(déc. 25 → juin 26)</text>
+                                <text x="40" y="42" class="chart-title">7 个月银行流水</text>
+                                <text x="40" y="66" class="chart-subtitle">(2025.12 → 2026.6)</text>
                                 <text x="860" y="46" font-size="28" font-weight="900" fill="url(#logoGrad)" text-anchor="end" font-family="Inter, sans-serif" letter-spacing="-0.02em">ODY</text>
                                 <g>
-                                    <line x1="358" y1="82" x2="378" y2="82" stroke="#FF8A3D" stroke-width="3" stroke-linecap="round"/>
-                                    <circle cx="368" cy="82" r="4" fill="#FF8A3D"/>
-                                    <text x="386" y="86" class="legend-text">Entrées</text>
-                                    <line x1="480" y1="82" x2="500" y2="82" stroke="#FF3EB5" stroke-width="3" stroke-linecap="round"/>
-                                    <circle cx="490" cy="82" r="4" fill="#FF3EB5"/>
-                                    <text x="508" y="86" class="legend-text">Sorties</text>
+                                    <line x1="378" y1="82" x2="398" y2="82" stroke="#FF8A3D" stroke-width="3" stroke-linecap="round"/>
+                                    <circle cx="388" cy="82" r="4" fill="#FF8A3D"/>
+                                    <text x="406" y="86" class="legend-text">入账</text>
+                                    <line x1="470" y1="82" x2="490" y2="82" stroke="#FF3EB5" stroke-width="3" stroke-linecap="round"/>
+                                    <circle cx="480" cy="82" r="4" fill="#FF3EB5"/>
+                                    <text x="498" y="86" class="legend-text">出账</text>
                                 </g>
                                 <g class="grid">
                                     <line x1="90" y1="100" x2="860" y2="100"/>
@@ -131,11 +134,11 @@
                                     <line x1="90" y1="400" x2="860" y2="400"/>
                                 </g>
                                 <g class="axis-label">
-                                    <text x="82" y="104" text-anchor="end">50 000 €</text>
-                                    <text x="82" y="164" text-anchor="end">40 000 €</text>
-                                    <text x="82" y="224" text-anchor="end">30 000 €</text>
-                                    <text x="82" y="284" text-anchor="end">20 000 €</text>
-                                    <text x="82" y="344" text-anchor="end">10 000 €</text>
+                                    <text x="82" y="104" text-anchor="end">50,000 €</text>
+                                    <text x="82" y="164" text-anchor="end">40,000 €</text>
+                                    <text x="82" y="224" text-anchor="end">30,000 €</text>
+                                    <text x="82" y="284" text-anchor="end">20,000 €</text>
+                                    <text x="82" y="344" text-anchor="end">10,000 €</text>
                                     <text x="82" y="404" text-anchor="end">0 €</text>
                                 </g>
                                 <path fill="url(#gradOut)" d="M 90 274 C 154 274, 154 297, 218 297 S 282 259, 347 259 S 411 204, 475 204 S 539 254, 603 254 S 668 136, 732 136 S 796 132, 860 132 L 860 400 L 90 400 Z"/>
@@ -161,13 +164,13 @@
                                     <circle cx="860" cy="132" r="5"/>
                                 </g>
                                 <g class="axis-label">
-                                    <text x="90" y="425" text-anchor="middle">Déc. 2025</text>
-                                    <text x="218" y="425" text-anchor="middle">Janv. 2026</text>
-                                    <text x="347" y="425" text-anchor="middle">Févr. 2026</text>
-                                    <text x="475" y="425" text-anchor="middle">Mars 2026</text>
-                                    <text x="603" y="425" text-anchor="middle">Avr. 2026</text>
-                                    <text x="732" y="425" text-anchor="middle">Mai 2026</text>
-                                    <text x="860" y="425" text-anchor="middle">Juin 2026</text>
+                                    <text x="90" y="425" text-anchor="middle">2025.12</text>
+                                    <text x="218" y="425" text-anchor="middle">2026.01</text>
+                                    <text x="347" y="425" text-anchor="middle">2026.02</text>
+                                    <text x="475" y="425" text-anchor="middle">2026.03</text>
+                                    <text x="603" y="425" text-anchor="middle">2026.04</text>
+                                    <text x="732" y="425" text-anchor="middle">2026.05</text>
+                                    <text x="860" y="425" text-anchor="middle">2026.06</text>
                                 </g>
                             </svg>
                         </div>
@@ -177,11 +180,11 @@
                 <div class="qa-block">
                     <div class="qa-header">
                         <span class="qa-num">4</span>
-                        <div class="qa-question">Taux de churn mensuel ? 250 est-il net ou cumulé ?</div>
+                        <div class="qa-question">商户的月流失率是多少?250 家是净数还是累计签约数?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>Taux de churn annualisé des commerçants : 3 %</strong> (incluant fermetures d'établissement, changements de propriétaire et autres scénarios de perte).</p>
-                        <p><strong>250 = cumul des signatures</strong>.</p>
+                        <p><strong>当前年化商户流失率 3 %</strong>（包含门店倒闭、店主变更等各类流失场景）。</p>
+                        <p><strong>250 家为累计签约数</strong>。</p>
                     </div>
                 </div>
             </div>
@@ -191,64 +194,64 @@
         <section id="p2" class="pillar alt">
             <div class="container">
                 <div class="pillar-head">
-                    <span class="pillar-badge">Pilier 2</span>
-                    <h2>Mathématique de la croissance</h2>
+                    <span class="pillar-badge">支柱 2</span>
+                    <h2>增长假设的数学</h2>
                 </div>
 
                 <div class="qa-block">
                     <div class="qa-header">
                         <span class="qa-num">5</span>
-                        <div class="qa-question">Formule de l'objectif 200 M€ de GMV : commerçants × GMV/commerçant × pénétration paiement ?</div>
+                        <div class="qa-question">2 亿欧 GMV 的推演公式是什么?请拆成:预计商户数 × 单商户年均经由平台交易额 × 支付渗透率。三个因子各自的依据是什么?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>L'objectif 200 M€ de GMV est atteint via un mix grands comptes + petits restaurants</strong>, avec un objectif de pénétration paiement <strong>85 %</strong> sur les flux éligibles (TPE + paiement en ligne) — les ~15 % restants transitent via des plateformes tierces (Uber Eats, Deliveroo…) :</p>
+                        <p><strong>2 亿欧元 GMV 目标依托大型餐饮商户 + 中小餐厅组合达成</strong>，符合条件交易流支付渗透率目标 <strong>85 %</strong>（线下收银终端 + 线上支付）— 剩余约 15 % 通过第三方外卖平台（如 Uber Eats、Deliveroo）流转：</p>
                         <table class="mini-table">
-                            <tr><td>Grands comptes — 20 × 8 M€ GMV annuel / point de vente</td><td><strong>160 M€</strong></td></tr>
-                            <tr><td>Petits restaurants — 500 × 80 k€ GMV annuel / point de vente</td><td><strong>40 M€</strong></td></tr>
-                            <tr class="total"><td>Total GMV cible</td><td><strong>200 M€</strong></td></tr>
+                            <tr><td>大型餐饮商户 — 20 家 × 单店年 GMV 800 万欧元</td><td><strong>1.6 亿欧元</strong></td></tr>
+                            <tr><td>小型餐厅商户 — 500 家 × 单店年 GMV 8 万欧元</td><td><strong>0.4 亿欧元</strong></td></tr>
+                            <tr class="total"><td>合计目标 GMV</td><td><strong>2 亿欧元</strong></td></tr>
                         </table>
-                        <p><strong>Formule :</strong> Pénétration paiement = GMV routé via ODY Pay ÷ GMV total × 100 %</p>
+                        <p><strong>计算公式：</strong>支付渗透率 = 通过 ODY Pay 完成的 GMV ÷ 平台总 GMV × 100 %</p>
                     </div>
                 </div>
 
                 <div class="qa-block">
                     <div class="qa-header">
                         <span class="qa-num">6</span>
-                        <div class="qa-question">GMV mensuel moyen par commerçant aujourd'hui ? Multiplicateur nécessaire pour tenir l'année prochaine ?</div>
+                        <div class="qa-question">现有 250 家商户,单商户月均经由平台的交易额目前是多少?这个数要放大多少倍才能支撑明年的预测?</div>
                     </div>
                     <div class="qa-answer">
-                        <p>Le <strong>GMV routé actuel est inférieur à 1 000 € par commerçant et par an</strong>. La cible <strong>80 k€</strong> représente un <strong>multiplicateur ×80</strong>, porté par l'activation séquentielle des modules <strong>paiement, QR, réservation, click &amp; collect et TPE</strong>.</p>
+                        <p>当前<strong>每商户年 GMV 不足 1 000 €</strong>。<strong>80 k€ 目标</strong>对应 <strong>×80 倍数</strong>，由 <strong>支付、二维码、预订、Click &amp; Collect 与 POS</strong> 模块的顺序激活推动。</p>
                     </div>
                 </div>
 
                 <div class="qa-block">
                     <div class="qa-header">
                         <span class="qa-num">7</span>
-                        <div class="qa-question">Canal d'acquisition pour passer de 250 à 1 000 commerçants : CAC, cycle de vente, payback, effectif commercial et budget ?</div>
+                        <div class="qa-question">从 250 家到目标商户数,靠什么获客方式?单个商户的获客成本(CAC)、销售周期、回本周期目前有实测数据吗?"快速大量扩展"的地推团队规模和预算是多少?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>Indicateurs opérationnels clés</strong></p>
+                        <p><strong>核心经营指标</strong></p>
                         <ul>
-                            <li>Coût d'acquisition par commerçant (CAC) : <strong>400–500 €</strong></li>
-                            <li>Cycle de vente actuel : de premier contact à signature, <strong>quelques jours à 2 semaines</strong></li>
-                            <li>Payback CAC : environ <strong>4 à 6 mois</strong></li>
+                            <li>单商户获客成本（CAC）：<strong>400–500 欧元</strong></li>
+                            <li>当前销售周期：初次对接至签约完成，周期为 <strong>数天至两周</strong></li>
+                            <li>回本周期：约 <strong>4–6 个月</strong></li>
                         </ul>
 
-                        <p><strong>Plan d'expansion commerçants (250 → 1 000)</strong></p>
+                        <p><strong>商户扩容计划（250 家 → 1 000 家）</strong></p>
 
-                        <p><strong>Phase 1 — Validation marché Paris (cette année)</strong></p>
+                        <p><strong>阶段一：巴黎市场验证期（本年内）</strong></p>
                         <ul>
-                            <li>10 Business Developers terrain : prospection terrain + démarchage téléphonique</li>
-                            <li>Partenariats de canaux locaux + programme d'incitation au parrainage clients</li>
-                            <li>Budget mensuel total : <strong>≈ 50 000 €</strong></li>
-                            <li><em>Objectif : avant le déploiement national, mesurer coût de signature, cycle de vente, taux d'activation commerçant et productivité individuelle des BD.</em></li>
+                            <li>10 名线下商务拓展人员：线下地推 + 电话外拓获客</li>
+                            <li>本地渠道合作 + 老客转介绍激励计划</li>
+                            <li>月度总预算约 <strong>5 万欧元</strong></li>
+                            <li><em>核心目标：在全国扩张前，测算签约成本、销售周期、商户激活率、单人商务产出。</em></li>
                         </ul>
 
-                        <p><strong>Phase 2 — Déploiement national à l'échelle (Q3 2027)</strong></p>
+                        <p><strong>阶段二：全国规模化落地期（2027 年 Q3）</strong></p>
                         <ul>
-                            <li>50 commerciaux + managers régionaux — budget, KPI de performance et segmentation clients dédiés par ville</li>
-                            <li>Déploiement en parallèle : SEO, acquisition en ligne, publicité digitale, influenceurs locaux, canaux partenaires</li>
-                            <li>Budget mensuel total Phase 2 : <strong>≈ 255 000 €</strong></li>
+                            <li>配置 50 名销售 + 区域管理岗，各城市独立分配预算、业绩指标、客户分层运营</li>
+                            <li>同步布局搜索引擎优化、线上引流、数字化广告、本地达人、渠道合作伙伴渠道</li>
+                            <li>阶段二月度总预算约 <strong>25.5 万欧元</strong></li>
                         </ul>
                     </div>
                 </div>
@@ -256,30 +259,30 @@
                 <div class="qa-block">
                     <div class="qa-header">
                         <span class="qa-num">8</span>
-                        <div class="qa-question">Objectif 3 M€ de revenus — décomposition par ligne, hypothèses clients et ARPU ?</div>
+                        <div class="qa-question">300 万欧收入按产品线拆解:订阅、支付抽成、佣金、其他各占多少?对应的假设客户数和客单价是什么?</div>
                     </div>
                     <div class="qa-answer">
                         <div class="table-wrap" style="margin: 12px 0;">
                             <table class="data-table">
                                 <thead>
-                                    <tr><th>Ligne de revenus</th><th>Hypothèses</th></tr>
+                                    <tr><th>业务线</th><th>测算假设</th></tr>
                                 </thead>
                                 <tbody>
                                     <tr>
-                                        <td><strong>Abonnements SaaS</strong></td>
-                                        <td>1 000+ commerçants payants, ARPU moyen 79 €/mois, complété par les modules Premium avancés et services sur-mesure — revenu ~<strong>1 M€</strong></td>
+                                        <td><strong>SaaS 订阅</strong></td>
+                                        <td>1 000+ 家付费商户，月均客单价 79 欧元，叠加高级增值模块与定制服务，营收约 <strong>100 万欧元</strong></td>
                                     </tr>
                                     <tr>
-                                        <td><strong>Terminaux de paiement (TPE)</strong></td>
-                                        <td>Location d'équipements + services de maintenance associés auprès des commerçants — revenu ~<strong>500 k€</strong></td>
+                                        <td><strong>线下收银终端</strong></td>
+                                        <td>向商户提供设备租赁、运维配套服务，营收约 <strong>50 万欧元</strong></td>
                                     </tr>
                                     <tr>
-                                        <td><strong>Commissions paiement</strong></td>
-                                        <td>Commissions sur transactions (en ligne, QR code, Click &amp; Collect, pré-paiement à table, commission plateforme…) — revenu ~<strong>1 M€</strong></td>
+                                        <td><strong>支付手续费</strong></td>
+                                        <td>线上、二维码、到店自提、餐桌预支付、平台佣金等交易抽成，营收约 <strong>100 万欧元</strong></td>
                                     </tr>
                                     <tr>
-                                        <td><strong>Autres services</strong></td>
-                                        <td>Sites web premium, onboarding, formation, configuration système, marketing géré — revenu ~<strong>500 k€</strong></td>
+                                        <td><strong>其他服务</strong></td>
+                                        <td>Premium 官网、商户入驻、系统配置、培训、营销代运营等专业服务，营收约 <strong>50 万欧元</strong></td>
                                     </tr>
                                 </tbody>
                             </table>
@@ -293,47 +296,47 @@
         <section id="p3" class="pillar">
             <div class="container">
                 <div class="pillar-head">
-                    <span class="pillar-badge">Pilier 3</span>
-                    <h2>Modèle économique &amp; qualité des revenus</h2>
+                    <span class="pillar-badge">支柱 3</span>
+                    <h2>商业模式与收入质量</h2>
                 </div>
 
                 <div class="qa-block">
                     <div class="qa-header">
                         <span class="qa-num">9</span>
-                        <div class="qa-question">Sur les 1,5 % de take rate, quelle part revient au PSP (interchange + acquisition) ? Net take rate ? Marge dans l'environnement français à 0,2 % d'interchange débit ?</div>
+                        <div class="qa-question">1.5% 的综合抽成里,支付通道成本(交换费+收单成本)占多少?净 take rate 是多少?在法国借记卡交换费被监管压到 0.2% 的环境下,毛利空间的具体测算?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>Cas 1 — Paiement en ligne</strong></p>
+                        <p><strong>情况 1 — 在线支付</strong></p>
                         <table class="mini-table">
-                            <tr><td>Gross take rate</td><td>1,5 %</td></tr>
-                            <tr><td>Interchange carte débit</td><td>~0,2 %</td></tr>
-                            <tr><td>Coût acquisition PSP</td><td>~0,9 %</td></tr>
-                            <tr class="total"><td>Net take rate</td><td>~0,4 %</td></tr>
+                            <tr><td>Gross take rate</td><td>1.5%</td></tr>
+                            <tr><td>借记卡 Interchange</td><td>约 0.2%</td></tr>
+                            <tr><td>PSP 收单成本</td><td>约 0.9%</td></tr>
+                            <tr class="total"><td>Net take rate</td><td>约 0.4%</td></tr>
                         </table>
 
-                        <p><strong>Cas 2 — TPE</strong></p>
+                        <p><strong>情况 2 — TPE 收单</strong></p>
                         <table class="mini-table">
-                            <tr><td>Gross take rate</td><td>0,5 %</td></tr>
-                            <tr><td>Interchange carte débit</td><td>~0,2 %</td></tr>
-                            <tr><td>Coût acquisition PSP</td><td>~0,06 %</td></tr>
-                            <tr class="total"><td>Net take rate</td><td>~0,24 %</td></tr>
+                            <tr><td>Gross take rate</td><td>0.5%</td></tr>
+                            <tr><td>借记卡 Interchange</td><td>约 0.2%</td></tr>
+                            <tr><td>PSP 收单成本</td><td>约 0.06%</td></tr>
+                            <tr class="total"><td>Net take rate</td><td>约 0.24%</td></tr>
                         </table>
 
-                        <p>Le net take rate est aligné sur les standards du marché des PME/TPE françaises, calculé sur la base des frais d'interchange et des commissions des cartes bancaires françaises. L'accord de coopération avec notre PSP est signé, les détails sont couverts par un accord de confidentialité.</p>
+                        <p>净费率符合法国中小商户行业标准，基于法国银行卡的 <strong>交换费率与手续费</strong> 计算。与支付服务商合作协议已签署，具体细节受保密协议约束。</p>
                     </div>
                 </div>
 
                 <div class="qa-block">
                     <div class="qa-header">
                         <span class="qa-num">10</span>
-                        <div class="qa-question">Pourquoi les commerçants payent ? Valeur quantifiable vs Sunday, Zenchef, TheFork, SumUp ?</div>
+                        <div class="qa-question">商户为什么付费?对比 Sunday、Zenchef、TheFork、SumUp 等已在法国规模化的玩家,你们让商户多赚或少花的可量化价值是什么?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>Trois piliers de valeur core :</strong></p>
+                        <p><strong>三大核心价值点：</strong></p>
                         <ul>
-                            <li><strong>Économies par consolidation logicielle</strong> : remplace 3–5 outils indépendants du commerçant, économies de <strong>150–300 €/mois</strong> ; les concurrents type TheFork prélèvent en plus des commissions <strong>jusqu'à 5 €/couvert</strong>.</li>
-                            <li><strong>App B2C propriétaire</strong> : canal d'acquisition commerçant natif unique du marché — barrière compétitive centrale de la plateforme.</li>
-                            <li><strong>Écosystème complet one-stop</strong> : agrégation complète des fonctionnalités, avec apport continu de nouveaux clients aux commerçants.</li>
+                            <li><strong>系统整合降本</strong>：替代商户原有 3–5 套独立工具，每月可节省 <strong>150–300 欧元</strong>；TheFork 等竞品额外收取 <strong>最高 5 欧元/单客</strong> 的服务费。</li>
+                            <li><strong>自有 C 端流量 APP</strong>：市场独有的原生商户获客渠道，是平台核心竞争壁垒。</li>
+                            <li><strong>一站式完整生态</strong>：全功能聚合，同时平台可为商户持续引流新客。</li>
                         </ul>
                     </div>
                 </div>
@@ -341,16 +344,16 @@
                 <div class="qa-block">
                     <div class="qa-header">
                         <span class="qa-num">11</span>
-                        <div class="qa-question">Trois lignes en parallèle (B2B SaaS, App C2B, Paiements) : effectif dédié par ligne ? Quelle est LA north star 2026 ?</div>
+                        <div class="qa-question">三大业务线（B 端 SaaS、C 端消费 APP、支付业务）专职人员配置？2026 年度核心战略指标（北极星指标）？</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>Effectif total à temps plein : 16 personnes</strong></p>
+                        <p><strong>全职人员总规模：16 人</strong></p>
                         <ul>
-                            <li><strong>Équipe SaaS B2B (9 personnes)</strong> : produit, R&amp;D, sales, customer success</li>
-                            <li><strong>Équipe App B2C (4 personnes)</strong> : produit, growth utilisateurs</li>
-                            <li><strong>Équipe Paiement (3 personnes)</strong> : R&amp;D, ops paiement</li>
+                            <li><strong>B 端 SaaS 团队（9 人）</strong>：产品、研发、销售、客户成功</li>
+                            <li><strong>C 端 APP 团队（4 人）</strong>：产品、用户增长</li>
+                            <li><strong>支付业务团队（3 人）</strong>：研发、支付运营</li>
                         </ul>
-                        <p><strong>North star 2026 : SaaS B2B payant.</strong> Priorité au développement de l'activité récurrente et cash-generative pour asseoir l'ARR ; l'App B2C et le Paiement restent en investissement contrôlé, l'allocation des ressources s'aligne sur la stratégie globale.</p>
+                        <p><strong>2026 北极星指标：付费 B 端 SaaS 业务。</strong>优先发展可稳定产生现金流的订阅业务，夯实年度经常性收入；C 端 APP 与支付业务保持可控投入，资源分配贴合整体经营策略。</p>
                     </div>
                 </div>
             </div>
@@ -360,84 +363,84 @@
         <section id="p4" class="pillar alt">
             <div class="container">
                 <div class="pillar-head">
-                    <span class="pillar-badge">Pilier 4</span>
-                    <h2>Paiements &amp; conformité</h2>
+                    <span class="pillar-badge">支柱 4</span>
+                    <h2>支付合规</h2>
                 </div>
 
                 <div class="qa-block">
                     <div class="qa-header">
                         <span class="qa-num">12</span>
-                        <div class="qa-question">Flux des fonds ? La plateforme touche-t-elle les fonds ? Statut réglementaire : licence ACPR, agent d'un établissement, ou intégration technique PSP ? PSP partenaire signé ?</div>
+                        <div class="qa-question">资金流路径是什么?平台是否触碰资金?以何种身份处理支付——自持 ACPR 牌照、持牌机构的 agent、还是纯技术对接 PSP?合作 PSP 是谁,协议签了吗?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>Flux fonds :</strong> Client → carte → PSP → compte ségrégué → commerçant. <strong>ODY perçoit uniquement sa commission</strong> — aucun fond client ne transite sur nos comptes.</p>
-                        <p><strong>Statut actuel :</strong> <strong>agent</strong> d'un établissement de paiement agréé. Nous opérons aujourd'hui avec <strong>Stripe</strong> et <strong>Marketpay (groupe Carrefour)</strong> comme partenaires PSP. ODY vise l'obtention de sa propre licence PSP délivrée par l'<strong>ACPR (Autorité de Contrôle Prudentiel et de Résolution)</strong> — le régulateur français des activités bancaires et de paiement — sous <strong>3 à 6 mois</strong>, pour opérer le paiement en direct.</p>
+                        <p><strong>资金流：</strong>顾客 → 银行卡 → PSP → 隔离账户 → 商户。<strong>ODY 仅收取佣金</strong>，无客户资金经由我方账户。</p>
+                        <p><strong>目前身份：</strong>持牌 PSP 机构的 <strong>agent</strong>。合作 PSP 为 <strong>Stripe</strong> 与 <strong>Marketpay（家乐福集团旗下）</strong>。计划在 <strong>3–6 个月内</strong>取得法国 <strong>ACPR（Autorité de Contrôle Prudentiel et de Résolution，即法国审慎监管与处置局）</strong>颁发的 PSP 自有牌照，届时以持牌 PSP 身份独立开展支付业务。</p>
                     </div>
                 </div>
 
                 <div class="qa-block">
                     <div class="qa-header">
                         <span class="qa-num">13</span>
-                        <div class="qa-question">Si licence propre visée : avancement, budget, calendrier ? Sous quelle licence les 200 M€ transiteront-ils ?</div>
+                        <div class="qa-question">如果计划自持支付/电子货币牌照,申请进度、预算、时间表?在拿到之前 2 亿欧 GMV 走谁的牌照?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>Avant l'obtention de la licence :</strong> les flux GMV passent par nos PSP partenaires (<strong>Stripe, Marketpay</strong>).</p>
-                        <p><strong>Après l'obtention :</strong> les flux passeront directement via ODY sous notre <strong>licence PSP propre</strong>, pour opérer le paiement en direct.</p>
-                        <p><strong>Budget d'obtention de la licence :</strong> selon les frais d'audit · <strong>délai 3 à 6 mois</strong>.</p>
+                        <p><strong>牌照取得前：</strong>GMV 通过合作 PSP（Stripe、Marketpay）流转。</p>
+                        <p><strong>牌照取得后：</strong>由 ODY 自有 PSP 牌照直接承载 GMV，可独立开展支付业务。</p>
+                        <p><strong>牌照申请预算：</strong>根据审计费用而定 · <strong>周期 3–6 个月</strong>。</p>
                     </div>
                 </div>
 
                 <div class="qa-block">
                     <div class="qa-header">
                         <span class="qa-num">14</span>
-                        <div class="qa-question">Système de tokens/points : convertible ? Réglementation monnaie électronique / MiCA ? Où est le float ?</div>
+                        <div class="qa-question">BP 中提到的代币/积分体系:是否可兑现?若可兑现,如何应对电子货币监管和 MiCA?资金池(float)放在哪里?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>Modèle du Token ODY</strong></p>
-                        <p>Le Token ODY <strong>n'est pas conçu comme une cryptomonnaie</strong>. Il s'agit d'un <strong>crédit publicitaire interne à circuit fermé</strong> utilisé exclusivement au sein de la plateforme ODY.</p>
+                        <p><strong>ODY Token 模式</strong></p>
+                        <p>ODY Token <strong>非加密货币设计</strong>，本质上是一种<strong>内部闭环的广告积分</strong>，仅在 ODY 平台内使用。</p>
 
-                        <p><strong>Caractéristiques clés</strong></p>
+                        <p><strong>核心特性</strong></p>
                         <ul>
-                            <li><strong>Non basé sur une blockchain.</strong> Le Token ODY existe uniquement dans le système comptable interne d'ODY et n'est émis sur aucune blockchain publique ou privée.</li>
-                            <li><strong>Non-transférable.</strong> Les tokens ne peuvent pas être transférés entre utilisateurs. Leur unique fonction est de faciliter les transactions publicitaires entre commerçants et influenceurs sur la plateforme ODY.</li>
-                            <li><strong>Non négociable.</strong> Les Tokens ODY ne peuvent pas être listés, achetés ou vendus sur des places de marché crypto ou secondaires.</li>
-                            <li><strong>Pas d'usage externe.</strong> Les tokens ne peuvent pas être utilisés en dehors de l'écosystème ODY et ne peuvent pas servir de moyen de paiement général.</li>
+                            <li><strong>非区块链发行。</strong>ODY Token 仅存在于 ODY 的内部记账系统，不发布于任何公有或私有区块链。</li>
+                            <li><strong>不可转让。</strong>Token 不可在用户之间转让，唯一用途是在 ODY 平台上完成商户与网红之间的广告结算。</li>
+                            <li><strong>不可交易。</strong>ODY Token 无法在加密货币交易所或二级市场上市、买卖。</li>
+                            <li><strong>不可外部使用。</strong>Token 无法在 ODY 生态系统外使用，亦不可作为通用支付手段。</li>
                         </ul>
 
-                        <p><strong>Fonctionnement du modèle</strong></p>
+                        <p><strong>业务运作方式</strong></p>
                         <ol>
-                            <li>Un commerçant achète des crédits publicitaires ODY.</li>
-                            <li>Les fonds correspondants sont détenus par ODY sur son compte bancaire.</li>
-                            <li>Le commerçant alloue les crédits publicitaires aux influenceurs via des campagnes publicitaires sur la plateforme.</li>
-                            <li>À mesure que les influenceurs réalisent des campagnes éligibles et gagnent des récompenses selon les règles d'ODY, ils accumulent un solde de rémunération.</li>
-                            <li>Les influenceurs peuvent demander le retrait de leurs gains en monnaie fiat, dans le cadre de la politique de rémunération d'ODY.</li>
+                            <li>商户购买 ODY 广告积分。</li>
+                            <li>对应资金由 ODY 存放在自有银行账户中。</li>
+                            <li>商户通过平台广告活动向网红分配广告积分。</li>
+                            <li>网红完成符合条件的广告活动、依据 ODY 规则获得奖励，累积可结算余额。</li>
+                            <li>网红可依据 ODY 结算政策，申请将收益以法币方式提现。</li>
                         </ol>
-                        <p>Ce mécanisme de rémunération est conceptuellement similaire à des plateformes comme <strong>TikTok</strong>, où les créateurs perçoivent des gains issus des activités sur la plateforme et sont payés en monnaie fiat plutôt que de détenir des crypto-actifs transférables.</p>
+                        <p>该结算机制在概念上与 <strong>TikTok</strong> 等平台类似：创作者通过平台活动获得收益，并以法币方式收取报酬，而非获得可自由转让的加密资产。</p>
 
-                        <p><strong>Conformité</strong></p>
-                        <p>ODY met en œuvre les procédures de conformité appropriées, notamment :</p>
+                        <p><strong>合规</strong></p>
+                        <p>ODY 将实施与之相匹配的合规程序，包括：</p>
                         <ul>
-                            <li>Vérification KYC des créateurs recevant des paiements le cas échéant.</li>
-                            <li>Contrôles AML applicables.</li>
-                            <li>Obligations de déclaration fiscale et de retenue à la source conformément aux réglementations locales.</li>
-                            <li>Tenue de registres financiers et pistes d'audit appropriées.</li>
+                            <li>在必要时，对接受结算的创作者执行 KYC 身份核验。</li>
+                            <li>在适用情形下开展 AML 反洗钱管控。</li>
+                            <li>依据当地法规履行税务申报与预扣义务。</li>
+                            <li>建立并保存相应的财务记录与审计轨迹。</li>
                         </ul>
 
-                        <p><strong>Détention des fonds</strong></p>
-                        <p>Les fonds reçus des commerçants pour les crédits publicitaires restent détenus par ODY jusqu'à ce qu'ils soient gagnés et retirés par les influenceurs éligibles, conformément aux conditions de la plateforme et aux règles de rémunération.</p>
+                        <p><strong>资金保管</strong></p>
+                        <p>商户支付用于购买广告积分的款项，由 ODY 保管，直至符合条件的网红依据平台条款与结算规则赚取并申请提现。</p>
 
-                        <p>Le Token ODY fonctionne donc uniquement comme une <strong>unité de compte interne pour les crédits publicitaires</strong> au sein de l'écosystème ODY et n'est pas destiné à opérer comme une cryptomonnaie, un produit d'investissement ou un actif numérique librement transférable.</p>
+                        <p>因此，ODY Token 仅作为 ODY 生态系统内部 <strong>广告积分的记账单位</strong> 存在，并非设计为加密货币、投资产品或可自由流转的数字资产。</p>
                     </div>
                 </div>
 
                 <div class="qa-block">
                     <div class="qa-header">
                         <span class="qa-num">15</span>
-                        <div class="qa-question">Qui porte le KYC / AML ? Processus d'onboarding commerçant ?</div>
+                        <div class="qa-question">KYC/AML 由谁承担?商户入网审核流程是什么?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>Responsabilité de conformité KYC / AML :</strong> dans le cadre du modèle actuel de partenariat Payment Agent, <strong>ODY collecte les informations client lors du parcours d'onboarding et les transmet automatiquement au PSP correspondant pour la revue KYC / AML</strong>. L'ensemble des vérifications d'identité client (KYC), de lutte contre le blanchiment (AML), de screening des listes de sanctions et de surveillance de conformité continue sont assurés par notre PSP partenaire titulaire d'une <strong>licence de service de paiement délivrée par l'ACPR</strong>, dans le strict respect des exigences réglementaires françaises et européennes. ODY ne mène pas d'activités de conformité paiement régulées en direct.</p>
-                        <p><strong>Processus d'onboarding commerçant :</strong> onboarding entièrement automatisé en ligne, délai standard généralement <strong>inférieur à 48 heures</strong>. Le processus inclut : vérification de la pièce d'identité du représentant légal, validation du K-bis, vérification du RIB (IBAN) de collecte, signature électronique du contrat, vérification de l'adresse d'exploitation, évaluation des risques et contrôle de conformité. Une fois validé, le commerçant peut activer le service de paiement.</p>
+                        <p><strong>KYC / AML 合规责任：</strong>在当前支付代理（Payment Agent）合作模式下，<strong>ODY 在商户入网流程中收集客户信息，并自动转交给对应的 PSP 完成 KYC / AML 审查</strong>。所有客户身份识别（KYC）、反洗钱（AML）、制裁名单筛查及持续合规监控，均由持有 <strong>法国 ACPR 支付服务牌照</strong> 的合作支付机构（PSP）负责执行，严格遵循法国及欧盟监管要求。ODY 不自行开展受监管的支付合规活动。</p>
+                        <p><strong>商户入网流程：</strong>商户通过全线上自动化流程完成入网，标准审核时效通常为 <strong>48 小时以内</strong>。审核流程包括：法人身份证件核验、K-bis 企业登记文件验证、收款银行账户（IBAN）验证、电子合同签署、经营地址核验，以及风险评估与合规审查。审核通过后，商户即可开通支付服务。</p>
                     </div>
                 </div>
             </div>
@@ -447,28 +450,28 @@
         <section id="p5" class="pillar">
             <div class="container">
                 <div class="pillar-head">
-                    <span class="pillar-badge">Pilier 5</span>
-                    <h2>Concurrence &amp; barrières</h2>
+                    <span class="pillar-badge">支柱 5</span>
+                    <h2>竞争与护城河</h2>
                 </div>
 
                 <div class="qa-block">
                     <div class="qa-header">
                         <span class="qa-num">16</span>
-                        <div class="qa-question">Top 3 des raisons d'achat / top 3 des raisons de perte (issus d'interviews commerçants) ?</div>
+                        <div class="qa-question">法国本地生活/餐饮数字化赛道已有多个融资充足的玩家,你们目前 250 家商户的赢单原因前三是什么(来自商户访谈的原话)?丢单原因前三是什么?</div>
                     </div>
                     <div class="qa-answer">
-                        <p>Analyse mensuelle des <strong>30 derniers deals gagnés / raisons de perte</strong> :</p>
-                        <p><strong>Top 3 raisons de gagner</strong></p>
+                        <p>按月复盘近 <strong>30 笔有效成交 / 丢单原因</strong>：</p>
+                        <p><strong>成交三大核心原因</strong></p>
                         <ul>
-                            <li>Consolidation logicielle qui réduit fortement les coûts (économies de <strong>150–300 €/mois</strong>, suppression des commissions par couvert type TheFork)</li>
-                            <li>App B2C propriétaire d'ODY, canal d'acquisition natif unique du marché</li>
-                            <li>Écosystème complet one-stop, avec apport continu de nouveaux clients aux commerçants</li>
+                            <li>系统整合大幅降低成本（每月节省 <strong>150–300 欧元</strong>，免除 TheFork 等平台高额客单服务费）</li>
+                            <li>ODY 自有 C 端 APP，市场独有原生获客渠道</li>
+                            <li>一站式全功能生态，同时为门店持续引流客源</li>
                         </ul>
-                        <p><strong>Top 3 raisons de perdre</strong></p>
+                        <p><strong>丢单原因三大核心原因</strong></p>
                         <ul>
-                            <li>Notoriété d'ODY encore limitée sur le marché</li>
-                            <li>Commerçant déjà lié à un autre acteur par un contrat de longue durée (durée moyenne ~1 an) — <strong>intention de bascule exprimée</strong>, en attente de la fin de leur abonnement pour migrer vers ODY</li>
-                            <li>Timing inadéquat (rénovation en cours, saisonnalité haute/basse)</li>
+                            <li>ODY 品牌市场知名度仍有限</li>
+                            <li>商户已与其他公司签订长期合约（平均 1 年），但已表达切换意向，正等待现有订阅到期后再迁移至 ODY</li>
+                            <li>门店翻新、经营淡旺季等时间节点不匹配</li>
                         </ul>
                     </div>
                 </div>
@@ -476,16 +479,16 @@
                 <div class="qa-block">
                     <div class="qa-header">
                         <span class="qa-num">17</span>
-                        <div class="qa-question">5 000 utilisateurs B2C sans paid — canal réel ? Ce canal tient-il à ×10 ?</div>
+                        <div class="qa-question">5000 C 端用户"无投流"获得——具体来自哪个渠道(商户导流/口碑/线下物料)?这个渠道在 10 倍规模下还成立吗?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>Acquisition B2C 100 % organique</strong> à date : QR sur table, tickets de caisse, cartes de fidélité, réservation / commande, plateformes sociales, bouche-à-oreille, canaux offline des commerçants — CAC quasi <strong>0 €</strong>.</p>
-                        <p><strong>La scalabilité ×10 est viable :</strong> à mesure que la densité des commerçants partenaires augmente, l'efficacité d'acquisition croît de manière <strong>exponentielle</strong>.</p>
-                        <p><strong>Trois leviers d'accélération :</strong></p>
+                        <p><strong>当前 C 端用户 100% 自然流量获客</strong>：门店桌贴二维码、消费小票、会员卡、预约下单、社交平台、口碑传播、商户线下渠道 — 获客成本近乎 <strong>0 欧元</strong>。</p>
+                        <p><strong>规模扩容 10 倍具备可行性：</strong>随着合作门店密度提升，获客效率呈 <strong>指数级增长</strong>。</p>
+                        <p><strong>三大加速抓手：</strong></p>
                         <ul>
-                            <li>Inciter les commerçants à promouvoir activement l'app via une commission de recommandation</li>
-                            <li>Publicité locale ciblée dans les zones où la densité de commerçants est inférieure à 100</li>
-                            <li>Partenariats avec des créateurs locaux et canaux sectoriels</li>
+                            <li>激励商户主动推广 APP，发放推广佣金</li>
+                            <li>在门店密度不足百家的区域投放本地化精准广告</li>
+                            <li>本地达人、行业渠道合作</li>
                         </ul>
                     </div>
                 </div>
@@ -493,21 +496,21 @@
                 <div class="qa-block">
                     <div class="qa-header">
                         <span class="qa-num">18</span>
-                        <div class="qa-question">Si Sunday ou TheFork sortent nos fonctionnalités demain — coût de switch pour le commerçant ?</div>
+                        <div class="qa-question">若 Sunday 或 TheFork 明天上线你们的核心功能,商户切换走的成本是什么?</div>
                     </div>
                     <div class="qa-answer">
-                        <p>Un commerçant qui bascule vers un concurrent fait face à plusieurs <strong>coûts de switch irréversibles</strong> :</p>
+                        <p>商户切换至竞品将面临多项 <strong>不可逆转换成本</strong>：</p>
                         <ul>
-                            <li><strong>Alternatives marché limitées</strong> : le prérequis pour changer de fournisseur est l'existence d'une meilleure alternative. Or, la plupart des concurrents actuels ne proposent qu'une ou deux fonctions (réservation, commande, caisse, CRM…) et ne couvrent pas la plateforme opérationnelle intégrée d'ODY.</li>
-                            <li><strong>Valeur globale des concurrents insuffisante</strong> : la majorité des produits concurrents s'appuient encore sur des commissions élevées et des abonnements additionnels, fonctionnalités éparpillées nécessitant plusieurs systèmes en parallèle, temps de réponse support limité — coût d'exploitation et complexité de gestion supérieurs. <strong>À ce jour, une partie des commerçants ODY viennent d'ailleurs de plateformes concurrentes</strong>, ce qui confirme les manques du marché et l'attractivité d'ODY.</li>
-                            <li><strong>Barrière de trafic</strong> : perte totale du trafic C-end propriétaire d'ODY — aucune plateforme équivalente sur le marché ne peut le remplacer.</li>
-                            <li><strong>Reconstruction du système marketing</strong> : programme de fidélité, points, coupons, cartes cadeaux électroniques, workflows d'automation marketing à recréer de zéro — impact direct sur l'expérience client et la fréquentation.</li>
-                            <li><strong>Risque de migration des données opérationnelles</strong> : menu, réservations, historique commandes — activité potentiellement perturbée 5 à 10 jours.</li>
-                            <li><strong>Perte permanente des actifs clients</strong> : profils CRM, historiques d'achat, tags membres, personas utilisateurs accumulés — non transférables, à reconstituer.</li>
-                            <li><strong>Refonte des workflows opérationnels</strong> : refonte des workflows caisse, réservation, marketing, gestion membres + formation système de toute l'équipe.</li>
-                            <li><strong>Renouvellement complet des supports offline</strong> : liens site web, QR commande, QR de paiement, stickers table, affiches, supports promo, entrées réseaux sociaux — à refaire.</li>
-                            <li><strong>Perte des actifs digitaux</strong> : contenus communauté ODY, favoris utilisateurs, followers, notoriété plateforme — non transférables.</li>
-                            <li><strong>Onboarding paiement / conformité à refaire</strong> : refaire KYC merchant, signer nouveau PSP, revalider compte bancaire, intégration technique — charge administrative &amp; compliance importante.</li>
+                            <li><strong>市场替代方案有限</strong>：商户选择更换供应商的前提是市场上存在更优替代方案。然而，目前多数竞品仅提供预约、点餐、收银或 CRM 等单一或部分功能，难以覆盖 ODY 的一体化经营平台。</li>
+                            <li><strong>竞品综合价值不足</strong>：多数竞争产品仍依赖较高佣金及额外订阅费用，功能分散，需要同时使用多个系统，客户服务响应时间有限，整体运营成本和管理复杂度更高，因此商户缺乏主动更换动力。<strong>目前，ODY 已有一部分商户来自其他同类平台</strong>，说明现有市场解决方案仍存在明显痛点，也验证了 ODY 对商户的吸引力。</li>
+                            <li><strong>流量壁垒</strong>：将彻底失去 ODY 自有 C 端用户流量，目前市场暂无同类平台可实现替代。</li>
+                            <li><strong>营销体系重建</strong>：会员体系、积分、优惠券、电子礼品卡、自动化营销流程均需从零搭建，直接影响顾客体验与复购率。</li>
+                            <li><strong>经营数据迁移风险</strong>：菜单信息、预约记录、历史订单等数据迁移工作耗时较长，门店正常营业可能受到 5–10 天影响。</li>
+                            <li><strong>客户资产永久流失</strong>：长期积累的 CRM 客户档案、消费记录、会员标签及用户画像无法完整迁移，需要重新沉淀。</li>
+                            <li><strong>运营流程重构</strong>：收银、预约、营销、会员管理等整套运营流程需重新配置，同时需要对员工进行系统培训，增加大量时间与人力成本。</li>
+                            <li><strong>线下物料全面更替</strong>：官网链接、点餐二维码、收款二维码、餐桌贴纸、海报、宣传物料及社交媒体入口均需重新制作与替换，产生额外实施成本。</li>
+                            <li><strong>线上品牌资产损失</strong>：ODY 社区内容、用户收藏、粉丝关注、评价及平台口碑无法迁移，造成长期积累的品牌资产流失。</li>
+                            <li><strong>支付合规重新对接</strong>：需重新完成商户 KYC 审核、支付服务商签约、银行账户验证及技术接口联调，增加行政及合规成本。</li>
                         </ul>
                     </div>
                 </div>
@@ -518,52 +521,52 @@
         <section id="p6" class="pillar alt">
             <div class="container">
                 <div class="pillar-head">
-                    <span class="pillar-badge">Pilier 6</span>
-                    <h2>Opérations &amp; unit economics</h2>
+                    <span class="pillar-badge">支柱 6</span>
+                    <h2>运营与单位经济</h2>
                 </div>
 
                 <div class="qa-block">
                     <div class="qa-header">
                         <span class="qa-num">19</span>
-                        <div class="qa-question">ARPU commerçant, coût de service, marge brute, payback CAC ?</div>
+                        <div class="qa-question">单商户月均贡献收入(ARPU)、服务成本、毛利?现在每新增一家商户,几个月回本?</div>
                     </div>
                     <div class="qa-answer">
                         <table class="mini-table">
-                            <tr><td>ARPU SaaS de base</td><td>50 €/mois</td></tr>
-                            <tr><td>ARPU SaaS Premium (engagement 1 an)</td><td>79 €/mois</td></tr>
-                            <tr><td>Frais d'ouverture Premium (one-shot)</td><td>159 € HT</td></tr>
-                            <tr><td>Marge brute SaaS attendue</td><td>&gt; 85 %</td></tr>
-                            <tr class="total"><td>Payback CAC par commerçant</td><td><strong>~4,3 mois</strong></td></tr>
+                            <tr><td>基础版 SaaS 月客单价</td><td>50 欧元</td></tr>
+                            <tr><td>高级版 SaaS 月客单价（1 年合约）</td><td>79 欧元</td></tr>
+                            <tr><td>高级版一次性开通服务费</td><td>159 欧元（不含税）</td></tr>
+                            <tr><td>SaaS 预期毛利率</td><td>&gt; 85 %</td></tr>
+                            <tr class="total"><td>商户获客回本周期</td><td><strong>约 4.3 个月</strong></td></tr>
                         </table>
-                        <p><strong>Logique de calcul :</strong> CAC moyen <strong>450 €</strong> ÷ marge brute mensuelle par commerçant ~<strong>67 €</strong> (79 € × 85 % de marge), en incluant les <strong>159 €</strong> de frais d'ouverture encaissés à la signature. Modèle porté par la stabilité des renouvellements d'abonnement et l'upsell Premium.</p>
+                        <p><strong>测算逻辑：</strong>获客成本均值 <strong>450 欧元</strong> ÷ 商户月度毛利约 <strong>67 欧元</strong>（79 欧元 × 85 % 毛利率），签约时一次性收取 <strong>159 欧元</strong> 开通费计入测算；依托稳定订阅续费 + 高级套餐升级。</p>
                     </div>
                 </div>
 
                 <div class="qa-block">
                     <div class="qa-header">
                         <span class="qa-num">20</span>
-                        <div class="qa-question">Côté B2C : CAC utilisateur, fréquence, panier moyen ? Impact quantifiable sur la rétention commerçant ?</div>
+                        <div class="qa-question">C 端一侧:获取一个交易用户的实际成本、频次、客单价?C 端 App 的存在对商户续约率有可量化的提升吗?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>CAC utilisateur B2C inférieur à 1 €</strong>, 100 % via canaux organiques.</p>
-                        <p><strong>Le lancement B2C datant de juin 2026, la majorité des utilisateurs n'ont pas encore atteint une fenêtre d'observation de 30 jours.</strong> Les métriques de <strong>fréquence de consommation, panier moyen et rétention utilisateur</strong> seront publiées dès que les cohortes seront suffisamment matures.</p>
-                        <p><strong>L'application B2C apporte un flux continu de clients aux commerçants partenaires</strong> et constitue la barrière différenciante propre à ODY — les intentions de renouvellement des commerçants sont sensiblement supérieures à celles observées sur les offres SaaS pures concurrentes. Nous mènerons une analyse comparative en groupes de commerçants — commerçants disposant d'une clientèle B2C ODY vs commerçants sans clientèle B2C — pour quantifier cet effet.</p>
+                        <p><strong>C 端用户获客成本低于 1 欧元</strong>，全部依托自然渠道。</p>
+                        <p><strong>B2C 应用于 2026 年 6 月上线，大部分用户尚未达到 30 天观察窗口。</strong><strong>消费频次、客单价、用户留存</strong> 等指标将在 cohort 达到充分成熟度后公布。</p>
+                        <p><strong>C 端 APP 可持续为合作门店导入客流</strong>，形成 ODY 独有的差异化竞争壁垒，使得商户续约意愿显著高于仅提供 SaaS 工具的竞品。后续我们将开展商户分组对照分析，对比拥有 ODY B2C 客源与无 B2C 客源两组商户的数据，完成效应量化验证。</p>
                     </div>
                 </div>
 
                 <div class="qa-block">
                     <div class="qa-header">
                         <span class="qa-num">21</span>
-                        <div class="qa-question">Net burn mensuel ? Cash au bilan ? Montant de la levée et runway post-money ?</div>
+                        <div class="qa-question">目前月度净烧钱(net burn)多少?账上现金还能烧几个月?本轮融资金额与投后 runway?</div>
                     </div>
                     <div class="qa-answer">
                         <table class="mini-table">
-                            <tr><td>Net burn mensuel moyen</td><td><strong>~25 k€</strong></td></tr>
-                            <tr><td>Runway actuel (burn rate)</td><td><strong>4 à 6 mois</strong></td></tr>
-                            <tr class="total"><td>Montant de la levée</td><td><strong>5 M€</strong></td></tr>
-                            <tr><td>Runway post-levée</td><td><strong>12 mois</strong></td></tr>
+                            <tr><td>月度净烧钱平均</td><td><strong>约 25 k€</strong></td></tr>
+                            <tr><td>当前 Runway（burn rate）</td><td><strong>4-6 个月</strong></td></tr>
+                            <tr class="total"><td>本轮融资金额</td><td><strong>5 M€</strong></td></tr>
+                            <tr><td>投后 Runway</td><td><strong>12 个月</strong></td></tr>
                         </table>
-                        <p><strong>Le cycle de trésorerie de 12 mois post-levée intègre les investissements de déploiement sur plusieurs marchés européens.</strong></p>
+                        <p><strong>融资后 12 个月资金周期包含欧洲多国市场拓展投入。</strong></p>
                     </div>
                 </div>
             </div>
@@ -573,62 +576,62 @@
         <section id="p7" class="pillar">
             <div class="container">
                 <div class="pillar-head">
-                    <span class="pillar-badge">Pilier 7</span>
-                    <h2>Équipe &amp; exécution</h2>
+                    <span class="pillar-badge">支柱 7</span>
+                    <h2>团队与执行</h2>
                 </div>
 
                 <div class="qa-block">
                     <div class="qa-header">
                         <span class="qa-num">22</span>
-                        <div class="qa-question">Effectif total ? Répartition tech / sales / conformité ? Fondateurs — expérience paiement ou horeca scalé ?</div>
+                        <div class="qa-question">全职团队多少人?技术/销售/合规各几人?创始团队中谁有支付或本地生活行业的规模化经验?</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>Effectif total — 16 FTE :</strong></p>
+                        <p><strong>全职团队 — 合计 16 人：</strong></p>
                         <ul>
-                            <li><strong>SaaS B2B — 9 FTE</strong> : produit, développeurs, sales, customer success</li>
-                            <li><strong>App B2C — 4 FTE</strong> : produit, growth</li>
-                            <li><strong>Paiement — 3 FTE</strong> : ingénieurs + ops paiement</li>
+                            <li><strong>B2B SaaS — 9 人</strong>：产品、工程师、销售、客户成功</li>
+                            <li><strong>B2C 应用 — 4 人</strong>：产品、增长</li>
+                            <li><strong>支付 — 3 人</strong>：工程师 + 支付运营</li>
                         </ul>
-                        <p><strong>Co-fondateur — Alexandre Liu :</strong> entrepreneur stratégie et croissance, expérience en business development et structuration d'entreprise. Pilote la vision d'ODY, les partenariats et l'expansion. Ancien Chief Strategy Officer d'une société ayant atteint <strong>50 M€ de valorisation</strong> après plusieurs levées de fonds.</p>
-                        <p><strong>Co-fondatrice &amp; COO — Christine Cai :</strong> ancienne Chief Marketing Officer du <strong>groupe Pacific</strong>, qu'elle a contribué à faire croître jusqu'à devenir une chaîne de restauration réalisant <strong>plus de 100 M€ de revenus annuels</strong>. Réseau sectoriel solide et expertise marché approfondie.</p>
+                        <p><strong>联合创始人 — Alexandre Liu：</strong>聚焦战略与增长的创业者，擅长业务发展与公司结构搭建。主导 ODY 的愿景、合作伙伴关系与扩张。曾任 <strong>估值达 5000 万欧元</strong>（经多轮融资）公司的首席战略官。</p>
+                        <p><strong>联合创始人 &amp; COO（首席运营官）— CAI Christine：</strong>曾任 <strong>Pacific 集团首席营销官</strong>，助力其成长为 <strong>年营收超 1 亿欧元</strong> 的连锁餐饮品牌；拥有强大的行业人脉与深厚的市场经验。</p>
                     </div>
                 </div>
 
                 <div class="qa-block">
                     <div class="qa-header">
                         <span class="qa-num">23</span>
-                        <div class="qa-question">3 milestones majeures des 12 derniers mois — date de livraison, retards éventuels ? (calibrer l'exécution)</div>
+                        <div class="qa-question">今年"重点放在平台开发"——过去 12 个月最重要的三个里程碑分别在哪个月交付?有无延期?(校准执行力)</div>
                     </div>
                     <div class="qa-answer">
-                        <p><strong>Principaux jalons livrés sur les 12 derniers mois :</strong></p>
+                        <p><strong>近 12 个月落地核心节点：</strong></p>
                         <ul>
-                            <li><strong>Août 2025</strong> : mise en production de la version B2B minimum commercialisable, tests des premiers commerçants et validation du product-market fit.</li>
-                            <li><strong>Mars 2026</strong> : refonte majeure de la plateforme B2B avec l'ajout des modules complets — CRM, fidélité, réservations, commande en ligne, marketing. Livraison retardée d'environ 2 mois afin d'intégrer les retours des premiers commerçants et d'améliorer la stabilité du système.</li>
-                            <li><strong>Juin 2026</strong> : lancement officiel de l'application B2C sur toutes les plateformes (iOS + Android), retardé d'1 mois, principalement pour affiner l'expérience utilisateur, la qualité produit et la préparation des premiers partenariats commerçants.</li>
+                            <li><strong>2025 年 8 月</strong>：B 端最小商用版本上线，完成首批商户测试，验证产品市场匹配度。</li>
+                            <li><strong>2026 年 3 月</strong>：B 端平台重大重构，新增客户管理、会员、预约、线上点单、营销全功能；交付延期约 2 个月，目的是吸纳首批商户反馈、提升系统稳定性。</li>
+                            <li><strong>2026 年 6 月</strong>：C 端 APP 全平台正式上线（iOS + 安卓），延期 1 个月上线，主要优化用户体验、产品质量、前期商户合作筹备。</li>
                         </ul>
-                        <p>Les décalages sont des <strong>ajustements volontaires</strong> — priorité à la qualité produit, aucune mise en ligne prématurée d'un produit inachevé. <strong>Tous les jalons ont été livrés et sont en exploitation commerciale.</strong></p>
+                        <p>延期均为 <strong>主动调整</strong>，优先保障产品品质，不仓促上线半成品；<strong>全部节点均已落地并商用</strong>。</p>
                     </div>
                 </div>
 
                 <div class="qa-block">
                     <div class="qa-header">
                         <span class="qa-num">24</span>
-                        <div class="qa-question">Si le GMV réel n'atteint que 20 % de l'objectif (40 M€ au lieu de 200 M€) : plan de survie ?</div>
+                        <div class="qa-question">若明年 GMV 只达成预测的 20%(4000 万欧),公司的存活方案是什么?</div>
                     </div>
                     <div class="qa-answer">
-                        <p>Notre objectif n'est pas de poursuivre la croissance du GMV à tout prix, mais d'assurer la <strong>pérennité de l'entreprise dans tous les scénarios de marché</strong>. Si le GMV ne représente que 20 % de notre objectif, nous mettrons immédiatement en œuvre notre plan de repli.</p>
+                        <p>我们的经营理念不是盲目追求 GMV，而是在<strong>任何市场环境下都确保公司的可持续经营</strong>。如果明年 GMV 仅达到目标的 20%，我们将立即启动下行情景预案。</p>
 
-                        <p><strong>Passage à un mode opérationnel stable :</strong> nous passerons d'un mode d'expansion à haute vitesse à un <strong>mode opérationnel stable</strong>, en concentrant nos efforts sur l'augmentation du volume de transactions, du taux d'adoption du paiement et du taux de renouvellement des commerçants existants, plutôt que sur la seule croissance du nombre de commerçants.</p>
+                        <p><strong>切换到精益运营模式：</strong>从高速扩张模式转变成平稳运营模式，将重点放在提升现有商户的交易额、支付渗透率与续约率，而非单纯追求商户数量增长。</p>
 
-                        <p><strong>Discipline financière renforcée :</strong> réduction des dépenses non essentielles (projets secondaires, certaines actions marketing), <strong>réduction de l'équipe de développement</strong>, pour concentrer les ressources sur les activités les plus génératrices de revenus, services de paiement et plateforme SaaS B2B.</p>
+                        <p><strong>严格控制现金流：</strong>压缩非核心产品的研发与市场投入，<strong>缩减开发团队人力</strong>，把团队和预算集中于最能产生收入和现金流的核心业务，支付业务与 B 端 SaaS 服务。</p>
 
-                        <p><strong>Upsell des clients acquis :</strong> concentration sur l'upselling des commerçants déjà signés — montée en gamme Premium, activation des modules paiement, TPE, services de marketing géré — pour maximiser la valeur de la base existante plutôt que de chercher uniquement à acquérir de nouveaux comptes.</p>
+                        <p><strong>已签客户 upsell：</strong>聚焦对已签商户的向上销售 — 升级 Premium 套餐、激活支付模块、POS 收银终端、营销代运营等增值服务 — 挖掘存量商户价值，而非单纯追求新客户获取。</p>
 
-                        <p><strong>Trésorerie :</strong> ajustement du rythme de financement et d'exécution pour maintenir au moins <strong>10 mois</strong> de runway.</p>
+                        <p><strong>现金储备：</strong>根据市场情况调整融资与经营节奏，确保公司至少拥有 <strong>10 个月</strong> 的现金储备。</p>
 
-                        <p>Notre ambition n'est pas d'atteindre un chiffre de GMV, mais de construire une entreprise solide, résiliente et créatrice de valeur sur le long terme.</p>
+                        <p>我们的目标不是完成商业计划书上的数字，而是建立一家能够长期创造价值、具备抗风险能力的公司。</p>
 
-                        <p><strong>Écosystème SaaS + Paiement + B2C, structurellement difficile à couler :</strong> notre SaaS, notre activité Paiement et l'application B2C forment un écosystème intégré ; même dans un scénario de forte contraction, les seules lignes SaaS et Paiement suffisent à maintenir l'activité et la trésorerie.</p>
+                        <p><strong>SaaS + 支付 + B2C 一体化生态，结构上极难垮掉：</strong>我们的 SaaS、支付业务与 B2C 应用形成一体化生态系统；即使在严重收缩情境下，仅 SaaS 与支付两条业务线亦足以维持运营与现金流。</p>
                     </div>
                 </div>
             </div>
@@ -641,10 +644,10 @@
                 <img src="logoody.svg" alt="ODY" width="42" height="42">
                 <div>
                     <strong>ODY</strong>
-                    <span>Dossier investisseurs · Réponses DD · 2026</span>
+                    <span>投资人尽调答复 · 2026</span>
                 </div>
             </div>
-            <p class="foot-note">Document confidentiel — investisseurs uniquement.</p>
+            <p class="foot-note">机密文件 — 仅供投资人参阅。</p>
         </div>
     </footer>
 
