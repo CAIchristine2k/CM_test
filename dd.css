@@ -1155,6 +1155,80 @@ a { color: inherit; text-decoration: none; }
     .brand-sub { display: none; }
 }
 
+/* À propos — grille texte + mockup */
+.about-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 32px;
+    align-items: center;
+    margin-bottom: 32px;
+}
+.about-grid:last-child { margin-bottom: 0; }
+.about-grid-reverse { grid-template-columns: 0.9fr 1.1fr; }
+.about-text { margin-bottom: 0; }
+.side-tag {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 100px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+.side-tag-b2c {
+    background: rgba(132, 66, 255, 0.10);
+    color: var(--accent-purple);
+}
+.side-tag-b2b {
+    background: rgba(255, 96, 54, 0.10);
+    color: var(--accent-orange);
+}
+.about-mockup {
+    margin: 0;
+    padding: 20px;
+    background:
+        radial-gradient(80% 60% at 50% 40%, rgba(132, 66, 255, 0.10), transparent 70%),
+        radial-gradient(60% 50% at 50% 100%, rgba(255, 96, 54, 0.08), transparent 70%);
+    border-radius: 24px;
+    text-align: center;
+}
+.about-mockup-b2b {
+    background:
+        radial-gradient(80% 60% at 50% 40%, rgba(255, 96, 54, 0.10), transparent 70%),
+        radial-gradient(60% 50% at 50% 100%, rgba(132, 66, 255, 0.08), transparent 70%);
+}
+.about-mockup img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 520px;
+    margin: 0 auto;
+    filter: drop-shadow(0 30px 60px rgba(132, 66, 255, 0.25))
+            drop-shadow(0 10px 20px rgba(16, 20, 34, 0.12));
+}
+.about-mockup-b2b img {
+    filter: drop-shadow(0 30px 60px rgba(255, 96, 54, 0.18))
+            drop-shadow(0 10px 20px rgba(16, 20, 34, 0.12));
+    border-radius: 12px;
+}
+.about-mockup figcaption {
+    margin-top: 16px;
+    font-size: 13px;
+    color: var(--text-muted);
+    line-height: 1.5;
+    max-width: 380px;
+    margin-left: auto;
+    margin-right: auto;
+}
+@media (max-width: 900px) {
+    .about-grid,
+    .about-grid-reverse { grid-template-columns: 1fr; gap: 20px; }
+    .about-mockup { order: -1; padding: 12px; }
+    .about-mockup img { max-width: 420px; }
+    .about-grid-reverse .about-mockup { order: -1; }
+}
+
 /* Timeline (Calendrier) */
 .timeline {
     display: flex;
